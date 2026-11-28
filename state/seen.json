@@ -820,10 +820,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-28 22:02:18 UTC",
+ "last_run": "2026-11-28 22:12:11 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -4616,6 +4616,66 @@
     "trough_mcap": 2290,
     "units": 0.00013612506665918212,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1795903547.1767087,
+    "created_ts": 1795903321.0305934,
+    "entry_mcap": 81388,
+    "entry_ts": 1795903321.0305934,
+    "features": {
+     "age_min": 32.29018991788228,
+     "boosts": 0,
+     "buys_h1": 11015,
+     "buys_h24": 11015,
+     "buys_m5": 1422,
+     "change_h1": 111,
+     "change_h24": 111,
+     "change_h6": 111,
+     "change_m5": -5.46,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.5690230225320819,
+     "insiders": 0,
+     "liquidity": 19564.52,
+     "lp_locked_pct": 100,
+     "mcap": 81388,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.8604988560114949,
+     "score": 76,
+     "sells_h1": 1644,
+     "sells_h24": 1644,
+     "sells_m5": 243,
+     "top1": 0.8089489896890194,
+     "top10": 6.823701161276952,
+     "top5": 3.823018986396005,
+     "txns_h24": 12659,
+     "vol_h1": 496742.05,
+     "vol_h24": 496742.05,
+     "vol_m5": 36836.18
+    },
+    "id": "80fb6ddf",
+    "last_mcap": 66393,
+    "missing": 0,
+    "peak_mcap": 337956,
+    "pnl": 3.983881741780113,
+    "pnl_pct": 39.83881741780113,
+    "profile": "migrated",
+    "realized": 13.983881741780113,
+    "reason": "moon bag stopped at entry",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "JIFFPOM",
+    "tf": "minute",
+    "token": "2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 66393,
+    "units": 0.00011918218902049442,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-11-28",
@@ -4656,7 +4716,7 @@
      "vol_m5": 1825.86
     },
     "id": "201428a1",
-    "last_mcap": 665838,
+    "last_mcap": 653953,
     "missing": 0,
     "peak_mcap": 896723,
     "profile": "survivor",
@@ -4710,7 +4770,7 @@
      "vol_m5": 88482.45
     },
     "id": "514076e0",
-    "last_mcap": 1838698,
+    "last_mcap": 1905089,
     "missing": 0,
     "peak_mcap": 2373246,
     "profile": "migrated",
@@ -4728,62 +4788,6 @@
     "trough_mcap": 314950,
     "units": 2.9226198726099295e-05,
     "units_left": 4.383929808914894e-06
-   },
-   "80fb6ddf": {
-    "chain": "solana",
-    "created_ts": 1795903321.0305934,
-    "entry_mcap": 81388,
-    "entry_ts": 1795903321.0305934,
-    "features": {
-     "age_min": 32.29018991788228,
-     "boosts": 0,
-     "buys_h1": 11015,
-     "buys_h24": 11015,
-     "buys_m5": 1422,
-     "change_h1": 111,
-     "change_h24": 111,
-     "change_h6": 111,
-     "change_m5": -5.46,
-     "creator_pct": 0.0,
-     "dex": "pumpswap",
-     "first_candle_share": 0.5690230225320819,
-     "insiders": 0,
-     "liquidity": 19564.52,
-     "lp_locked_pct": 100,
-     "mcap": 81388,
-     "n_socials": 2,
-     "n_warn": 0,
-     "retracement_now": 0.8604988560114949,
-     "score": 76,
-     "sells_h1": 1644,
-     "sells_h24": 1644,
-     "sells_m5": 243,
-     "top1": 0.8089489896890194,
-     "top10": 6.823701161276952,
-     "top5": 3.823018986396005,
-     "txns_h24": 12659,
-     "vol_h1": 496742.05,
-     "vol_h24": 496742.05,
-     "vol_m5": 36836.18
-    },
-    "id": "80fb6ddf",
-    "last_mcap": 144347,
-    "missing": 0,
-    "peak_mcap": 144347,
-    "profile": "migrated",
-    "realized": 11.681238586769547,
-    "size": 10,
-    "status": "open",
-    "strategy": "INSTANT",
-    "symbol": "JIFFPOM",
-    "tf": "minute",
-    "token": "2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump",
-    "tp_done": [
-     0
-    ],
-    "trough_mcap": 81388,
-    "units": 0.00011918218902049442,
-    "units_left": 3.5754656706148334e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -64649,5 +64653,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7628
+ "runs": 7630
 }
