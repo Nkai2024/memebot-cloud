@@ -820,10 +820,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-28 22:22:11 UTC",
+ "last_run": "2026-11-28 22:32:11 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -4716,7 +4716,7 @@
      "vol_m5": 1825.86
     },
     "id": "201428a1",
-    "last_mcap": 656741,
+    "last_mcap": 661103,
     "missing": 0,
     "peak_mcap": 896723,
     "profile": "survivor",
@@ -4770,7 +4770,7 @@
      "vol_m5": 88482.45
     },
     "id": "514076e0",
-    "last_mcap": 1967119,
+    "last_mcap": 1916731,
     "missing": 0,
     "peak_mcap": 2373246,
     "profile": "migrated",
@@ -64653,5 +64653,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7632
+ "runs": 7634
 }
