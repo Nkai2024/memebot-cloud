@@ -252,6 +252,15 @@
    "profile": "migrated",
    "symbol": "PUMPDOG"
   },
+  "solana:7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump": {
+   "count": 1,
+   "first_mcap": 181736,
+   "first_ts": 1795906040.3168945,
+   "last_mcap": 181736,
+   "last_ts": 1795906040.3168945,
+   "profile": "migrated",
+   "symbol": "KarenBench"
+  },
   "solana:7S8k5qQfP2M48ixDLxDh6AgtwDo92eKxZ7WNmZt7pump": {
    "count": 1,
    "first_mcap": 100107,
@@ -820,10 +829,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-28 22:32:11 UTC",
+ "last_run": "2026-11-28 22:47:31 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -4716,7 +4725,7 @@
      "vol_m5": 1825.86
     },
     "id": "201428a1",
-    "last_mcap": 661103,
+    "last_mcap": 645424,
     "missing": 0,
     "peak_mcap": 896723,
     "profile": "survivor",
@@ -4770,7 +4779,7 @@
      "vol_m5": 88482.45
     },
     "id": "514076e0",
-    "last_mcap": 1916731,
+    "last_mcap": 1910978,
     "missing": 0,
     "peak_mcap": 2373246,
     "profile": "migrated",
@@ -4788,6 +4797,60 @@
     "trough_mcap": 314950,
     "units": 2.9226198726099295e-05,
     "units_left": 4.383929808914894e-06
+   },
+   "da2b7a98": {
+    "chain": "solana",
+    "created_ts": 1795906040.3169248,
+    "entry_mcap": 181736,
+    "entry_ts": 1795906040.3169248,
+    "features": {
+     "age_min": 13.576884293556214,
+     "boosts": 0,
+     "buys_h1": 4975,
+     "buys_h24": 4975,
+     "buys_m5": 648,
+     "change_h1": 306,
+     "change_h24": 306,
+     "change_h6": 306,
+     "change_m5": 5.7,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.003069449498938984,
+     "insiders": 0,
+     "liquidity": 38255.25,
+     "lp_locked_pct": 100,
+     "mcap": 181736,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.0,
+     "score": 74,
+     "sells_h1": 4416,
+     "sells_h24": 4416,
+     "sells_m5": 483,
+     "top1": 2.8375649323280587,
+     "top10": 19.185628027684263,
+     "top5": 11.938258245224603,
+     "txns_h24": 9391,
+     "vol_h1": 414300.6,
+     "vol_h24": 414300.6,
+     "vol_m5": 38244.33
+    },
+    "id": "da2b7a98",
+    "last_mcap": 181736,
+    "missing": 0,
+    "peak_mcap": 181736,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "KarenBench",
+    "tf": "minute",
+    "token": "7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
+    "tp_done": [],
+    "trough_mcap": 181736,
+    "units": 5.3374125104547253e-05,
+    "units_left": 5.3374125104547253e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -64653,5 +64716,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7634
+ "runs": 7637
 }
