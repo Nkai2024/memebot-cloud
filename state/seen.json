@@ -342,15 +342,6 @@
    "profile": "migrated",
    "symbol": "Spidercow"
   },
-  "solana:ADs7gnpeYvkBLthYhqRcrVTeGSFQuqfYnv3PbS6Bpump": {
-   "count": 1,
-   "first_mcap": 107666,
-   "first_ts": 1795388816.6680737,
-   "last_mcap": 107666,
-   "last_ts": 1795388816.6680737,
-   "profile": "migrated",
-   "symbol": "XMAS"
-  },
   "solana:AYij72wApHA4qGV5RbZJhsAVocjHtJJhgoUswV3tpump": {
    "count": 1,
    "first_mcap": 89787,
@@ -730,11 +721,11 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 22:54:47 UTC",
+ "last_run": "2026-11-29 23:09:25 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
-  "rejected_safety": 0
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -64688,5 +64679,5 @@
   "solana:H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump": 1795638550.5480163,
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973
  },
- "runs": 7927
+ "runs": 7930
 }
