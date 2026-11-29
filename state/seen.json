@@ -766,10 +766,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 20:54:47 UTC",
+ "last_run": "2026-11-29 21:04:47 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -4839,21 +4839,23 @@
      "vol_m5": 107342.17
     },
     "id": "b3e10e32",
-    "last_mcap": 224151,
+    "last_mcap": 234671,
     "missing": 0,
-    "peak_mcap": 255019,
+    "peak_mcap": 264566,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.58904476527534,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "SOLBRO",
     "tf": "minute",
     "token": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 183984,
     "units": 4.781245687020643e-05,
-    "units_left": 4.781245687020643e-05
+    "units_left": 1.4343737061061932e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -64720,5 +64722,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7903
+ "runs": 7905
 }
