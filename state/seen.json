@@ -793,11 +793,11 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 09:56:08 UTC",
+ "last_run": "2026-11-29 10:06:08 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -4805,7 +4805,7 @@
      "vol_m5": 88482.45
     },
     "id": "514076e0",
-    "last_mcap": 1965836,
+    "last_mcap": 1945547,
     "missing": 0,
     "peak_mcap": 2373246,
     "profile": "migrated",
@@ -64688,5 +64688,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7771
+ "runs": 7773
 }
