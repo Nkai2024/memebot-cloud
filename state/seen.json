@@ -793,7 +793,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 15:50:25 UTC",
+ "last_run": "2026-11-29 16:00:25 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -4763,12 +4763,10 @@
     "trough_mcap": 405128,
     "units": 1.3437434198131504e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-11-28",
-  "positions": {
-   "514076e0": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1795967521.3006175,
     "created_ts": 1795826358.3437119,
     "entry_mcap": 331894,
     "entry_ts": 1795826358.3437119,
@@ -4805,13 +4803,16 @@
      "vol_m5": 88482.45
     },
     "id": "514076e0",
-    "last_mcap": 1592475,
+    "last_mcap": 26399,
     "missing": 0,
     "peak_mcap": 2373246,
+    "pnl": 9.214041296317497,
+    "pnl_pct": 92.14041296317497,
     "profile": "migrated",
-    "realized": 19.10178187418272,
+    "realized": 19.214041296317497,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Memeball",
     "tf": "minute",
@@ -4820,11 +4821,13 @@
      0,
      1
     ],
-    "trough_mcap": 314950,
+    "trough_mcap": 26399,
     "units": 2.9226198726099295e-05,
-    "units_left": 4.383929808914894e-06
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-11-28",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -64687,5 +64690,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7842
+ "runs": 7844
 }
