@@ -45,15 +45,6 @@
    "profile": "survivor",
    "symbol": "JIMMY"
   },
-  "solana:3BcJ4SSCfbxDMrWcUDucyCWxMjmy4M2ECCtvxu86pump": {
-   "count": 1,
-   "first_mcap": 591417,
-   "first_ts": 1795384960.3728404,
-   "last_mcap": 591417,
-   "last_ts": 1795384960.3728404,
-   "profile": "migrated",
-   "symbol": "FSDV15"
-  },
   "solana:3QVBSB2kuJiQ75Po8qq4eV7msNFo7jMn22wfKuCTpump": {
    "count": 1,
    "first_mcap": 96838,
@@ -748,7 +739,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 21:59:47 UTC",
+ "last_run": "2026-11-29 22:14:47 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -64666,7 +64657,7 @@
   "solana:94Dwo5g4NywRxrcdALS8Vbq4s4xHqWSkgQsCGNpQpump": 1795798791.7828355,
   "solana:99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump": 1795798193.0317519,
   "solana:9SMvQzDmGMpACAqET5PAmwUtHfBYdQ5a7SPLfQa4pump": 1795814092.986436,
-  "solana:9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": 1795950956.750518,
+  "solana:9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": 1795990175.7512708,
   "solana:9guNcpbsmqcKJikLNBcn8g5AoG3v9k98zK51KcoXpump": 1795562377.2621741,
   "solana:AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend": 1795628283.5594406,
   "solana:AGyQW6inE99G3Js63ooQWzAeEeBRu8718zjiSKPBpump": 1795639449.0037467,
@@ -64707,5 +64698,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7916
+ "runs": 7919
 }
