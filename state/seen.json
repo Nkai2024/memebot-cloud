@@ -739,10 +739,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 23:19:26 UTC",
+ "last_run": "2026-11-29 23:29:13 UTC",
  "last_summary": {
-  "alerts": 2,
-  "checked": 2,
+  "alerts": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -4872,21 +4872,23 @@
      "vol_m5": 107299.25
     },
     "id": "1cd5f756",
-    "last_mcap": 467082,
+    "last_mcap": 411742,
     "missing": 0,
-    "peak_mcap": 467082,
+    "peak_mcap": 611457,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.768467994350644,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "Kimchi",
     "tf": "minute",
     "token": "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
-    "tp_done": [],
-    "trough_mcap": 389425,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 377063,
     "units": 2.4908518970276688e-05,
-    "units_left": 2.4908518970276688e-05
+    "units_left": 7.472555691083008e-06
    },
    "afd6d92e": {
     "chain": "solana",
@@ -4926,9 +4928,9 @@
      "vol_m5": 2705.05
     },
     "id": "afd6d92e",
-    "last_mcap": 385890,
+    "last_mcap": 392554,
     "missing": 0,
-    "peak_mcap": 386102,
+    "peak_mcap": 393628,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -4938,7 +4940,7 @@
     "tf": "hour",
     "token": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
     "tp_done": [],
-    "trough_mcap": 385890,
+    "trough_mcap": 385793,
     "units": 2.5122894986298957e-05,
     "units_left": 2.5122894986298957e-05
    }
@@ -64806,5 +64808,5 @@
   "solana:H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump": 1795638550.5480163,
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973
  },
- "runs": 7932
+ "runs": 7934
 }
