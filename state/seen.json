@@ -153,15 +153,6 @@
    "profile": "migrated",
    "symbol": "Riku"
   },
-  "solana:5eiLc9r79PkJquiFvYWdXJYtGNRjTpzot8MR7Z4Ppump": {
-   "count": 1,
-   "first_mcap": 151757,
-   "first_ts": 1795384060.3832545,
-   "last_mcap": 151757,
-   "last_ts": 1795384060.3832545,
-   "profile": "migrated",
-   "symbol": "Wojak"
-  },
   "solana:5qYyTjP1Y2xfSUUayyEfXP5mxxBg1CEKcdPvmYEApump": {
    "count": 1,
    "first_mcap": 53992,
@@ -576,15 +567,6 @@
    "profile": "migrated",
    "symbol": "BOOBS"
   },
-  "solana:E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump": {
-   "count": 1,
-   "first_mcap": 970508,
-   "first_ts": 1795383760.529977,
-   "last_mcap": 970508,
-   "last_ts": 1795383760.529977,
-   "profile": "migrated",
-   "symbol": "MINELIUS"
-  },
   "solana:EWCfhnj8YjPEbvQXEtwkxMT54WhBpZBLQDFncRoypump": {
    "count": 1,
    "first_mcap": 87827,
@@ -766,7 +748,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 21:39:47 UTC",
+ "last_run": "2026-11-29 21:49:47 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -64725,5 +64707,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7912
+ "runs": 7914
 }
