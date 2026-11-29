@@ -27,15 +27,6 @@
    "profile": "migrated",
    "symbol": "JIFFPOM"
   },
-  "solana:2w4jvePDKqNfzn8g358kGhoJn8vRhvQUYck4xLB1pump": {
-   "count": 1,
-   "first_mcap": 51718,
-   "first_ts": 1795366060.5031044,
-   "last_mcap": 51718,
-   "last_ts": 1795366060.5031044,
-   "profile": "migrated",
-   "symbol": "poorcat"
-  },
   "solana:34J9VrBeJ2dWActyAMpoNBKvoxZCqQz3SivmnnmSTUds": {
    "count": 1,
    "first_mcap": 65881,
@@ -793,7 +784,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 16:45:25 UTC",
+ "last_run": "2026-11-29 16:55:25 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -64690,5 +64681,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7853
+ "runs": 7855
 }
