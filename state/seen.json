@@ -522,15 +522,6 @@
    "profile": "migrated",
    "symbol": "JACKET"
   },
-  "solana:DJcHva2UJnRUPxzVfczcYyqxRtpwDTPcok6irtNmpump": {
-   "count": 1,
-   "first_mcap": 66825,
-   "first_ts": 1795374460.23046,
-   "last_mcap": 66825,
-   "last_ts": 1795374460.23046,
-   "profile": "migrated",
-   "symbol": "SINGULARTY"
-  },
   "solana:DMXm1gSmAZn1RV4fGXGG8Y1cXfKWXMDYaiKF4B6Cpump": {
    "count": 1,
    "first_mcap": 67245,
@@ -775,7 +766,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 19:04:47 UTC",
+ "last_run": "2026-11-29 19:14:47 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -64673,5 +64664,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7881
+ "runs": 7883
 }
