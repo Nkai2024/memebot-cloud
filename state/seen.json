@@ -288,6 +288,15 @@
    "profile": "migrated",
    "symbol": "HELIORA"
   },
+  "solana:99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump": {
+   "count": 1,
+   "first_mcap": 389425,
+   "first_ts": 1795994349.0838633,
+   "last_mcap": 389425,
+   "last_ts": 1795994349.0838633,
+   "profile": "migrated",
+   "symbol": "Kimchi"
+  },
   "solana:9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump": {
    "count": 1,
    "first_mcap": 331894,
@@ -567,6 +576,15 @@
    "profile": "migrated",
    "symbol": "Squirrel"
   },
+  "solana:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
+   "count": 1,
+   "first_mcap": 386102,
+   "first_ts": 1795994343.1420262,
+   "last_mcap": 386102,
+   "last_ts": 1795994343.1420262,
+   "profile": "survivor",
+   "symbol": "CEO"
+  },
   "solana:FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": {
    "count": 1,
    "first_mcap": 202876,
@@ -721,11 +739,11 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 23:09:25 UTC",
+ "last_run": "2026-11-29 23:19:26 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "alerts": 2,
+  "checked": 2,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -4815,7 +4833,116 @@
    }
   ],
   "last_summary_day": "2026-11-29",
-  "positions": {},
+  "positions": {
+   "1cd5f756": {
+    "chain": "solana",
+    "created_ts": 1795994349.0838811,
+    "entry_mcap": 389425,
+    "entry_ts": 1795994349.0838811,
+    "features": {
+     "age_min": 23.135710608959197,
+     "boosts": 0,
+     "buys_h1": 3457,
+     "buys_h24": 3457,
+     "buys_m5": 1606,
+     "change_h1": 330,
+     "change_h24": 330,
+     "change_h6": 330,
+     "change_m5": 16.46,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.6074618736468934,
+     "insiders": 0,
+     "liquidity": 44037.99,
+     "lp_locked_pct": 100,
+     "mcap": 389425,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.04234369686681976,
+     "score": 72,
+     "sells_h1": 1068,
+     "sells_h24": 1068,
+     "sells_m5": 468,
+     "top1": 2.847897646666661,
+     "top10": 27.449866195897137,
+     "top5": 13.87825542194734,
+     "txns_h24": 4525,
+     "vol_h1": 528461.62,
+     "vol_h24": 528461.62,
+     "vol_m5": 107299.25
+    },
+    "id": "1cd5f756",
+    "last_mcap": 467082,
+    "missing": 0,
+    "peak_mcap": 467082,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "Kimchi",
+    "tf": "minute",
+    "token": "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
+    "tp_done": [],
+    "trough_mcap": 389425,
+    "units": 2.4908518970276688e-05,
+    "units_left": 2.4908518970276688e-05
+   },
+   "afd6d92e": {
+    "chain": "solana",
+    "created_ts": 1795994343.1420443,
+    "entry_mcap": 386102,
+    "entry_ts": 1795994343.1420443,
+    "features": {
+     "age_min": 1666.9384851376215,
+     "boosts": 0,
+     "buys_h1": 143,
+     "buys_h24": 11055,
+     "buys_m5": 57,
+     "change_h1": -3.95,
+     "change_h24": 36.38,
+     "change_h6": -25.89,
+     "change_m5": -2.1,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.06688911559305245,
+     "insiders": 0,
+     "liquidity": 106934.45,
+     "lp_locked_pct": 99.98999999999768,
+     "mcap": 386102,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.5718497896107722,
+     "score": 76,
+     "sells_h1": 139,
+     "sells_h24": 8093,
+     "sells_m5": 14,
+     "top1": 3.305492126720245,
+     "top10": 21.413290025329616,
+     "top5": 13.496354602790472,
+     "txns_h24": 19148,
+     "vol_h1": 10063.28,
+     "vol_h24": 983356.35,
+     "vol_m5": 2705.05
+    },
+    "id": "afd6d92e",
+    "last_mcap": 385890,
+    "missing": 0,
+    "peak_mcap": 386102,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "CEO",
+    "tf": "hour",
+    "token": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+    "tp_done": [],
+    "trough_mcap": 385890,
+    "units": 2.5122894986298957e-05,
+    "units_left": 2.5122894986298957e-05
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -64679,5 +64806,5 @@
   "solana:H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump": 1795638550.5480163,
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973
  },
- "runs": 7930
+ "runs": 7932
 }
