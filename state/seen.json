@@ -766,10 +766,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-29 21:04:47 UTC",
+ "last_run": "2026-11-29 21:19:47 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -4797,12 +4797,10 @@
     "trough_mcap": 26399,
     "units": 2.9226198726099295e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-11-29",
-  "positions": {
-   "b3e10e32": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1795987103.3293304,
     "created_ts": 1795985376.7874084,
     "entry_mcap": 202876,
     "entry_ts": 1795985376.7874084,
@@ -4839,13 +4837,16 @@
      "vol_m5": 107342.17
     },
     "id": "b3e10e32",
-    "last_mcap": 234671,
+    "last_mcap": 202228,
     "missing": 0,
     "peak_mcap": 264566,
+    "pnl": 1.402728865908239,
+    "pnl_pct": 14.027288659082382,
     "profile": "migrated",
-    "realized": 8.58904476527534,
+    "realized": 11.402728865908239,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "SOLBRO",
     "tf": "minute",
@@ -4855,9 +4856,11 @@
     ],
     "trough_mcap": 183984,
     "units": 4.781245687020643e-05,
-    "units_left": 1.4343737061061932e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-11-29",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -64722,5 +64725,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:fZz5uVNxjzJjUDRFho9efrQD2qcdYcsv4rWhuWbpump": 1795385816.852823
  },
- "runs": 7905
+ "runs": 7908
 }
