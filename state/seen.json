@@ -459,15 +459,6 @@
    "profile": "migrated",
    "symbol": "YUMA"
   },
-  "solana:DJVZ9hKSLsDAPjdq73nX5bYPnjvfntUN87RRxdN2pump": {
-   "count": 1,
-   "first_mcap": 424838,
-   "first_ts": 1795443142.6504996,
-   "last_mcap": 424838,
-   "last_ts": 1795443142.6504996,
-   "profile": "migrated",
-   "symbol": "JACKET"
-  },
   "solana:DMXm1gSmAZn1RV4fGXGG8Y1cXfKWXMDYaiKF4B6Cpump": {
    "count": 1,
    "first_mcap": 67245,
@@ -712,7 +703,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-30 14:08:29 UTC",
+ "last_run": "2026-11-30 14:18:29 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -5023,7 +5014,7 @@
      "vol_m5": 2705.05
     },
     "id": "afd6d92e",
-    "last_mcap": 408135,
+    "last_mcap": 397649,
     "missing": 0,
     "peak_mcap": 476467,
     "profile": "survivor",
@@ -64905,5 +64896,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8110
+ "runs": 8112
 }
