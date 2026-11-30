@@ -730,11 +730,11 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-30 18:32:47 UTC",
+ "last_run": "2026-11-30 18:42:48 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 0
+  "checked": 2,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -65091,6 +65091,7 @@
   "bsc:0x64cDF67D3D6A1b096ADCaDC9EF620F4D84147777": 1795767083.194878,
   "bsc:0x678030f7cDaD53a2283ef5CB66D7d9847B2E7777": 1795927912.731643,
   "bsc:0xCb478EEB24c01697756917ae97e732353175A8A9": 1795706903.6633432,
+  "bsc:0xDeD6c9251BB147829c54d4E10bd806F17D3d5e56": 1796064168.196626,
   "bsc:0xEaA121B22d2a5cf4065394718F734A9e2848F021": 1795975187.5845428,
   "bsc:0xc2B12DBF427729233F290FE3552A48Daf3D14C77": 1796029448.560277,
   "solana:2M3CsCP97Le187KQC5jhZG3c6bFzCZ51NP8bscrupump": 1795537714.7539682,
@@ -65162,5 +65163,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8163
+ "runs": 8165
 }
