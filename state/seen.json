@@ -712,10 +712,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-30 16:32:54 UTC",
+ "last_run": "2026-11-30 16:42:47 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -5099,12 +5099,10 @@
     "trough_mcap": 47354,
     "units": 0.00017686529064254978,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-11-29",
-  "positions": {
-   "35adb630": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796056883.7676406,
     "created_ts": 1796056357.0206077,
     "entry_mcap": 126061,
     "entry_ts": 1796056357.0206077,
@@ -5141,23 +5139,28 @@
      "vol_m5": 79717.85
     },
     "id": "35adb630",
-    "last_mcap": 126061,
+    "last_mcap": 39826,
     "missing": 0,
     "peak_mcap": 126061,
+    "pnl": -7.027448346435456,
+    "pnl_pct": -70.27448346435456,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 2.9725516535645435,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "DELIA",
     "tf": "minute",
     "token": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
     "tp_done": [],
-    "trough_mcap": 126061,
+    "trough_mcap": 39826,
     "units": 7.694687492563123e-05,
-    "units_left": 7.694687492563123e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-11-29",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -64994,13 +64997,14 @@
   "solana:B9RrESDxun2JeBZYZgJUm2cYdFJGEoxkF2RGLB48pump": 1795455741.5791807,
   "solana:BFFxXi7xD9uhf7fKujN8kJzsmDouP4Y91z1nsPcapump": 1795810791.8466544,
   "solana:Bb38n8AVLMh9amo8qtjLvqE8nPtfs8GEsyzg1pC6pump": 1795729354.9888573,
-  "solana:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1796034497.3361468,
+  "solana:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1796056656.201538,
   "solana:BvnzzK6CBRkUz1EwhxVU1nSNYyNRmVovcz2jRg9Rpump": 1795629183.4431384,
   "solana:BykEjfKeLzSAen7p41nCHFwenuQ5s4fosPRzJudLpump": 1795528714.5973084,
   "solana:CKiuTwHFMXKBaQ4V1WgsYctsdbLeit3wytXRkphzpump": 1795737111.4902968,
   "solana:CZt7wX37NiJQnDvwdd6JsrDLeX1XDDe7JBZEX296pump": 1795708991.616728,
   "solana:CkwFr1G8EPLLJSnp84PmwjEDRG4yA7bGJvRxRTx5pump": 1795556645.9155152,
   "solana:Cp6i5Ka8Gwzzn537KoqLyjQCFX6QBfoAC9WuxEbQpump": 1795560009.422587,
+  "solana:CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump": 1796056657.5060074,
   "solana:DMFzUvtfEmE697ZfEDqAXErd9MrBDEs66V5WiRvApump": 1795570823.02183,
   "solana:DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump": 1795738910.9948246,
   "solana:EMd4HYWqkQvnmSAor4H44VM4D8ARzcTxsXsYTKazpump": 1795701791.5579357,
@@ -65023,5 +65027,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8139
+ "runs": 8141
 }
