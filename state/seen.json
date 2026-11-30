@@ -730,11 +730,11 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-30 18:42:48 UTC",
+ "last_run": "2026-11-30 18:52:49 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 2,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -65163,5 +65163,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8165
+ "runs": 8167
 }
