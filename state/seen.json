@@ -730,7 +730,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-30 18:22:47 UTC",
+ "last_run": "2026-11-30 18:32:47 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -5235,12 +5235,10 @@
     "trough_mcap": 177029,
     "units": 4.944035556280454e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-11-29",
-  "positions": {
-   "fc0493c4": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796063363.8132477,
     "created_ts": 1796061757.2665772,
     "entry_mcap": 414427,
     "entry_ts": 1796061757.2665772,
@@ -5277,13 +5275,16 @@
      "vol_m5": 115193.51
     },
     "id": "fc0493c4",
-    "last_mcap": 751971,
+    "last_mcap": 388746,
     "missing": 0,
     "peak_mcap": 751971,
+    "pnl": 3.2065056108795993,
+    "pnl_pct": 32.065056108796,
     "profile": "migrated",
-    "realized": 10.558721238239785,
+    "realized": 13.2065056108796,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "INF",
     "tf": "minute",
@@ -5293,9 +5294,11 @@
     ],
     "trough_mcap": 257918,
     "units": 2.340581091482939e-05,
-    "units_left": 7.0217432744488175e-06
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-11-29",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -65159,5 +65162,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8161
+ "runs": 8163
 }
