@@ -739,7 +739,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-30 21:07:12 UTC",
+ "last_run": "2026-11-30 21:17:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -5346,21 +5346,23 @@
      "vol_m5": 15930.88
     },
     "id": "0cd25d08",
-    "last_mcap": 66527,
+    "last_mcap": 81057,
     "missing": 0,
-    "peak_mcap": 78098,
+    "peak_mcap": 96769,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.841718108400245,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "WINSTON",
     "tf": "minute",
     "token": "8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 53359,
     "units": 0.00014978381717109326,
-    "units_left": 0.00014978381717109326
+    "units_left": 4.4935145151327985e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -65229,5 +65231,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8194
+ "runs": 8196
 }
