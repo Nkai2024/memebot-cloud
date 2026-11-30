@@ -730,11 +730,11 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-30 20:32:49 UTC",
+ "last_run": "2026-11-30 20:42:49 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -65149,6 +65149,7 @@
   "solana:Ea7ADHtZdQVre2mTBbN9Ps3TBraR6n5GUamGF9Ftpump": 1795567523.0413508,
   "solana:EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump": 1795874311.2118082,
   "solana:F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump": 1795913240.478912,
+  "solana:FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": 1796071056.195644,
   "solana:FaWEANo8Kz9B415xv3cocE8q5JgghN7CY8FYG4C5pump": 1795616583.4212894,
   "solana:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1795657409.8188086,
   "solana:FvitVJ528ZCyuy695DoqEGy816rFVafbZ2MSgMw3pump": 1795722455.1626103,
@@ -65160,8 +65161,9 @@
   "solana:GkSZVKcXcgodewdZd5CbGxFJoUUcazrf1GayrNv3pump": 1795559645.8711617,
   "solana:Gngq4r84xEJe5EssETLu9s9dhamSGTAWsmPbq7x2zjrt": 1795693429.8884196,
   "solana:H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump": 1795638550.5480163,
+  "solana:HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump": 1796071356.6532257,
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8187
+ "runs": 8189
 }
