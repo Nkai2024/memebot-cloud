@@ -63,6 +63,15 @@
    "profile": "migrated",
    "symbol": "BASKET"
   },
+  "solana:3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": {
+   "count": 1,
+   "first_mcap": 126061,
+   "first_ts": 1796056357.0205903,
+   "last_mcap": 126061,
+   "last_ts": 1796056357.0205903,
+   "profile": "migrated",
+   "symbol": "DELIA"
+  },
   "solana:3reEjCbDFht7LnNdKncQ3vohYDbAMJWXkbzWLSNhpump": {
    "count": 1,
    "first_mcap": 54833,
@@ -703,10 +712,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-11-30 16:17:47 UTC",
+ "last_run": "2026-11-30 16:32:54 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -5030,12 +5039,10 @@
     "trough_mcap": 267687,
     "units": 2.5122894986298957e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-11-29",
-  "positions": {
-   "0aab99ce": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796056223.763811,
     "created_ts": 1796054858.128463,
     "entry_mcap": 54844,
     "entry_ts": 1796054858.128463,
@@ -5072,13 +5079,16 @@
      "vol_m5": 35326.85
     },
     "id": "0aab99ce",
-    "last_mcap": 60819,
+    "last_mcap": 53613,
     "missing": 0,
     "peak_mcap": 78743,
+    "pnl": 1.9080361643935522,
+    "pnl_pct": 19.080361643935518,
     "profile": "migrated",
-    "realized": 9.148693025672817,
+    "realized": 11.908036164393552,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Biscuit",
     "tf": "minute",
@@ -5088,7 +5098,64 @@
     ],
     "trough_mcap": 47354,
     "units": 0.00017686529064254978,
-    "units_left": 5.3059587192764946e-05
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-11-29",
+  "positions": {
+   "35adb630": {
+    "chain": "solana",
+    "created_ts": 1796056357.0206077,
+    "entry_mcap": 126061,
+    "entry_ts": 1796056357.0206077,
+    "features": {
+     "age_min": 24.598834196726482,
+     "boosts": 0,
+     "buys_h1": 5912,
+     "buys_h24": 5912,
+     "buys_m5": 1075,
+     "change_h1": 340,
+     "change_h24": 340,
+     "change_h6": 340,
+     "change_m5": 107,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.18561888555364267,
+     "insiders": 0,
+     "liquidity": 25628.24,
+     "lp_locked_pct": 100,
+     "mcap": 126061,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.15020687176652908,
+     "score": 73,
+     "sells_h1": 4779,
+     "sells_h24": 4779,
+     "sells_m5": 879,
+     "top1": 3.547417743441409,
+     "top10": 20.031908345751095,
+     "top5": 12.882005301349874,
+     "txns_h24": 10691,
+     "vol_h1": 392914.77,
+     "vol_h24": 392914.77,
+     "vol_m5": 79717.85
+    },
+    "id": "35adb630",
+    "last_mcap": 126061,
+    "missing": 0,
+    "peak_mcap": 126061,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "DELIA",
+    "tf": "minute",
+    "token": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+    "tp_done": [],
+    "trough_mcap": 126061,
+    "units": 7.694687492563123e-05,
+    "units_left": 7.694687492563123e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -64956,5 +65023,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8136
+ "runs": 8139
 }
