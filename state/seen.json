@@ -378,15 +378,6 @@
    "profile": "migrated",
    "symbol": "Pnut"
   },
-  "solana:9oxUBRyk9EXfQHMchya45p3xsF2fbNzzDUNKzEfKpump": {
-   "count": 1,
-   "first_mcap": 89560,
-   "first_ts": 1795495768.9770768,
-   "last_mcap": 89560,
-   "last_ts": 1795495768.9770768,
-   "profile": "migrated",
-   "symbol": "Spidercow"
-  },
   "solana:AYij72wApHA4qGV5RbZJhsAVocjHtJJhgoUswV3tpump": {
    "count": 1,
    "first_mcap": 89787,
@@ -784,7 +775,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 04:46:42 UTC",
+ "last_run": "2026-12-01 04:56:42 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -5749,7 +5740,7 @@
      "vol_m5": 8745.18
     },
     "id": "5485cb1b",
-    "last_mcap": 88134,
+    "last_mcap": 87732,
     "missing": 0,
     "peak_mcap": 102753,
     "profile": "migrated",
@@ -5761,7 +5752,7 @@
     "tf": "minute",
     "token": "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
     "tp_done": [],
-    "trough_mcap": 88134,
+    "trough_mcap": 76432,
     "units": 9.862133474317784e-05,
     "units_left": 9.862133474317784e-05
    },
@@ -5803,7 +5794,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 859538,
+    "last_mcap": 875562,
     "missing": 0,
     "peak_mcap": 952886,
     "profile": "migrated",
@@ -5859,7 +5850,7 @@
      "vol_m5": 4521.06
     },
     "id": "ec360189",
-    "last_mcap": 1887697,
+    "last_mcap": 1909824,
     "missing": 0,
     "peak_mcap": 2260169,
     "profile": "survivor",
@@ -65741,5 +65732,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8286
+ "runs": 8288
 }
