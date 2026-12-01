@@ -791,12 +791,21 @@
    "last_ts": 1795751212.0495465,
    "profile": "migrated",
    "symbol": "Dragon"
+  },
+  "solana:ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
+   "count": 1,
+   "first_mcap": 163345,
+   "first_ts": 1796158780.631871,
+   "last_mcap": 163345,
+   "last_ts": 1796158780.631871,
+   "profile": "migrated",
+   "symbol": "AI"
   }
  },
- "last_run": "2026-12-01 20:54:50 UTC",
+ "last_run": "2026-12-01 21:04:50 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -6402,7 +6411,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 814165,
+    "last_mcap": 890198,
     "missing": 0,
     "peak_mcap": 1254444,
     "profile": "migrated",
@@ -6419,6 +6428,60 @@
     "trough_mcap": 318409,
     "units": 2.6758177795677863e-05,
     "units_left": 8.027453338703361e-06
+   },
+   "5bbb528b": {
+    "chain": "solana",
+    "created_ts": 1796158780.6318908,
+    "entry_mcap": 163345,
+    "entry_ts": 1796158780.6318908,
+    "features": {
+     "age_min": 28.740845596790315,
+     "boosts": 0,
+     "buys_h1": 2517,
+     "buys_h24": 2517,
+     "buys_m5": 539,
+     "change_h1": 515,
+     "change_h24": 515,
+     "change_h6": 515,
+     "change_m5": 32.98,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.07327405531842551,
+     "insiders": 0,
+     "liquidity": 29964.66,
+     "lp_locked_pct": 100,
+     "mcap": 163345,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.17919492881087715,
+     "score": 77,
+     "sells_h1": 2022,
+     "sells_h24": 2022,
+     "sells_m5": 426,
+     "top1": 3.1408739515747,
+     "top10": 21.3333744888781,
+     "top5": 12.879146226163401,
+     "txns_h24": 4539,
+     "vol_h1": 216695.79,
+     "vol_h24": 216695.79,
+     "vol_m5": 58575.44
+    },
+    "id": "5bbb528b",
+    "last_mcap": 132452,
+    "missing": 0,
+    "peak_mcap": 163345,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "AI",
+    "tf": "minute",
+    "token": "ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ",
+    "tp_done": [],
+    "trough_mcap": 124282,
+    "units": 5.938351342251063e-05,
+    "units_left": 5.938351342251063e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -66286,5 +66349,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8480
+ "runs": 8482
 }
