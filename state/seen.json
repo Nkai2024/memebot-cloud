@@ -793,7 +793,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 20:09:50 UTC",
+ "last_run": "2026-12-01 20:19:50 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -6344,7 +6344,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 922816,
+    "last_mcap": 1103630,
     "missing": 0,
     "peak_mcap": 1254444,
     "profile": "migrated",
@@ -6400,7 +6400,7 @@
      "vol_m5": 15596.59
     },
     "id": "8cd0eae6",
-    "last_mcap": 210834,
+    "last_mcap": 214434,
     "missing": 0,
     "peak_mcap": 256661,
     "profile": "migrated",
@@ -6412,7 +6412,7 @@
     "tf": "minute",
     "token": "2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump",
     "tp_done": [],
-    "trough_mcap": 158347,
+    "trough_mcap": 131283,
     "units": 3.9611885199039514e-05,
     "units_left": 3.9611885199039514e-05
    }
@@ -66282,5 +66282,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8471
+ "runs": 8473
 }
