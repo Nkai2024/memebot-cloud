@@ -775,7 +775,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 06:26:42 UTC",
+ "last_run": "2026-12-01 06:36:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -5798,21 +5798,23 @@
      "vol_m5": 8745.18
     },
     "id": "5485cb1b",
-    "last_mcap": 103888,
+    "last_mcap": 133303,
     "missing": 0,
-    "peak_mcap": 122314,
+    "peak_mcap": 133303,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.92648693419822,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "MUGFOLD",
     "tf": "minute",
     "token": "DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 76432,
     "units": 9.862133474317784e-05,
-    "units_left": 9.862133474317784e-05
+    "units_left": 2.958640042295335e-05
    },
    "5a949e58": {
     "chain": "solana",
@@ -5852,7 +5854,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 802444,
+    "last_mcap": 772649,
     "missing": 0,
     "peak_mcap": 1021696,
     "profile": "migrated",
@@ -65736,5 +65738,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8306
+ "runs": 8308
 }
