@@ -531,15 +531,6 @@
    "profile": "migrated",
    "symbol": "Elonmas"
   },
-  "solana:DXkCsXhXeh2xTfQ8Um8dicQcwseTfuHvDwriTcJLpump": {
-   "count": 1,
-   "first_mcap": 69302,
-   "first_ts": 1795505652.8850586,
-   "last_mcap": 69302,
-   "last_ts": 1795505652.8850586,
-   "profile": "migrated",
-   "symbol": "Satoshi"
-  },
   "solana:DrBCGJscM3ziBRd2CDt5dV9W1rCVAimVZ78BxrN8pump": {
    "count": 1,
    "first_mcap": 91144,
@@ -784,10 +775,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 07:31:42 UTC",
+ "last_run": "2026-12-01 07:41:42 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -5927,7 +5918,7 @@
      "vol_m5": 4916.91
     },
     "id": "35930dcb",
-    "last_mcap": 1209251,
+    "last_mcap": 1265275,
     "missing": 0,
     "peak_mcap": 1282877,
     "profile": "survivor",
@@ -5981,7 +5972,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 963599,
+    "last_mcap": 992957,
     "missing": 0,
     "peak_mcap": 1021696,
     "profile": "migrated",
@@ -65865,5 +65856,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8319
+ "runs": 8321
 }
