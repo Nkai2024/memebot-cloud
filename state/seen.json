@@ -693,15 +693,6 @@
    "profile": "migrated",
    "symbol": "SHHFT"
   },
-  "solana:Gy5BUDnpJMWRsNVKh9sRtsBGunFXKKrbroQRoydQpump": {
-   "count": 1,
-   "first_mcap": 187006,
-   "first_ts": 1795481669.318342,
-   "last_mcap": 187006,
-   "last_ts": 1795481669.318342,
-   "profile": "migrated",
-   "symbol": "Jesus"
-  },
   "solana:H2PjSbA2365uxBUJ3EBePSm67AYPuRMgcyswBnrVpump": {
    "count": 1,
    "first_mcap": 565144,
@@ -775,7 +766,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 00:42:13 UTC",
+ "last_run": "2026-12-01 00:57:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -5620,7 +5611,7 @@
      "vol_m5": 24427.83
     },
     "id": "18b0747a",
-    "last_mcap": 86303,
+    "last_mcap": 104683,
     "missing": 0,
     "peak_mcap": 243031,
     "profile": "migrated",
@@ -5676,9 +5667,9 @@
      "vol_m5": 4521.06
     },
     "id": "ec360189",
-    "last_mcap": 2058477,
+    "last_mcap": 2242386,
     "missing": 0,
-    "peak_mcap": 2130318,
+    "peak_mcap": 2260169,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -65558,5 +65549,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8237
+ "runs": 8240
 }
