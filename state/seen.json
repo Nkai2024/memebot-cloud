@@ -495,6 +495,15 @@
    "profile": "migrated",
    "symbol": "CUMASS"
   },
+  "solana:CWQ24kZuMQNVQdojNATvdKbaPKwgw6wM8SoXFCcNsFuM": {
+   "count": 1,
+   "first_mcap": 143478,
+   "first_ts": 1796147117.221964,
+   "last_mcap": 143478,
+   "last_ts": 1796147117.221964,
+   "profile": "migrated",
+   "symbol": "TOY"
+  },
   "solana:ChYn9ZpCUzrwd8rcpUtr7K7iKgDWUfJijM4xwxBCpump": {
    "count": 1,
    "first_mcap": 194614,
@@ -775,10 +784,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 17:35:51 UTC",
+ "last_run": "2026-12-01 17:45:34 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -6210,7 +6219,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 1045262,
+    "last_mcap": 959866,
     "missing": 0,
     "peak_mcap": 1254444,
     "profile": "migrated",
@@ -6227,6 +6236,60 @@
     "trough_mcap": 318409,
     "units": 2.6758177795677863e-05,
     "units_left": 8.027453338703361e-06
+   },
+   "7a9d7dcb": {
+    "chain": "solana",
+    "created_ts": 1796147117.2219803,
+    "entry_mcap": 143478,
+    "entry_ts": 1796147117.2219803,
+    "features": {
+     "age_min": 18.1773672858874,
+     "boosts": 0,
+     "buys_h1": 5569,
+     "buys_h24": 5569,
+     "buys_m5": 1149,
+     "change_h1": 383,
+     "change_h24": 383,
+     "change_h6": 383,
+     "change_m5": 85.16,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.1869027779345602,
+     "insiders": 0,
+     "liquidity": 27111.65,
+     "lp_locked_pct": 100,
+     "mcap": 143478,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.08192819119964322,
+     "score": 78,
+     "sells_h1": 4439,
+     "sells_h24": 4439,
+     "sells_m5": 910,
+     "top1": 2.9629470734318843,
+     "top10": 20.995546533600475,
+     "top5": 12.57659828937568,
+     "txns_h24": 10008,
+     "vol_h1": 359778.13,
+     "vol_h24": 359778.13,
+     "vol_m5": 69780.6
+    },
+    "id": "7a9d7dcb",
+    "last_mcap": 130367,
+    "missing": 0,
+    "peak_mcap": 143478,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "TOY",
+    "tf": "minute",
+    "token": "CWQ24kZuMQNVQdojNATvdKbaPKwgw6wM8SoXFCcNsFuM",
+    "tp_done": [],
+    "trough_mcap": 130367,
+    "units": 6.760618352639428e-05,
+    "units_left": 6.760618352639428e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -66092,5 +66155,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8440
+ "runs": 8442
 }
