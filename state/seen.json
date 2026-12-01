@@ -5629,7 +5629,7 @@
      "vol_m5": 24427.83
     },
     "id": "18b0747a",
-    "last_mcap": 73138,
+    "last_mcap": 73340,
     "missing": 0,
     "peak_mcap": 243031,
     "profile": "migrated",
@@ -5685,7 +5685,7 @@
      "vol_m5": 63825.39
     },
     "id": "18f1fc0b",
-    "last_mcap": 196668,
+    "last_mcap": 196607,
     "missing": 0,
     "peak_mcap": 227444,
     "profile": "migrated",
@@ -5741,7 +5741,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 687016,
+    "last_mcap": 649660,
     "missing": 0,
     "peak_mcap": 706288,
     "profile": "migrated",
@@ -5797,7 +5797,7 @@
      "vol_m5": 4521.06
     },
     "id": "ec360189",
-    "last_mcap": 1732417,
+    "last_mcap": 1707870,
     "missing": 0,
     "peak_mcap": 2260169,
     "profile": "survivor",
