@@ -288,6 +288,15 @@
    "profile": "migrated",
    "symbol": "COMM"
   },
+  "solana:8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump": {
+   "count": 1,
+   "first_mcap": 123938,
+   "first_ts": 1796088122.0471961,
+   "last_mcap": 123938,
+   "last_ts": 1796088122.0471961,
+   "profile": "migrated",
+   "symbol": "LMSM"
+  },
   "solana:8ob6WB1VTJasK2r6EjzbMyJ5Zv8bd6jDsTtahvxunyLV": {
    "count": 1,
    "first_mcap": 105186,
@@ -766,7 +775,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 01:17:12 UTC",
+ "last_run": "2026-12-01 01:27:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -5611,7 +5620,7 @@
      "vol_m5": 24427.83
     },
     "id": "18b0747a",
-    "last_mcap": 117642,
+    "last_mcap": 108323,
     "missing": 0,
     "peak_mcap": 243031,
     "profile": "migrated",
@@ -5628,6 +5637,62 @@
     "trough_mcap": 53434,
     "units": 0.00017447298366788977,
     "units_left": 5.234189510036695e-05
+   },
+   "18f1fc0b": {
+    "chain": "solana",
+    "created_ts": 1796088122.0472155,
+    "entry_mcap": 123938,
+    "entry_ts": 1796088122.0472155,
+    "features": {
+     "age_min": 28.774612458546958,
+     "boosts": 0,
+     "buys_h1": 6074,
+     "buys_h24": 6074,
+     "buys_m5": 839,
+     "change_h1": 305,
+     "change_h24": 305,
+     "change_h6": 305,
+     "change_m5": 15.93,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.058406851240930674,
+     "insiders": 0,
+     "liquidity": 25785.57,
+     "lp_locked_pct": 100,
+     "mcap": 123938,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.27678280409898276,
+     "score": 76,
+     "sells_h1": 5489,
+     "sells_h24": 5489,
+     "sells_m5": 822,
+     "top1": 2.8583564795139385,
+     "top10": 21.782259556864716,
+     "top5": 12.82421276461747,
+     "txns_h24": 11563,
+     "vol_h1": 433179.53,
+     "vol_h24": 433179.53,
+     "vol_m5": 63825.39
+    },
+    "id": "18f1fc0b",
+    "last_mcap": 188691,
+    "missing": 0,
+    "peak_mcap": 192210,
+    "profile": "migrated",
+    "realized": 10.214403354903258,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "LMSM",
+    "tf": "minute",
+    "token": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 114958,
+    "units": 7.826493892107344e-05,
+    "units_left": 2.3479481676322035e-05
    },
    "ec360189": {
     "chain": "solana",
@@ -5667,7 +5732,7 @@
      "vol_m5": 4521.06
     },
     "id": "ec360189",
-    "last_mcap": 1981609,
+    "last_mcap": 2028577,
     "missing": 0,
     "peak_mcap": 2260169,
     "profile": "survivor",
@@ -65549,5 +65614,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8244
+ "runs": 8246
 }
