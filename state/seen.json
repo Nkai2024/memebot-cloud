@@ -702,6 +702,15 @@
    "profile": "migrated",
    "symbol": "MAYA"
   },
+  "solana:H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump": {
+   "count": 1,
+   "first_mcap": 110163,
+   "first_ts": 1796108212.157184,
+   "last_mcap": 110163,
+   "last_ts": 1796108212.157184,
+   "profile": "migrated",
+   "symbol": "PIGOGO"
+  },
   "solana:H4eqZumNhGk7LKLB5QpJb84EYZ1yHbEg9HiwwLqkpump": {
    "count": 1,
    "first_mcap": 597850,
@@ -775,10 +784,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 06:46:42 UTC",
+ "last_run": "2026-12-01 06:57:03 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -5798,9 +5807,9 @@
      "vol_m5": 8745.18
     },
     "id": "5485cb1b",
-    "last_mcap": 130375,
+    "last_mcap": 105996,
     "missing": 0,
-    "peak_mcap": 152420,
+    "peak_mcap": 160551,
     "profile": "migrated",
     "realized": 8.92648693419822,
     "size": 10,
@@ -5854,7 +5863,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 791676,
+    "last_mcap": 886749,
     "missing": 0,
     "peak_mcap": 1021696,
     "profile": "migrated",
@@ -5871,6 +5880,60 @@
     "trough_mcap": 318409,
     "units": 2.6758177795677863e-05,
     "units_left": 8.027453338703361e-06
+   },
+   "f5d8c135": {
+    "chain": "solana",
+    "created_ts": 1796108212.1572142,
+    "entry_mcap": 110163,
+    "entry_ts": 1796108212.1572142,
+    "features": {
+     "age_min": 16.536430748303733,
+     "boosts": 0,
+     "buys_h1": 4752,
+     "buys_h24": 4752,
+     "buys_m5": 3955,
+     "change_h1": 261,
+     "change_h24": 261,
+     "change_h6": 261,
+     "change_m5": 39.9,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.014332391701671537,
+     "insiders": 0,
+     "liquidity": 22804.77,
+     "lp_locked_pct": 100,
+     "mcap": 110163,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.1364014277067547,
+     "score": 86,
+     "sells_h1": 4272,
+     "sells_h24": 4272,
+     "sells_m5": 3592,
+     "top1": 2.930509914335007,
+     "top10": 8.726646218922262,
+     "top5": 5.654197746947015,
+     "txns_h24": 9024,
+     "vol_h1": 78808.46,
+     "vol_h24": 78808.46,
+     "vol_m5": 25681.05
+    },
+    "id": "f5d8c135",
+    "last_mcap": 92752,
+    "missing": 0,
+    "peak_mcap": 110163,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "PIGOGO",
+    "tf": "minute",
+    "token": "H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump",
+    "tp_done": [],
+    "trough_mcap": 87730,
+    "units": 8.80513421021577e-05,
+    "units_left": 8.80513421021577e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -65738,5 +65801,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8310
+ "runs": 8312
 }
