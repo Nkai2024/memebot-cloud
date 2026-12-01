@@ -784,7 +784,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 03:06:42 UTC",
+ "last_run": "2026-12-01 03:16:45 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -5647,12 +5647,10 @@
     "trough_mcap": 114958,
     "units": 7.826493892107344e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-11-30",
-  "positions": {
-   "18b0747a": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796094678.2024016,
     "created_ts": 1796073721.5445867,
     "entry_mcap": 55596,
     "entry_ts": 1796073721.5445867,
@@ -5689,13 +5687,16 @@
      "vol_m5": 24427.83
     },
     "id": "18b0747a",
-    "last_mcap": 68736,
+    "last_mcap": 55370,
     "missing": 0,
     "peak_mcap": 243031,
+    "pnl": 1.674227412044031,
+    "pnl_pct": 16.742274120440314,
     "profile": "migrated",
-    "realized": 8.863001802287933,
+    "realized": 11.674227412044031,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "geeg",
     "tf": "minute",
@@ -5705,8 +5706,11 @@
     ],
     "trough_mcap": 53434,
     "units": 0.00017447298366788977,
-    "units_left": 5.234189510036695e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-11-30",
+  "positions": {
    "5a949e58": {
     "chain": "solana",
     "created_ts": 1796089021.595617,
@@ -5745,9 +5749,9 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 893975,
+    "last_mcap": 812391,
     "missing": 0,
-    "peak_mcap": 893975,
+    "peak_mcap": 952886,
     "profile": "migrated",
     "realized": 8.617535806855608,
     "size": 10,
@@ -5801,7 +5805,7 @@
      "vol_m5": 4521.06
     },
     "id": "ec360189",
-    "last_mcap": 1832819,
+    "last_mcap": 1734042,
     "missing": 0,
     "peak_mcap": 2260169,
     "profile": "survivor",
@@ -65682,5 +65686,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8266
+ "runs": 8268
 }
