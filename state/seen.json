@@ -5918,9 +5918,9 @@
      "vol_m5": 4916.91
     },
     "id": "35930dcb",
-    "last_mcap": 1316225,
+    "last_mcap": 1346488,
     "missing": 0,
-    "peak_mcap": 1327154,
+    "peak_mcap": 1346488,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -5972,7 +5972,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 891800,
+    "last_mcap": 909404,
     "missing": 0,
     "peak_mcap": 1021696,
     "profile": "migrated",
