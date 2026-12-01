@@ -136,11 +136,11 @@
    "symbol": "Holders"
   },
   "solana:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": {
-   "count": 1,
+   "count": 2,
    "first_mcap": 1792755,
    "first_ts": 1796082421.9584231,
-   "last_mcap": 1792755,
-   "last_ts": 1796082421.9584231,
+   "last_mcap": 1226495,
+   "last_ts": 1796109711.4970164,
    "profile": "survivor",
    "symbol": "GROKTIMUS"
   },
@@ -784,10 +784,10 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 07:11:44 UTC",
+ "last_run": "2026-12-01 07:22:03 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -5825,12 +5825,10 @@
     "trough_mcap": 75434,
     "units": 8.80513421021577e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-11-30",
-  "positions": {
-   "5485cb1b": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796109198.3024561,
     "created_ts": 1796100092.7047274,
     "entry_mcap": 98356,
     "entry_ts": 1796100092.7047274,
@@ -5867,13 +5865,16 @@
      "vol_m5": 8745.18
     },
     "id": "5485cb1b",
-    "last_mcap": 104798,
+    "last_mcap": 96241,
     "missing": 0,
     "peak_mcap": 160551,
+    "pnl": 1.6884889544105093,
+    "pnl_pct": 16.884889544105096,
     "profile": "migrated",
-    "realized": 8.92648693419822,
+    "realized": 11.68848895441051,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "MUGFOLD",
     "tf": "minute",
@@ -5883,7 +5884,64 @@
     ],
     "trough_mcap": 76432,
     "units": 9.862133474317784e-05,
-    "units_left": 2.958640042295335e-05
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-11-30",
+  "positions": {
+   "35930dcb": {
+    "chain": "solana",
+    "created_ts": 1796109711.4970455,
+    "entry_mcap": 1226495,
+    "entry_ts": 1796109711.4970455,
+    "features": {
+     "age_min": 1979.3940465609232,
+     "boosts": 500,
+     "buys_h1": 6430,
+     "buys_h24": 129832,
+     "buys_m5": 501,
+     "change_h1": -1.57,
+     "change_h24": 15.59,
+     "change_h6": -38.55,
+     "change_m5": -5.82,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.1021966796194021,
+     "insiders": 0,
+     "liquidity": 85941.7,
+     "lp_locked_pct": 100,
+     "mcap": 1226495,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.4915890865247867,
+     "score": 72,
+     "sells_h1": 2954,
+     "sells_h24": 84924,
+     "sells_m5": 269,
+     "top1": 1.608289835869015,
+     "top10": 15.984447107746973,
+     "top5": 8.01498777534061,
+     "txns_h24": 214756,
+     "vol_h1": 53184.69,
+     "vol_h24": 1667179.79,
+     "vol_m5": 4916.91
+    },
+    "id": "35930dcb",
+    "last_mcap": 1226495,
+    "missing": 0,
+    "peak_mcap": 1226495,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "GROKTIMUS",
+    "tf": "hour",
+    "token": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+    "tp_done": [],
+    "trough_mcap": 1226495,
+    "units": 7.90871548599872e-06,
+    "units_left": 7.90871548599872e-06
    },
    "5a949e58": {
     "chain": "solana",
@@ -5923,7 +5981,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 822465,
+    "last_mcap": 819655,
     "missing": 0,
     "peak_mcap": 1021696,
     "profile": "migrated",
@@ -65807,5 +65865,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8315
+ "runs": 8317
 }
