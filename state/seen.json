@@ -829,11 +829,11 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-01 21:59:52 UTC",
+ "last_run": "2026-12-01 22:09:51 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -6512,12 +6512,10 @@
     "trough_mcap": 73369,
     "units": 6.294777281694528e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-01",
-  "positions": {
-   "39638d99": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796162486.385069,
     "created_ts": 1796162079.589149,
     "entry_mcap": 339803,
     "entry_ts": 1796162079.589149,
@@ -6554,22 +6552,28 @@
      "vol_m5": 80057.84
     },
     "id": "39638d99",
-    "last_mcap": 184137,
+    "last_mcap": 143066,
     "missing": 0,
     "peak_mcap": 361041,
+    "pnl": -6.038563538285419,
+    "pnl_pct": -60.38563538285418,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.961436461714581,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "cleudia",
     "tf": "minute",
     "token": "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
     "tp_done": [],
-    "trough_mcap": 184137,
+    "trough_mcap": 143066,
     "units": 2.854595162491208e-05,
-    "units_left": 2.854595162491208e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-01",
+  "positions": {
    "5a949e58": {
     "chain": "solana",
     "created_ts": 1796089021.595617,
@@ -6608,7 +6612,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 925643,
+    "last_mcap": 914636,
     "missing": 0,
     "peak_mcap": 1254444,
     "profile": "migrated",
@@ -6664,21 +6668,23 @@
      "vol_m5": 22514.42
     },
     "id": "e8006b9f",
-    "last_mcap": 55097,
+    "last_mcap": 112069,
     "missing": 0,
-    "peak_mcap": 76005,
+    "peak_mcap": 129153,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.28260582856391,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "OFFCUT",
     "tf": "minute",
     "token": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
-    "tp_done": [],
-    "trough_mcap": 49565,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 42384,
     "units": 0.00012762318268534964,
-    "units_left": 0.00012762318268534964
+    "units_left": 3.828695480560489e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -66546,5 +66552,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8493
+ "runs": 8495
 }
