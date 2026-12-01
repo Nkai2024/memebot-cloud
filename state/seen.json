@@ -99,15 +99,6 @@
    "profile": "migrated",
    "symbol": "PERRO"
   },
-  "solana:4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump": {
-   "count": 1,
-   "first_mcap": 1066295,
-   "first_ts": 1795525415.9988012,
-   "last_mcap": 1066295,
-   "last_ts": 1795525415.9988012,
-   "profile": "survivor",
-   "symbol": "cateball"
-  },
   "solana:4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump": {
    "count": 1,
    "first_mcap": 101011,
@@ -775,7 +766,7 @@
    "symbol": "Dragon"
   }
  },
- "last_run": "2026-12-01 13:01:04 UTC",
+ "last_run": "2026-12-01 13:11:03 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -6050,12 +6041,10 @@
     "trough_mcap": 1725,
     "units": 0.00013682206079413216,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-11-30",
-  "positions": {
-   "20051aa4": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796130759.2374861,
     "created_ts": 1796128853.1365635,
     "entry_mcap": 57812,
     "entry_ts": 1796128853.1365635,
@@ -6092,22 +6081,28 @@
      "vol_m5": 34659.91
     },
     "id": "20051aa4",
-    "last_mcap": 54539,
+    "last_mcap": 16997,
     "missing": 0,
     "peak_mcap": 64954,
+    "pnl": -7.233709731543625,
+    "pnl_pct": -72.33709731543625,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 2.7662902684563755,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "PUMPTRA",
     "tf": "minute",
     "token": "FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA",
     "tp_done": [],
-    "trough_mcap": 41331,
+    "trough_mcap": 16997,
     "units": 0.00016778523489932885,
-    "units_left": 0.00016778523489932885
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-11-30",
+  "positions": {
    "5a949e58": {
     "chain": "solana",
     "created_ts": 1796089021.595617,
@@ -6146,7 +6141,7 @@
      "vol_m5": 7706.36
     },
     "id": "5a949e58",
-    "last_mcap": 873662,
+    "last_mcap": 1009332,
     "missing": 0,
     "peak_mcap": 1108008,
     "profile": "migrated",
@@ -66031,5 +66026,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8385
+ "runs": 8387
 }
