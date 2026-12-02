@@ -838,7 +838,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 01:14:11 UTC",
+ "last_run": "2026-12-02 01:29:11 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -6741,7 +6741,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 730512,
+    "last_mcap": 555582,
     "missing": 0,
     "peak_mcap": 796191,
     "profile": "migrated",
@@ -6795,9 +6795,9 @@
      "vol_m5": 9019.09
     },
     "id": "58b7719a",
-    "last_mcap": 81582,
+    "last_mcap": 69719,
     "missing": 0,
-    "peak_mcap": 98454,
+    "peak_mcap": 100823,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -6849,21 +6849,23 @@
      "vol_m5": 104835.12
     },
     "id": "eb5abf0e",
-    "last_mcap": 71446,
+    "last_mcap": 190292,
     "missing": 0,
-    "peak_mcap": 100837,
+    "peak_mcap": 190292,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.272610151013485,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "Forever",
     "tf": "minute",
     "token": "E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 64625,
     "units": 0.00011190456962886906,
-    "units_left": 0.00011190456962886906
+    "units_left": 3.357137088866072e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -66729,5 +66731,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8532
+ "runs": 8535
 }
