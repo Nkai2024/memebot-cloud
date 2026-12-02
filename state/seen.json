@@ -90,6 +90,15 @@
    "profile": "migrated",
    "symbol": "DELIA"
   },
+  "solana:3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump": {
+   "count": 1,
+   "first_mcap": 71775,
+   "first_ts": 1796212716.7408981,
+   "last_mcap": 71775,
+   "last_ts": 1796212716.7408981,
+   "profile": "migrated",
+   "symbol": "Social"
+  },
   "solana:4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump": {
    "count": 1,
    "first_mcap": 101011,
@@ -829,10 +838,10 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 11:53:47 UTC",
+ "last_run": "2026-12-02 12:03:47 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -7044,6 +7053,64 @@
     "trough_mcap": 23262,
     "units": 0.00019095615882827724,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1796213063.2288716,
+    "created_ts": 1796212716.740919,
+    "entry_mcap": 71775,
+    "entry_ts": 1796212716.740919,
+    "features": {
+     "age_min": 25.839113036791485,
+     "boosts": 0,
+     "buys_h1": 2619,
+     "buys_h24": 2619,
+     "buys_m5": 384,
+     "change_h1": 118,
+     "change_h24": 118,
+     "change_h6": 118,
+     "change_m5": 14.22,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.14192933216480794,
+     "insiders": 0,
+     "liquidity": 18296.56,
+     "lp_locked_pct": 100,
+     "mcap": 71775,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.26883285428412457,
+     "score": 70,
+     "sells_h1": 2010,
+     "sells_h24": 2010,
+     "sells_m5": 304,
+     "top1": 3.1685521739457503,
+     "top10": 21.424712237831216,
+     "top5": 13.845239619133423,
+     "txns_h24": 4629,
+     "vol_h1": 140853.82,
+     "vol_h24": 140853.82,
+     "vol_m5": 18571.93
+    },
+    "id": "8b17cf84",
+    "last_mcap": 33505,
+    "missing": 0,
+    "peak_mcap": 74915,
+    "pnl": -5.607822431208638,
+    "pnl_pct": -56.07822431208638,
+    "profile": "migrated",
+    "realized": 4.392177568791362,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "Social",
+    "tf": "minute",
+    "token": "3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump",
+    "tp_done": [],
+    "trough_mcap": 33505,
+    "units": 0.00013514454893765238,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-01",
@@ -7086,7 +7153,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 2117597,
+    "last_mcap": 2175133,
     "missing": 0,
     "peak_mcap": 2455205,
     "profile": "migrated",
@@ -66970,5 +67037,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8660
+ "runs": 8662
 }
