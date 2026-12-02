@@ -54,15 +54,6 @@
    "profile": "migrated",
    "symbol": "BOOBILLIONS"
   },
-  "solana:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": {
-   "count": 1,
-   "first_mcap": 1085750,
-   "first_ts": 1795593760.6409929,
-   "last_mcap": 1085750,
-   "last_ts": 1795593760.6409929,
-   "profile": "survivor",
-   "symbol": "JIMMY"
-  },
   "solana:3QVBSB2kuJiQ75Po8qq4eV7msNFo7jMn22wfKuCTpump": {
    "count": 1,
    "first_mcap": 96838,
@@ -847,7 +838,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 07:49:11 UTC",
+ "last_run": "2026-12-02 08:04:11 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -7104,7 +7095,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 2089152,
+    "last_mcap": 2094373,
     "missing": 0,
     "peak_mcap": 2271233,
     "profile": "migrated",
@@ -66988,5 +66979,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8611
+ "runs": 8614
 }
