@@ -162,15 +162,6 @@
    "profile": "migrated",
    "symbol": "Criminul"
   },
-  "solana:67eH4F62kKZ45wfgWMRuu8GNCFP9kN6uFcNvJWBgpump": {
-   "count": 1,
-   "first_mcap": 96832,
-   "first_ts": 1795630384.377073,
-   "last_mcap": 96832,
-   "last_ts": 1795630384.377073,
-   "profile": "migrated",
-   "symbol": "RECORDEGG"
-  },
   "solana:6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump": {
    "count": 1,
    "first_mcap": 75022,
@@ -179,15 +170,6 @@
    "last_ts": 1795820958.152132,
    "profile": "migrated",
    "symbol": "SPEC"
-  },
-  "solana:6F2FyeyphDn62TFkXXpisUCohotPArgiM1kVXsPNpump": {
-   "count": 1,
-   "first_mcap": 186723,
-   "first_ts": 1795630390.7409163,
-   "last_mcap": 186723,
-   "last_ts": 1795630390.7409163,
-   "profile": "migrated",
-   "symbol": "GRAUDIA"
   },
   "solana:73R7L2jLfnweJTXxTiccHMZV6mECaVELPUy3PkHopump": {
    "count": 1,
@@ -892,10 +874,10 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 18:08:24 UTC",
+ "last_run": "2026-12-02 18:18:18 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -7522,6 +7504,66 @@
     "trough_mcap": 2910,
     "units": 8.329969857531752e-05,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1796235473.4735572,
+    "created_ts": 1796234887.2011733,
+    "entry_mcap": 231099,
+    "entry_ts": 1796234887.2011733,
+    "features": {
+     "age_min": 33.52857522169749,
+     "boosts": 0,
+     "buys_h1": 1745,
+     "buys_h24": 1745,
+     "buys_m5": 226,
+     "change_h1": 538,
+     "change_h24": 538,
+     "change_h6": 538,
+     "change_m5": 11.55,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 1.0,
+     "insiders": 0,
+     "liquidity": 33582.54,
+     "lp_locked_pct": 100,
+     "mcap": 231099,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2312021962786424,
+     "score": 75,
+     "sells_h1": 332,
+     "sells_h24": 332,
+     "sells_m5": 42,
+     "top1": 0.5957719863454901,
+     "top10": 5.043746982370882,
+     "top5": 2.7660041562264337,
+     "txns_h24": 2077,
+     "vol_h1": 217647.12,
+     "vol_h24": 217647.12,
+     "vol_m5": 21039.1
+    },
+    "id": "f860980b",
+    "last_mcap": 200401,
+    "missing": 0,
+    "peak_mcap": 367887,
+    "pnl": 2.932492355224383,
+    "pnl_pct": 29.32492355224383,
+    "profile": "migrated",
+    "realized": 12.932492355224383,
+    "reason": "moon bag stopped at entry",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "MOONDOG",
+    "tf": "minute",
+    "token": "Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 155055,
+    "units": 4.197335341130857e-05,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-01",
@@ -7564,7 +7606,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 2147276,
+    "last_mcap": 2181858,
     "missing": 0,
     "peak_mcap": 2703261,
     "profile": "migrated",
@@ -7620,7 +7662,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 152092,
+    "last_mcap": 139880,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -7637,60 +7679,6 @@
     "trough_mcap": 59824,
     "units": 0.00016214228403316393,
     "units_left": 4.864268520994919e-05
-   },
-   "f860980b": {
-    "chain": "solana",
-    "created_ts": 1796234887.2011733,
-    "entry_mcap": 231099,
-    "entry_ts": 1796234887.2011733,
-    "features": {
-     "age_min": 33.52857522169749,
-     "boosts": 0,
-     "buys_h1": 1745,
-     "buys_h24": 1745,
-     "buys_m5": 226,
-     "change_h1": 538,
-     "change_h24": 538,
-     "change_h6": 538,
-     "change_m5": 11.55,
-     "creator_pct": 0.0,
-     "dex": "pumpswap",
-     "first_candle_share": 1.0,
-     "insiders": 0,
-     "liquidity": 33582.54,
-     "lp_locked_pct": 100,
-     "mcap": 231099,
-     "n_socials": 2,
-     "n_warn": 0,
-     "retracement_now": 0.2312021962786424,
-     "score": 75,
-     "sells_h1": 332,
-     "sells_h24": 332,
-     "sells_m5": 42,
-     "top1": 0.5957719863454901,
-     "top10": 5.043746982370882,
-     "top5": 2.7660041562264337,
-     "txns_h24": 2077,
-     "vol_h1": 217647.12,
-     "vol_h24": 217647.12,
-     "vol_m5": 21039.1
-    },
-    "id": "f860980b",
-    "last_mcap": 231099,
-    "missing": 0,
-    "peak_mcap": 231099,
-    "profile": "migrated",
-    "realized": 0.0,
-    "size": 10,
-    "status": "open",
-    "strategy": "INSTANT",
-    "symbol": "MOONDOG",
-    "tf": "minute",
-    "token": "Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump",
-    "tp_done": [],
-    "trough_mcap": 231099,
-    "units": 4.197335341130857e-05,
-    "units_left": 4.197335341130857e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -67555,5 +67543,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8735
+ "runs": 8737
 }
