@@ -540,15 +540,6 @@
    "profile": "migrated",
    "symbol": "Elonmas"
   },
-  "solana:CkwFsrupdFHzo5kYk8b5W47CVx1v5ymzeu6BBoDjpump": {
-   "count": 1,
-   "first_mcap": 95888,
-   "first_ts": 1795578760.4560819,
-   "last_mcap": 95888,
-   "last_ts": 1795578760.4560819,
-   "profile": "migrated",
-   "symbol": "YUMA"
-  },
   "solana:DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump": {
    "count": 1,
    "first_mcap": 98356,
@@ -838,7 +829,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 03:49:11 UTC",
+ "last_run": "2026-12-02 03:59:11 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -6919,7 +6910,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 1893871,
+    "last_mcap": 1738245,
     "missing": 0,
     "peak_mcap": 2102905,
     "profile": "migrated",
@@ -66801,5 +66792,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8563
+ "runs": 8565
 }
