@@ -297,15 +297,6 @@
    "profile": "migrated",
    "symbol": "FlipFlop"
   },
-  "solana:96qfge1RkUWhSsv8i9V4QZFANGypKEe1u7pzCDGGpump": {
-   "count": 1,
-   "first_mcap": 131436,
-   "first_ts": 1795596160.612611,
-   "last_mcap": 131436,
-   "last_ts": 1795596160.612611,
-   "profile": "migrated",
-   "symbol": "HELIORA"
-  },
   "solana:99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump": {
    "count": 1,
    "first_mcap": 389425,
@@ -838,7 +829,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 08:34:26 UTC",
+ "last_run": "2026-12-02 08:44:45 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -7095,7 +7086,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 2140374,
+    "last_mcap": 2046131,
     "missing": 0,
     "peak_mcap": 2283778,
     "profile": "migrated",
@@ -66979,5 +66970,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8620
+ "runs": 8622
 }
