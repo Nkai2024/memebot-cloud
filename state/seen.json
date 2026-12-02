@@ -144,6 +144,15 @@
    "profile": "migrated",
    "symbol": "Riku"
   },
+  "solana:5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump": {
+   "count": 1,
+   "first_mcap": 66839,
+   "first_ts": 1796223816.819434,
+   "last_mcap": 66839,
+   "last_ts": 1796223816.819434,
+   "profile": "migrated",
+   "symbol": "Blueberry"
+  },
   "solana:5qYyTjP1Y2xfSUUayyEfXP5mxxBg1CEKcdPvmYEApump": {
    "count": 1,
    "first_mcap": 53992,
@@ -865,7 +874,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 14:58:47 UTC",
+ "last_run": "2026-12-02 15:13:47 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -7298,7 +7307,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 2159841,
+    "last_mcap": 2098829,
     "missing": 0,
     "peak_mcap": 2703261,
     "profile": "migrated",
@@ -7315,6 +7324,60 @@
     "trough_mcap": 419825,
     "units": 1.4631195821209802e-05,
     "units_left": 4.389358746362942e-06
+   },
+   "4fe304fa": {
+    "chain": "solana",
+    "created_ts": 1796223816.8194542,
+    "entry_mcap": 66839,
+    "entry_ts": 1796223816.8194542,
+    "features": {
+     "age_min": 26.491437963644664,
+     "boosts": 0,
+     "buys_h1": 3378,
+     "buys_h24": 3378,
+     "buys_m5": 409,
+     "change_h1": 129,
+     "change_h24": 129,
+     "change_h6": 129,
+     "change_m5": 5.02,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.10672021843241616,
+     "insiders": 0,
+     "liquidity": 17517.22,
+     "lp_locked_pct": 100,
+     "mcap": 66839,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.17341307041532708,
+     "score": 74,
+     "sells_h1": 1886,
+     "sells_h24": 1886,
+     "sells_m5": 271,
+     "top1": 0.6685882512881145,
+     "top10": 6.243674378311199,
+     "top5": 3.2227042692960417,
+     "txns_h24": 5264,
+     "vol_h1": 96415.83,
+     "vol_h24": 96415.83,
+     "vol_m5": 11571
+    },
+    "id": "4fe304fa",
+    "last_mcap": 68299,
+    "missing": 0,
+    "peak_mcap": 77594,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "Blueberry",
+    "tf": "minute",
+    "token": "5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump",
+    "tp_done": [],
+    "trough_mcap": 58613,
+    "units": 0.00014512485225691587,
+    "units_left": 0.00014512485225691587
    },
    "fa467a0e": {
     "chain": "solana",
@@ -7354,7 +7417,7 @@
      "vol_m5": 44201.33
     },
     "id": "fa467a0e",
-    "last_mcap": 61946,
+    "last_mcap": 72838,
     "missing": 0,
     "peak_mcap": 129293,
     "profile": "migrated",
@@ -7366,7 +7429,7 @@
     "tf": "minute",
     "token": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
     "tp_done": [],
-    "trough_mcap": 54768,
+    "trough_mcap": 52851,
     "units": 9.523716016533955e-05,
     "units_left": 9.523716016533955e-05
    }
@@ -67232,5 +67295,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8697
+ "runs": 8700
 }
