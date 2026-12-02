@@ -847,10 +847,10 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 23:02:49 UTC",
+ "last_run": "2026-12-02 23:12:43 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -7657,12 +7657,10 @@
     "trough_mcap": 166204,
     "units": 1.4631195821209802e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-02",
-  "positions": {
-   "502039a4": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796253199.1465292,
     "created_ts": 1796252553.7702348,
     "entry_mcap": 131649,
     "entry_ts": 1796252553.7702348,
@@ -7699,13 +7697,16 @@
      "vol_m5": 22045.22
     },
     "id": "502039a4",
-    "last_mcap": 215883,
+    "last_mcap": 125759,
     "missing": 0,
     "peak_mcap": 215883,
+    "pnl": 1.997448783507659,
+    "pnl_pct": 19.97448783507658,
     "profile": "migrated",
-    "realized": 9.301036890519486,
+    "realized": 11.997448783507659,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "GIGAPILL",
     "tf": "minute",
@@ -7713,10 +7714,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 131649,
+    "trough_mcap": 125759,
     "units": 7.368077235679724e-05,
-    "units_left": 2.2104231707039173e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-02",
+  "positions": {
    "60ae55fa": {
     "chain": "solana",
     "created_ts": 1796230710.8746939,
@@ -7755,7 +7759,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 139679,
+    "last_mcap": 125636,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -67634,5 +67638,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8794
+ "runs": 8796
 }
