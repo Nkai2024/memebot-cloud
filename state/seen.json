@@ -838,11 +838,11 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 02:54:11 UTC",
+ "last_run": "2026-12-02 03:04:11 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -6919,9 +6919,9 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 1268533,
+    "last_mcap": 1795389,
     "missing": 0,
-    "peak_mcap": 1412563,
+    "peak_mcap": 2102905,
     "profile": "migrated",
     "realized": 8.671628361441819,
     "size": 10,
@@ -66801,5 +66801,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8552
+ "runs": 8554
 }
