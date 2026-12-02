@@ -865,7 +865,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 14:38:47 UTC",
+ "last_run": "2026-12-02 14:48:47 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -7298,7 +7298,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 2121777,
+    "last_mcap": 2095644,
     "missing": 0,
     "peak_mcap": 2703261,
     "profile": "migrated",
@@ -7354,7 +7354,7 @@
      "vol_m5": 44201.33
     },
     "id": "fa467a0e",
-    "last_mcap": 104738,
+    "last_mcap": 72110,
     "missing": 0,
     "peak_mcap": 129293,
     "profile": "migrated",
@@ -7366,7 +7366,7 @@
     "tf": "minute",
     "token": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
     "tp_done": [],
-    "trough_mcap": 81893,
+    "trough_mcap": 54768,
     "units": 9.523716016533955e-05,
     "units_left": 9.523716016533955e-05
    }
@@ -67225,7 +67225,6 @@
   "solana:GEUULM43QbeFJ7p1Twodufx7bJDWNBibpwbKyETWpump": 1795725454.87043,
   "solana:GGatn9GfrvRgFMFZy9ZSaTsKmpwnzCTogmocLHCjpump": 1795841320.4210029,
   "solana:GXpQZkap4ExgQTTX4SXfETV7nt1YZKEZSakqos3hpump": 1795786830.9854772,
-  "solana:GbJCuSXQYRXYf8yxVV16yo4PBQ4H3FsT29fqkTSBpump": 1795618083.3551757,
   "solana:GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump": 1796149218.0149844,
   "solana:Gngq4r84xEJe5EssETLu9s9dhamSGTAWsmPbq7x2zjrt": 1795693429.8884196,
   "solana:H2iscCQ4RiZ5ufu3UTBS2VDrVqbNY8gN7eVSSASBpump": 1795638550.5480163,
@@ -67233,5 +67232,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8693
+ "runs": 8695
 }
