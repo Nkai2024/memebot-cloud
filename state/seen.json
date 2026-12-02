@@ -108,15 +108,6 @@
    "profile": "migrated",
    "symbol": "DELIA"
   },
-  "solana:4Di56UJzpnb7E4D7aLXFf7aLF5TrpJYv9Q3mR398pump": {
-   "count": 1,
-   "first_mcap": 49803,
-   "first_ts": 1795570524.0652623,
-   "last_mcap": 49803,
-   "last_ts": 1795570524.0652623,
-   "profile": "migrated",
-   "symbol": "PERRO"
-  },
   "solana:4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump": {
    "count": 1,
    "first_mcap": 101011,
@@ -838,7 +829,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 01:29:11 UTC",
+ "last_run": "2026-12-02 01:39:11 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -6741,7 +6732,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 555582,
+    "last_mcap": 681656,
     "missing": 0,
     "peak_mcap": 796191,
     "profile": "migrated",
@@ -6795,7 +6786,7 @@
      "vol_m5": 9019.09
     },
     "id": "58b7719a",
-    "last_mcap": 69719,
+    "last_mcap": 74165,
     "missing": 0,
     "peak_mcap": 100823,
     "profile": "migrated",
@@ -6849,9 +6840,9 @@
      "vol_m5": 104835.12
     },
     "id": "eb5abf0e",
-    "last_mcap": 190292,
+    "last_mcap": 155938,
     "missing": 0,
-    "peak_mcap": 190292,
+    "peak_mcap": 215434,
     "profile": "migrated",
     "realized": 9.272610151013485,
     "size": 10,
@@ -66731,5 +66722,5 @@
   "solana:Hvi9xTj6vWCypxEZh3mCbiS9Ywshex8LyYAdBt7Epump": 1795615983.3996973,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8535
+ "runs": 8537
 }
