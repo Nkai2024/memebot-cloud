@@ -243,6 +243,15 @@
    "profile": "migrated",
    "symbol": "DUCK"
   },
+  "solana:7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump": {
+   "count": 1,
+   "first_mcap": 131649,
+   "first_ts": 1796252553.7702148,
+   "last_mcap": 131649,
+   "last_ts": 1796252553.7702148,
+   "profile": "migrated",
+   "symbol": "GIGAPILL"
+  },
   "solana:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": {
    "count": 1,
    "first_mcap": 662967,
@@ -838,10 +847,10 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 22:52:43 UTC",
+ "last_run": "2026-12-02 23:02:49 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -7588,12 +7597,10 @@
     "trough_mcap": 147738,
     "units": 3.950733940470178e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-02",
-  "positions": {
-   "16653919": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796252659.1434524,
     "created_ts": 1796171940.8453772,
     "entry_mcap": 662967,
     "entry_ts": 1796171940.8453772,
@@ -7630,13 +7637,16 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 1197741,
+    "last_mcap": 166204,
     "missing": 0,
     "peak_mcap": 2703261,
+    "pnl": -0.6207285269100904,
+    "pnl_pct": -6.207285269100904,
     "profile": "migrated",
-    "realized": 8.671628361441819,
+    "realized": 9.37927147308991,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "CatBoy",
     "tf": "minute",
@@ -7644,9 +7654,68 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 419825,
+    "trough_mcap": 166204,
     "units": 1.4631195821209802e-05,
-    "units_left": 4.389358746362942e-06
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-02",
+  "positions": {
+   "502039a4": {
+    "chain": "solana",
+    "created_ts": 1796252553.7702348,
+    "entry_mcap": 131649,
+    "entry_ts": 1796252553.7702348,
+    "features": {
+     "age_min": 36.422241389751434,
+     "boosts": 0,
+     "buys_h1": 1722,
+     "buys_h24": 1722,
+     "buys_m5": 479,
+     "change_h1": 271,
+     "change_h24": 271,
+     "change_h6": 271,
+     "change_m5": 47.08,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.9161970404889512,
+     "insiders": 0,
+     "liquidity": 24943.02,
+     "lp_locked_pct": 100,
+     "mcap": 131649,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.23188493739619997,
+     "score": 80,
+     "sells_h1": 402,
+     "sells_h24": 402,
+     "sells_m5": 74,
+     "top1": 0.7395904259101215,
+     "top10": 5.633577585371172,
+     "top5": 3.046778761283589,
+     "txns_h24": 2124,
+     "vol_h1": 168381.66,
+     "vol_h24": 168381.66,
+     "vol_m5": 22045.22
+    },
+    "id": "502039a4",
+    "last_mcap": 215883,
+    "missing": 0,
+    "peak_mcap": 215883,
+    "profile": "migrated",
+    "realized": 9.301036890519486,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "GIGAPILL",
+    "tf": "minute",
+    "token": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 131649,
+    "units": 7.368077235679724e-05,
+    "units_left": 2.2104231707039173e-05
    },
    "60ae55fa": {
     "chain": "solana",
@@ -7686,7 +7755,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 123111,
+    "last_mcap": 139679,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -67565,5 +67634,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8792
+ "runs": 8794
 }
