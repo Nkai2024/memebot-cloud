@@ -126,6 +126,15 @@
    "profile": "survivor",
    "symbol": "GROKTIMUS"
   },
+  "solana:56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump": {
+   "count": 1,
+   "first_mcap": 245524,
+   "first_ts": 1796240887.3216422,
+   "last_mcap": 245524,
+   "last_ts": 1796240887.3216422,
+   "profile": "migrated",
+   "symbol": "CASINU"
+  },
   "solana:57sCZ82FwS5Dfs7FN9nshtU5Mkb3w1dqhmPUuCPvpump": {
    "count": 1,
    "first_mcap": 371588,
@@ -874,11 +883,11 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 19:43:17 UTC",
+ "last_run": "2026-12-02 19:58:17 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -7606,7 +7615,7 @@
      "vol_m5": 80597.81
     },
     "id": "16653919",
-    "last_mcap": 2199650,
+    "last_mcap": 1839731,
     "missing": 0,
     "peak_mcap": 2703261,
     "profile": "migrated",
@@ -7662,7 +7671,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 144297,
+    "last_mcap": 108345,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -7679,6 +7688,60 @@
     "trough_mcap": 59824,
     "units": 0.00016214228403316393,
     "units_left": 4.864268520994919e-05
+   },
+   "8cdcd7b8": {
+    "chain": "solana",
+    "created_ts": 1796240887.3216615,
+    "entry_mcap": 245524,
+    "entry_ts": 1796240887.3216615,
+    "features": {
+     "age_min": 40.262092463175456,
+     "boosts": 0,
+     "buys_h1": 2977,
+     "buys_h24": 2977,
+     "buys_m5": 627,
+     "change_h1": 579,
+     "change_h24": 579,
+     "change_h6": 579,
+     "change_m5": 36.09,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.7697087698760741,
+     "insiders": 0,
+     "liquidity": 34873.06,
+     "lp_locked_pct": 100,
+     "mcap": 245524,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2836096903367757,
+     "score": 70,
+     "sells_h1": 465,
+     "sells_h24": 465,
+     "sells_m5": 66,
+     "top1": 0.4013081402663517,
+     "top10": 3.692435198655309,
+     "top5": 1.8770276799830654,
+     "txns_h24": 3442,
+     "vol_h1": 230888.94,
+     "vol_h24": 230888.94,
+     "vol_m5": 17538.1
+    },
+    "id": "8cdcd7b8",
+    "last_mcap": 155954,
+    "missing": 0,
+    "peak_mcap": 245524,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "CASINU",
+    "tf": "minute",
+    "token": "56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump",
+    "tp_done": [],
+    "trough_mcap": 147738,
+    "units": 3.950733940470178e-05,
+    "units_left": 3.950733940470178e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -67545,5 +67608,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8754
+ "runs": 8757
 }
