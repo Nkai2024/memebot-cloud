@@ -856,10 +856,10 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-02 23:57:49 UTC",
+ "last_run": "2026-12-03 00:07:43 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -7826,9 +7826,9 @@
      "vol_m5": 23095.56
     },
     "id": "1186b6bb",
-    "last_mcap": 98316,
+    "last_mcap": 99473,
     "missing": 0,
-    "peak_mcap": 98316,
+    "peak_mcap": 142035,
     "profile": "migrated",
     "realized": 8.981118873786405,
     "size": 10,
@@ -7882,7 +7882,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 108183,
+    "last_mcap": 122238,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -67761,5 +67761,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8805
+ "runs": 8807
 }
