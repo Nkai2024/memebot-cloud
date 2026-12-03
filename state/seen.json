@@ -45,15 +45,6 @@
    "profile": "migrated",
    "symbol": "BOOBILLIONS"
   },
-  "solana:3QVBSB2kuJiQ75Po8qq4eV7msNFo7jMn22wfKuCTpump": {
-   "count": 1,
-   "first_mcap": 96838,
-   "first_ts": 1795677531.122936,
-   "last_mcap": 96838,
-   "last_ts": 1795677531.122936,
-   "profile": "migrated",
-   "symbol": "Fug"
-  },
   "solana:3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": {
    "count": 1,
    "first_mcap": 72100,
@@ -856,7 +847,7 @@
    "symbol": "PQC"
   }
  },
- "last_run": "2026-12-03 07:17:44 UTC",
+ "last_run": "2026-12-03 07:27:44 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8242,7 +8233,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 317242,
+    "last_mcap": 364719,
     "missing": 0,
     "peak_mcap": 417709,
     "profile": "migrated",
@@ -68123,5 +68114,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8893
+ "runs": 8895
 }
