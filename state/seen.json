@@ -387,15 +387,6 @@
    "profile": "migrated",
    "symbol": "IFO"
   },
-  "solana:AYij72wApHA4qGV5RbZJhsAVocjHtJJhgoUswV3tpump": {
-   "count": 1,
-   "first_mcap": 89787,
-   "first_ts": 1795662809.5030515,
-   "last_mcap": 89787,
-   "last_ts": 1795662809.5030515,
-   "profile": "migrated",
-   "symbol": "MCAP"
-  },
   "solana:Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump": {
    "count": 1,
    "first_mcap": 54060,
@@ -666,6 +657,15 @@
    "profile": "migrated",
    "symbol": "PUMPTRA"
   },
+  "solana:Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump": {
+   "count": 1,
+   "first_mcap": 119150,
+   "first_ts": 1796267888.7694924,
+   "last_mcap": 119150,
+   "last_ts": 1796267888.7694924,
+   "profile": "migrated",
+   "symbol": "VAULT"
+  },
   "solana:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
    "count": 1,
    "first_mcap": 386102,
@@ -856,7 +856,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-03 03:13:19 UTC",
+ "last_run": "2026-12-03 03:28:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8062,7 +8062,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 115288,
+    "last_mcap": 112239,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -8079,6 +8079,60 @@
     "trough_mcap": 59824,
     "units": 0.00016214228403316393,
     "units_left": 4.864268520994919e-05
+   },
+   "deab0236": {
+    "chain": "solana",
+    "created_ts": 1796267888.7695115,
+    "entry_mcap": 119150,
+    "entry_ts": 1796267888.7695115,
+    "features": {
+     "age_min": 14.304150787989299,
+     "boosts": 0,
+     "buys_h1": 1780,
+     "buys_h24": 1780,
+     "buys_m5": 652,
+     "change_h1": 157,
+     "change_h24": 157,
+     "change_h6": 157,
+     "change_m5": 22.74,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.14477611685168248,
+     "insiders": 0,
+     "liquidity": 29115.57,
+     "lp_locked_pct": 100,
+     "mcap": 119150,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.1093470460649441,
+     "score": 80,
+     "sells_h1": 1409,
+     "sells_h24": 1409,
+     "sells_m5": 603,
+     "top1": 3.3490361139635274,
+     "top10": 21.49817853889984,
+     "top5": 12.597387603220426,
+     "txns_h24": 3189,
+     "vol_h1": 150542.96,
+     "vol_h24": 150542.96,
+     "vol_m5": 51270.78
+    },
+    "id": "deab0236",
+    "last_mcap": 118519,
+    "missing": 0,
+    "peak_mcap": 140577,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "VAULT",
+    "tf": "minute",
+    "token": "Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump",
+    "tp_done": [],
+    "trough_mcap": 113779,
+    "units": 8.140998741082668e-05,
+    "units_left": 8.140998741082668e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -67940,5 +67994,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8844
+ "runs": 8847
 }
