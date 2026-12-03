@@ -874,7 +874,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-03 02:33:19 UTC",
+ "last_run": "2026-12-03 02:43:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8080,7 +8080,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 111249,
+    "last_mcap": 120005,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -67958,5 +67958,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8836
+ "runs": 8838
 }
