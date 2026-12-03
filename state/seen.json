@@ -396,15 +396,6 @@
    "profile": "migrated",
    "symbol": "NBA"
   },
-  "solana:AuVQxjSZt937unfV6ScNca1ZwwqZtjNSq3LfQtv4pump": {
-   "count": 1,
-   "first_mcap": 87811,
-   "first_ts": 1795713512.3418698,
-   "last_mcap": 87811,
-   "last_ts": 1795713512.3418698,
-   "profile": "migrated",
-   "symbol": "Kuro"
-  },
   "solana:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
    "count": 1,
    "first_mcap": 197755,
@@ -521,6 +512,15 @@
    "last_ts": 1796162086.1166332,
    "profile": "migrated",
    "symbol": "OFFCUT"
+  },
+  "solana:DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump": {
+   "count": 1,
+   "first_mcap": 333156,
+   "first_ts": 1796318189.3045585,
+   "last_mcap": 333156,
+   "last_ts": 1796318189.3045585,
+   "profile": "migrated",
+   "symbol": "QBTC"
   },
   "solana:DrBCGJscM3ziBRd2CDt5dV9W1rCVAimVZ78BxrN8pump": {
    "count": 1,
@@ -829,10 +829,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-03 17:11:39 UTC",
+ "last_run": "2026-12-03 17:21:39 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -8353,6 +8353,64 @@
     "trough_mcap": 208915,
     "units": 3.478859651325015e-05,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1796318474.846996,
+    "created_ts": 1796318189.3045762,
+    "entry_mcap": 333156,
+    "entry_ts": 1796318189.3045762,
+    "features": {
+     "age_min": 29.33946514527003,
+     "boosts": 0,
+     "buys_h1": 6070,
+     "buys_h24": 6070,
+     "buys_m5": 1086,
+     "change_h1": 250,
+     "change_h24": 250,
+     "change_h6": 250,
+     "change_m5": 3.73,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.6272885505093261,
+     "insiders": 0,
+     "liquidity": 40361.52,
+     "lp_locked_pct": 100,
+     "mcap": 333156,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.4029001635231379,
+     "score": 71,
+     "sells_h1": 3115,
+     "sells_h24": 3115,
+     "sells_m5": 625,
+     "top1": 1.6183751066913568,
+     "top10": 15.67464415884366,
+     "top5": 7.9646501017374565,
+     "txns_h24": 9185,
+     "vol_h1": 743216.87,
+     "vol_h24": 743216.87,
+     "vol_m5": 69732.97
+    },
+    "id": "54373978",
+    "last_mcap": 101588,
+    "missing": 0,
+    "peak_mcap": 333156,
+    "pnl": -7.130949188968532,
+    "pnl_pct": -71.30949188968532,
+    "profile": "migrated",
+    "realized": 2.8690508110314683,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "QBTC",
+    "tf": "minute",
+    "token": "DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump",
+    "tp_done": [],
+    "trough_mcap": 101588,
+    "units": 2.911548944038228e-05,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-02",
@@ -8395,7 +8453,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 159490,
+    "last_mcap": 165012,
     "missing": 0,
     "peak_mcap": 500128,
     "profile": "migrated",
@@ -68277,5 +68335,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9012
+ "runs": 9014
 }
