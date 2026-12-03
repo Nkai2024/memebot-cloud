@@ -865,7 +865,7 @@
    "symbol": "PQC"
   }
  },
- "last_run": "2026-12-03 04:12:44 UTC",
+ "last_run": "2026-12-03 04:22:44 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8131,7 +8131,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 111271,
+    "last_mcap": 113075,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -8187,21 +8187,23 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 80500,
+    "last_mcap": 211866,
     "missing": 0,
-    "peak_mcap": 80500,
+    "peak_mcap": 219089,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 10.459201709256586,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "PQC",
     "tf": "minute",
     "token": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 46120,
     "units": 0.00013724990802841213,
-    "units_left": 0.00013724990802841213
+    "units_left": 4.117497240852364e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -68066,5 +68068,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8856
+ "runs": 8858
 }
