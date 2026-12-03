@@ -135,15 +135,6 @@
    "profile": "migrated",
    "symbol": "Blueberry"
   },
-  "solana:5qYyTjP1Y2xfSUUayyEfXP5mxxBg1CEKcdPvmYEApump": {
-   "count": 1,
-   "first_mcap": 53992,
-   "first_ts": 1795718856.1007817,
-   "last_mcap": 53992,
-   "last_ts": 1795718856.1007817,
-   "profile": "migrated",
-   "symbol": "Criminul"
-  },
   "solana:6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3": {
    "count": 1,
    "first_mcap": 187750,
@@ -829,7 +820,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-03 18:41:38 UTC",
+ "last_run": "2026-12-03 18:51:39 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8453,7 +8444,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 127950,
+    "last_mcap": 116632,
     "missing": 0,
     "peak_mcap": 500128,
     "profile": "migrated",
@@ -68335,5 +68326,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9030
+ "runs": 9032
 }
