@@ -820,10 +820,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-03 21:11:12 UTC",
+ "last_run": "2026-12-03 21:26:11 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -8638,12 +8638,10 @@
     "trough_mcap": 311619,
     "units": 2.7310403856116403e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-03",
-  "positions": {
-   "6219abd1": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796333027.8990364,
     "created_ts": 1796331661.5018334,
     "entry_mcap": 390394,
     "entry_ts": 1796331661.5018334,
@@ -8680,22 +8678,28 @@
      "vol_m5": 54026.99
     },
     "id": "6219abd1",
-    "last_mcap": 338368,
+    "last_mcap": 183014,
     "missing": 0,
     "peak_mcap": 434864,
+    "pnl": -5.589126047019166,
+    "pnl_pct": -55.89126047019166,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.410873952980834,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "PQS",
     "tf": "minute",
     "token": "3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump",
     "tp_done": [],
-    "trough_mcap": 211962,
+    "trough_mcap": 183014,
     "units": 2.484669334057388e-05,
-    "units_left": 2.484669334057388e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-03",
+  "positions": {
    "94c7d7be": {
     "chain": "solana",
     "created_ts": 1796270854.0389578,
@@ -8734,7 +8738,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 130119,
+    "last_mcap": 109358,
     "missing": 0,
     "peak_mcap": 500128,
     "profile": "migrated",
@@ -68613,5 +68617,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9060
+ "runs": 9063
 }
