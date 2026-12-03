@@ -459,6 +459,15 @@
    "profile": "migrated",
    "symbol": "Irochan"
   },
+  "solana:BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": {
+   "count": 1,
+   "first_mcap": 429074,
+   "first_ts": 1796262188.5101702,
+   "last_mcap": 429074,
+   "last_ts": 1796262188.5101702,
+   "profile": "migrated",
+   "symbol": "S-CLAUDIA"
+  },
   "solana:BbC8hVHJ2bo6xFcGh2X6zcMiv1T1rznQd3qWoxXApump": {
    "count": 1,
    "first_mcap": 103126,
@@ -856,7 +865,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-03 01:38:19 UTC",
+ "last_run": "2026-12-03 01:48:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -7884,9 +7893,9 @@
      "vol_m5": 23095.56
     },
     "id": "1186b6bb",
-    "last_mcap": 220899,
+    "last_mcap": 200279,
     "missing": 0,
-    "peak_mcap": 220899,
+    "peak_mcap": 235254,
     "profile": "migrated",
     "realized": 8.981118873786405,
     "size": 10,
@@ -7940,7 +7949,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 115224,
+    "last_mcap": 116221,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -7957,6 +7966,62 @@
     "trough_mcap": 59824,
     "units": 0.00016214228403316393,
     "units_left": 4.864268520994919e-05
+   },
+   "d47dde01": {
+    "chain": "solana",
+    "created_ts": 1796262188.510187,
+    "entry_mcap": 429074,
+    "entry_ts": 1796262188.510187,
+    "features": {
+     "age_min": 13.188701780637105,
+     "boosts": 0,
+     "buys_h1": 3604,
+     "buys_h24": 3604,
+     "buys_m5": 1705,
+     "change_h1": 369,
+     "change_h24": 369,
+     "change_h6": 369,
+     "change_m5": 44.79,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.5428807576057502,
+     "insiders": 0,
+     "liquidity": 46627.6,
+     "lp_locked_pct": 100,
+     "mcap": 429074,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.046746230852289225,
+     "score": 76,
+     "sells_h1": 1151,
+     "sells_h24": 1151,
+     "sells_m5": 595,
+     "top1": 2.887064029295952,
+     "top10": 28.357906631199405,
+     "top5": 14.292675613321498,
+     "txns_h24": 4755,
+     "vol_h1": 542635.11,
+     "vol_h24": 542635.11,
+     "vol_m5": 70619.46
+    },
+    "id": "d47dde01",
+    "last_mcap": 563141,
+    "missing": 0,
+    "peak_mcap": 563141,
+    "profile": "migrated",
+    "realized": 8.644232855637956,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "S-CLAUDIA",
+    "tf": "minute",
+    "token": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 427297,
+    "units": 2.2606823065485206e-05,
+    "units_left": 6.782046919645561e-06
    }
   },
   "started_ts": 1795504739.2823005,
@@ -67807,7 +67872,6 @@
   "solana:F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump": 1795913240.478912,
   "solana:FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": 1796071056.195644,
   "solana:FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp": 1796240586.3924208,
-  "solana:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1795657409.8188086,
   "solana:FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump": 1796171639.914132,
   "solana:Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump": 1796235786.1942656,
   "solana:FvitVJ528ZCyuy695DoqEGy816rFVafbZ2MSgMw3pump": 1795722455.1626103,
@@ -67820,5 +67884,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8825
+ "runs": 8827
 }
