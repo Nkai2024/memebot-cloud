@@ -216,6 +216,15 @@
    "profile": "migrated",
    "symbol": "Winston"
   },
+  "solana:7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm": {
+   "count": 1,
+   "first_mcap": 45787,
+   "first_ts": 1796280154.0934324,
+   "last_mcap": 45787,
+   "last_ts": 1796280154.0934324,
+   "profile": "migrated",
+   "symbol": "SFC"
+  },
   "solana:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": {
    "count": 1,
    "first_mcap": 152414,
@@ -847,7 +856,7 @@
    "symbol": "PQC"
   }
  },
- "last_run": "2026-12-03 06:32:44 UTC",
+ "last_run": "2026-12-03 06:47:44 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8173,7 +8182,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 134018,
+    "last_mcap": 155630,
     "missing": 0,
     "peak_mcap": 417709,
     "profile": "migrated",
@@ -8191,6 +8200,60 @@
     "trough_mcap": 46120,
     "units": 0.00013724990802841213,
     "units_left": 2.058748620426182e-05
+   },
+   "fdc9ebf9": {
+    "chain": "solana",
+    "created_ts": 1796280154.0934522,
+    "entry_mcap": 45787,
+    "entry_ts": 1796280154.0934522,
+    "features": {
+     "age_min": 12.296282748381296,
+     "boosts": 0,
+     "buys_h1": 1782,
+     "buys_h24": 1782,
+     "buys_m5": 575,
+     "change_h1": 46.86,
+     "change_h24": 46.86,
+     "change_h6": 46.86,
+     "change_m5": 61.11,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.42080227495569544,
+     "insiders": 0,
+     "liquidity": 17418.91,
+     "lp_locked_pct": 100,
+     "mcap": 45787,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.48776982451603546,
+     "score": 76,
+     "sells_h1": 1427,
+     "sells_h24": 1427,
+     "sells_m5": 434,
+     "top1": 3.0082498778095235,
+     "top10": 23.56877956656667,
+     "top5": 13.228583261095238,
+     "txns_h24": 3209,
+     "vol_h1": 126197.02,
+     "vol_h24": 126197.02,
+     "vol_m5": 41424.48
+    },
+    "id": "fdc9ebf9",
+    "last_mcap": 58048,
+    "missing": 0,
+    "peak_mcap": 58048,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "SFC",
+    "tf": "minute",
+    "token": "7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm",
+    "tp_done": [],
+    "trough_mcap": 45787,
+    "units": 0.00021185052525826107,
+    "units_left": 0.00021185052525826107
    }
   },
   "started_ts": 1795504739.2823005,
@@ -68054,5 +68117,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8884
+ "runs": 8887
 }
