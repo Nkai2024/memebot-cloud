@@ -423,15 +423,6 @@
    "profile": "migrated",
    "symbol": "STEADY"
   },
-  "solana:BKGidSAf6RkUUymQYYoN8ifm3VMsLkeFTocvza3Spump": {
-   "count": 1,
-   "first_mcap": 75954,
-   "first_ts": 1795687730.8945436,
-   "last_mcap": 75954,
-   "last_ts": 1795687730.8945436,
-   "profile": "migrated",
-   "symbol": "YEE"
-  },
   "solana:BSMz6chW26adx25hkfRZvmTSu6q4d3ieixPx73hQpump": {
    "count": 1,
    "first_mcap": 52746,
@@ -847,7 +838,7 @@
    "symbol": "PQC"
   }
  },
- "last_run": "2026-12-03 10:02:08 UTC",
+ "last_run": "2026-12-03 10:12:08 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8233,7 +8224,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 444068,
+    "last_mcap": 379494,
     "missing": 0,
     "peak_mcap": 500128,
     "profile": "migrated",
@@ -68114,5 +68105,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8926
+ "runs": 8928
 }
