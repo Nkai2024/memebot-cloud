@@ -829,7 +829,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-03 21:46:11 UTC",
+ "last_run": "2026-12-03 21:56:11 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8705,12 +8705,10 @@
     "trough_mcap": 183014,
     "units": 2.484669334057388e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-03",
-  "positions": {
-   "70de742a": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796334767.9095323,
     "created_ts": 1796333761.1090968,
     "entry_mcap": 96977,
     "entry_ts": 1796333761.1090968,
@@ -8747,13 +8745,16 @@
      "vol_m5": 15491.51
     },
     "id": "70de742a",
-    "last_mcap": 156623,
+    "last_mcap": 95651,
     "missing": 0,
-    "peak_mcap": 156623,
+    "peak_mcap": 158716,
+    "pnl": 3.4213281767841845,
+    "pnl_pct": 34.21328176784184,
     "profile": "migrated",
-    "realized": 10.637223928354144,
+    "realized": 13.421328176784185,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "TIMMY",
     "tf": "minute",
@@ -8763,8 +8764,11 @@
     ],
     "trough_mcap": 80154,
     "units": 0.00010002371696381616,
-    "units_left": 3.000711508914485e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-03",
+  "positions": {
    "94c7d7be": {
     "chain": "solana",
     "created_ts": 1796270854.0389578,
@@ -8803,7 +8807,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 104313,
+    "last_mcap": 104747,
     "missing": 0,
     "peak_mcap": 500128,
     "profile": "migrated",
@@ -68681,5 +68685,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9067
+ "runs": 9069
 }
