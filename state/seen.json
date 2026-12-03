@@ -540,15 +540,6 @@
    "profile": "migrated",
    "symbol": "MUGFOLD"
   },
-  "solana:DMXm1gSmAZn1RV4fGXGG8Y1cXfKWXMDYaiKF4B6Cpump": {
-   "count": 1,
-   "first_mcap": 67245,
-   "first_ts": 1795671510.5277894,
-   "last_mcap": 67245,
-   "last_ts": 1795671510.5277894,
-   "profile": "migrated",
-   "symbol": "Elonmas"
-  },
   "solana:Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump": {
    "count": 1,
    "first_mcap": 76005,
@@ -856,10 +847,10 @@
    "symbol": "PQC"
   }
  },
- "last_run": "2026-12-03 05:37:44 UTC",
+ "last_run": "2026-12-03 05:52:44 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -8122,7 +8113,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 103662,
+    "last_mcap": 89125,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -8178,7 +8169,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 168580,
+    "last_mcap": 83872,
     "missing": 0,
     "peak_mcap": 417709,
     "profile": "migrated",
@@ -68059,5 +68050,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8873
+ "runs": 8876
 }
