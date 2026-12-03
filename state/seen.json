@@ -847,7 +847,7 @@
    "symbol": "PQC"
   }
  },
- "last_run": "2026-12-03 09:17:44 UTC",
+ "last_run": "2026-12-03 09:32:08 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8233,9 +8233,9 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 294277,
+    "last_mcap": 432180,
     "missing": 0,
-    "peak_mcap": 417709,
+    "peak_mcap": 432180,
     "profile": "migrated",
     "realized": 18.613714972267026,
     "size": 10,
@@ -68114,5 +68114,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8917
+ "runs": 8920
 }
