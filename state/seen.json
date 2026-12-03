@@ -585,6 +585,15 @@
    "profile": "migrated",
    "symbol": "ZBRA"
   },
+  "solana:DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS": {
+   "count": 1,
+   "first_mcap": 64751,
+   "first_ts": 1796261289.9278302,
+   "last_mcap": 64751,
+   "last_ts": 1796261289.9278302,
+   "profile": "migrated",
+   "symbol": "AXIS"
+  },
   "solana:E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump": {
    "count": 1,
    "first_mcap": 86681,
@@ -847,7 +856,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-03 01:23:55 UTC",
+ "last_run": "2026-12-03 01:38:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -7775,6 +7784,64 @@
     "trough_mcap": 40048,
     "units": 0.00011106149600980089,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1796261515.1189156,
+    "created_ts": 1796261289.9278474,
+    "entry_mcap": 64751,
+    "entry_ts": 1796261289.9278474,
+    "features": {
+     "age_min": 14.054938964049022,
+     "boosts": 0,
+     "buys_h1": 1258,
+     "buys_h24": 1258,
+     "buys_m5": 354,
+     "change_h1": 121,
+     "change_h24": 121,
+     "change_h6": 121,
+     "change_m5": 9.61,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.4919104642808654,
+     "insiders": 0,
+     "liquidity": 18284.94,
+     "lp_locked_pct": 100,
+     "mcap": 64751,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.3104885583258453,
+     "score": 79,
+     "sells_h1": 1098,
+     "sells_h24": 1098,
+     "sells_m5": 275,
+     "top1": 2.2563820232273533,
+     "top10": 17.408324326198773,
+     "top5": 9.828615035704196,
+     "txns_h24": 2356,
+     "vol_h1": 111862.61,
+     "vol_h24": 111862.61,
+     "vol_m5": 22182.16
+    },
+    "id": "0ec5d428",
+    "last_mcap": 30349,
+    "missing": 0,
+    "peak_mcap": 64751,
+    "pnl": -5.589971722444441,
+    "pnl_pct": -55.89971722444441,
+    "profile": "migrated",
+    "realized": 4.410028277555559,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "AXIS",
+    "tf": "minute",
+    "token": "DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS",
+    "tp_done": [],
+    "trough_mcap": 30349,
+    "units": 0.0001498046362218344,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-02",
@@ -7817,9 +7884,9 @@
      "vol_m5": 23095.56
     },
     "id": "1186b6bb",
-    "last_mcap": 191330,
+    "last_mcap": 220899,
     "missing": 0,
-    "peak_mcap": 208887,
+    "peak_mcap": 220899,
     "profile": "migrated",
     "realized": 8.981118873786405,
     "size": 10,
@@ -7873,7 +7940,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 103505,
+    "last_mcap": 115224,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -67753,5 +67820,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8822
+ "runs": 8825
 }
