@@ -315,6 +315,15 @@
    "profile": "migrated",
    "symbol": "Kimchi"
   },
+  "solana:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": {
+   "count": 1,
+   "first_mcap": 355176,
+   "first_ts": 1796329561.428016,
+   "last_mcap": 355176,
+   "last_ts": 1796329561.428016,
+   "profile": "migrated",
+   "symbol": "QEPE"
+  },
   "solana:9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump": {
    "count": 1,
    "first_mcap": 331894,
@@ -829,7 +838,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-03 20:16:47 UTC",
+ "last_run": "2026-12-03 20:31:11 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -8629,7 +8638,7 @@
      "vol_m5": 49596.51
     },
     "id": "94c7d7be",
-    "last_mcap": 132963,
+    "last_mcap": 128342,
     "missing": 0,
     "peak_mcap": 500128,
     "profile": "migrated",
@@ -8647,6 +8656,60 @@
     "trough_mcap": 46120,
     "units": 0.00013724990802841213,
     "units_left": 2.058748620426182e-05
+   },
+   "bfbfe000": {
+    "chain": "solana",
+    "created_ts": 1796329561.4280345,
+    "entry_mcap": 355176,
+    "entry_ts": 1796329561.4280345,
+    "features": {
+     "age_min": 13.449401954809824,
+     "boosts": 0,
+     "buys_h1": 2764,
+     "buys_h24": 2764,
+     "buys_m5": 1976,
+     "change_h1": 308,
+     "change_h24": 308,
+     "change_h6": 308,
+     "change_m5": 37.98,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.7316218991600323,
+     "insiders": 0,
+     "liquidity": 41145.95,
+     "lp_locked_pct": 100,
+     "mcap": 355176,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.0,
+     "score": 81,
+     "sells_h1": 822,
+     "sells_h24": 822,
+     "sells_m5": 554,
+     "top1": 2.048618921878581,
+     "top10": 20.24276977093714,
+     "top5": 10.177545287727014,
+     "txns_h24": 3586,
+     "vol_h1": 518361.26,
+     "vol_h24": 518361.26,
+     "vol_m5": 91044.55
+    },
+    "id": "bfbfe000",
+    "last_mcap": 430207,
+    "missing": 0,
+    "peak_mcap": 430207,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "QEPE",
+    "tf": "minute",
+    "token": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+    "tp_done": [],
+    "trough_mcap": 337342,
+    "units": 2.7310403856116403e-05,
+    "units_left": 2.7310403856116403e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -68509,5 +68572,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9049
+ "runs": 9052
 }
