@@ -774,15 +774,6 @@
    "profile": "migrated",
    "symbol": "Fullball"
   },
-  "solana:GkL4cJLAL3354wLgS6mZJKKUBVzvUY1FUN47zZNgGWEq": {
-   "count": 1,
-   "first_mcap": 125691,
-   "first_ts": 1795661310.675064,
-   "last_mcap": 125691,
-   "last_ts": 1795661310.675064,
-   "profile": "migrated",
-   "symbol": "NETHER"
-  },
   "solana:H2PjSbA2365uxBUJ3EBePSm67AYPuRMgcyswBnrVpump": {
    "count": 1,
    "first_mcap": 565144,
@@ -874,7 +865,7 @@
    "symbol": "AI"
   }
  },
- "last_run": "2026-12-03 02:43:19 UTC",
+ "last_run": "2026-12-03 02:53:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8080,7 +8071,7 @@
      "vol_m5": 47351.53
     },
     "id": "60ae55fa",
-    "last_mcap": 120005,
+    "last_mcap": 126692,
     "missing": 0,
     "peak_mcap": 200240,
     "profile": "migrated",
@@ -67958,5 +67949,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 8838
+ "runs": 8840
 }
