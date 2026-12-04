@@ -144,6 +144,15 @@
    "profile": "migrated",
    "symbol": "CASINU"
   },
+  "solana:5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump": {
+   "count": 1,
+   "first_mcap": 69100,
+   "first_ts": 1796406571.335812,
+   "last_mcap": 69100,
+   "last_ts": 1796406571.335812,
+   "profile": "migrated",
+   "symbol": "FALCON"
+  },
   "solana:5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump": {
    "count": 1,
    "first_mcap": 66839,
@@ -784,10 +793,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 17:44:41 UTC",
+ "last_run": "2026-12-04 17:54:41 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -9177,7 +9186,7 @@
      "vol_m5": 642.96
     },
     "id": "270bc618",
-    "last_mcap": 331392,
+    "last_mcap": 316673,
     "missing": 0,
     "peak_mcap": 426650,
     "profile": "survivor",
@@ -9189,9 +9198,63 @@
     "tf": "hour",
     "token": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
     "tp_done": [],
-    "trough_mcap": 319977,
+    "trough_mcap": 316673,
     "units": 2.3225355383852868e-05,
     "units_left": 2.3225355383852868e-05
+   },
+   "f9e78822": {
+    "chain": "solana",
+    "created_ts": 1796406571.3358307,
+    "entry_mcap": 69100,
+    "entry_ts": 1796406571.3358307,
+    "features": {
+     "age_min": 13.112822723388671,
+     "boosts": 0,
+     "buys_h1": 3243,
+     "buys_h24": 3243,
+     "buys_m5": 442,
+     "change_h1": 159,
+     "change_h24": 159,
+     "change_h6": 159,
+     "change_m5": 29.51,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.0559526918205361,
+     "insiders": 0,
+     "liquidity": 17576.41,
+     "lp_locked_pct": 100,
+     "mcap": 69100,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.05481080815380548,
+     "score": 77,
+     "sells_h1": 1649,
+     "sells_h24": 1649,
+     "sells_m5": 286,
+     "top1": 3.835502741396101,
+     "top10": 10.116110317394252,
+     "top5": 6.946752924779943,
+     "txns_h24": 4892,
+     "vol_h1": 102274.12,
+     "vol_h24": 102274.12,
+     "vol_m5": 18859.93
+    },
+    "id": "f9e78822",
+    "last_mcap": 70118,
+    "missing": 0,
+    "peak_mcap": 77478,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "FALCON",
+    "tf": "minute",
+    "token": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
+    "tp_done": [],
+    "trough_mcap": 54778,
+    "units": 0.00014037626628075252,
+    "units_left": 0.00014037626628075252
    }
   },
   "started_ts": 1795504739.2823005,
@@ -69052,5 +69115,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9307
+ "runs": 9309
 }
