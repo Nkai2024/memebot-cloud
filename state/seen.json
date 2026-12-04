@@ -811,10 +811,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 19:44:04 UTC",
+ "last_run": "2026-12-04 19:54:04 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 2,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -9396,12 +9396,10 @@
     "trough_mcap": 1284,
     "units": 0.00014037626628075252,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-04",
-  "positions": {
-   "ebe29d32": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796413960.2095346,
     "created_ts": 1796412833.5952578,
     "entry_mcap": 78284,
     "entry_ts": 1796412833.5952578,
@@ -9438,23 +9436,28 @@
      "vol_m5": 10196.91
     },
     "id": "ebe29d32",
-    "last_mcap": 96850,
+    "last_mcap": 36076,
     "missing": 0,
-    "peak_mcap": 96850,
+    "peak_mcap": 98653,
+    "pnl": -5.6640043431608,
+    "pnl_pct": -56.640043431608,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.3359956568392,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Jesusinu",
     "tf": "minute",
     "token": "E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump",
     "tp_done": [],
-    "trough_mcap": 50446,
+    "trough_mcap": 36076,
     "units": 0.00012390782279903938,
-    "units_left": 0.00012390782279903938
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-04",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -69311,5 +69314,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9331
+ "runs": 9333
 }
