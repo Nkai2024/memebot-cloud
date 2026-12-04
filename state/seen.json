@@ -45,6 +45,15 @@
    "profile": "migrated",
    "symbol": "JIFFPOM"
   },
+  "solana:37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump": {
+   "count": 1,
+   "first_mcap": 99668,
+   "first_ts": 1796407471.7510047,
+   "last_mcap": 99668,
+   "last_ts": 1796407471.7510047,
+   "profile": "migrated",
+   "symbol": "ANSEM"
+  },
   "solana:37ntazWnP7hRZAAe43McVzSqGv9WaEoGgTyDDNh5pump": {
    "count": 1,
    "first_mcap": 151960,
@@ -793,10 +802,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 17:54:41 UTC",
+ "last_run": "2026-12-04 18:04:49 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 1,
+  "alerts": 1,
+  "checked": 2,
   "rejected_safety": 0
  },
  "paper": {
@@ -9186,7 +9195,7 @@
      "vol_m5": 642.96
     },
     "id": "270bc618",
-    "last_mcap": 316673,
+    "last_mcap": 309562,
     "missing": 0,
     "peak_mcap": 426650,
     "profile": "survivor",
@@ -9198,9 +9207,63 @@
     "tf": "hour",
     "token": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
     "tp_done": [],
-    "trough_mcap": 316673,
+    "trough_mcap": 309107,
     "units": 2.3225355383852868e-05,
     "units_left": 2.3225355383852868e-05
+   },
+   "66739c77": {
+    "chain": "solana",
+    "created_ts": 1796407471.7510219,
+    "entry_mcap": 99668,
+    "entry_ts": 1796407471.7510219,
+    "features": {
+     "age_min": 45.00359181165695,
+     "boosts": 0,
+     "buys_h1": 5150,
+     "buys_h24": 5150,
+     "buys_m5": 280,
+     "change_h1": 212,
+     "change_h24": 212,
+     "change_h6": 212,
+     "change_m5": 33.41,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.8677033664415864,
+     "insiders": 0,
+     "liquidity": 20240.94,
+     "lp_locked_pct": 100,
+     "mcap": 99668,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.4352709476326619,
+     "score": 70,
+     "sells_h1": 1150,
+     "sells_h24": 1150,
+     "sells_m5": 31,
+     "top1": 1.5464917063360637,
+     "top10": 14.740309504499397,
+     "top5": 7.554481062603032,
+     "txns_h24": 6300,
+     "vol_h1": 162184.08,
+     "vol_h24": 162184.08,
+     "vol_m5": 6186.86
+    },
+    "id": "66739c77",
+    "last_mcap": 60618,
+    "missing": 0,
+    "peak_mcap": 99668,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "ANSEM",
+    "tf": "minute",
+    "token": "37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump",
+    "tp_done": [],
+    "trough_mcap": 60618,
+    "units": 9.73231127342778e-05,
+    "units_left": 9.73231127342778e-05
    },
    "f9e78822": {
     "chain": "solana",
@@ -9240,9 +9303,9 @@
      "vol_m5": 18859.93
     },
     "id": "f9e78822",
-    "last_mcap": 70118,
+    "last_mcap": 57992,
     "missing": 0,
-    "peak_mcap": 77478,
+    "peak_mcap": 82730,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -9252,7 +9315,7 @@
     "tf": "minute",
     "token": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
     "tp_done": [],
-    "trough_mcap": 54778,
+    "trough_mcap": 48596,
     "units": 0.00014037626628075252,
     "units_left": 0.00014037626628075252
    }
@@ -69115,5 +69178,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9309
+ "runs": 9311
 }
