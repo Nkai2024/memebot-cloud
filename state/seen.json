@@ -360,15 +360,6 @@
    "profile": "migrated",
    "symbol": "Memeball"
   },
-  "solana:9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": {
-   "count": 1,
-   "first_mcap": 656288,
-   "first_ts": 1795810492.8038845,
-   "last_mcap": 656288,
-   "last_ts": 1795810492.8038845,
-   "profile": "survivor",
-   "symbol": "Snowball"
-  },
   "solana:9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump": {
    "count": 1,
    "first_mcap": 85338,
@@ -711,15 +702,6 @@
    "profile": "migrated",
    "symbol": "MoonBoy"
   },
-  "solana:GdDpHWwrRLDHR2soP75sEtqzDzY1rkATuVszAHv5pump": {
-   "count": 1,
-   "first_mcap": 85504,
-   "first_ts": 1795810498.9707363,
-   "last_mcap": 85504,
-   "last_ts": 1795810498.9707363,
-   "profile": "migrated",
-   "symbol": "Fullball"
-  },
   "solana:H2PjSbA2365uxBUJ3EBePSm67AYPuRMgcyswBnrVpump": {
    "count": 1,
    "first_mcap": 565144,
@@ -811,7 +793,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 20:14:04 UTC",
+ "last_run": "2026-12-04 20:29:04 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -69282,7 +69264,6 @@
   "solana:ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump": 1796162378.9485142,
   "solana:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796384706.3127198,
   "solana:B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump": 1796383506.0926635,
-  "solana:BFFxXi7xD9uhf7fKujN8kJzsmDouP4Y91z1nsPcapump": 1795810791.8466544,
   "solana:BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK": 1796340661.6396618,
   "solana:BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump": 1796184839.9250028,
   "solana:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1796056656.201538,
@@ -69314,5 +69295,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9337
+ "runs": 9340
 }
