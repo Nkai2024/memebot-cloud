@@ -802,10 +802,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 14:14:41 UTC",
+ "last_run": "2026-12-04 14:24:41 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -9077,7 +9077,7 @@
      "vol_m5": 642.96
     },
     "id": "270bc618",
-    "last_mcap": 335763,
+    "last_mcap": 334095,
     "missing": 0,
     "peak_mcap": 426650,
     "profile": "survivor",
@@ -9131,9 +9131,9 @@
      "vol_m5": 15503.56
     },
     "id": "5d05e68a",
-    "last_mcap": 118574,
+    "last_mcap": 163163,
     "missing": 0,
-    "peak_mcap": 121639,
+    "peak_mcap": 163163,
     "profile": "migrated",
     "realized": 9.047645861001941,
     "size": 10,
@@ -69009,5 +69009,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9265
+ "runs": 9267
 }
