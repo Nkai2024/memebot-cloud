@@ -829,11 +829,11 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 00:31:11 UTC",
+ "last_run": "2026-12-04 00:41:11 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -8884,12 +8884,10 @@
     "trough_mcap": 286263,
     "units": 1.3973482076488247e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-03",
-  "positions": {
-   "3b67e574": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796344727.972386,
     "created_ts": 1796340661.1168573,
     "entry_mcap": 373915,
     "entry_ts": 1796340661.1168573,
@@ -8926,23 +8924,28 @@
      "vol_m5": 25225.99
     },
     "id": "3b67e574",
-    "last_mcap": 240576,
+    "last_mcap": 170798,
     "missing": 0,
     "peak_mcap": 441880,
+    "pnl": -5.7021291416498405,
+    "pnl_pct": -57.02129141649841,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.2978708583501595,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "QLESS",
     "tf": "minute",
     "token": "7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump",
     "tp_done": [],
-    "trough_mcap": 189608,
+    "trough_mcap": 170798,
     "units": 2.594172472353342e-05,
-    "units_left": 2.594172472353342e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-03",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -68777,6 +68780,7 @@
   "solana:C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump": 1796172542.2217095,
   "solana:CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump": 1796118651.9299576,
   "solana:Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump": 1796257961.9538145,
+  "solana:Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump": 1796344860.3779123,
   "solana:CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump": 1796234586.2925677,
   "solana:CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump": 1796056657.5060074,
   "solana:DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": 1796077620.6674383,
@@ -68799,5 +68803,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9100
+ "runs": 9102
 }
