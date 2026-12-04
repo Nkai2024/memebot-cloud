@@ -657,15 +657,6 @@
    "profile": "migrated",
    "symbol": "pup"
   },
-  "solana:G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump": {
-   "count": 1,
-   "first_mcap": 161703,
-   "first_ts": 1795747012.2338812,
-   "last_mcap": 161703,
-   "last_ts": 1795747012.2338812,
-   "profile": "migrated",
-   "symbol": "SpaceXCoin"
-  },
   "solana:G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump": {
    "count": 1,
    "first_mcap": 478826,
@@ -811,7 +802,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 02:30:48 UTC",
+ "last_run": "2026-12-04 02:40:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -68785,5 +68776,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9124
+ "runs": 9126
 }
