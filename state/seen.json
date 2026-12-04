@@ -811,7 +811,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 18:14:42 UTC",
+ "last_run": "2026-12-04 18:29:04 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -9278,12 +9278,10 @@
     "trough_mcap": 105066,
     "units": 4.4054263953166224e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-03",
-  "positions": {
-   "66739c77": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796408380.1770782,
     "created_ts": 1796407471.7510219,
     "entry_mcap": 99668,
     "entry_ts": 1796407471.7510219,
@@ -9320,13 +9318,16 @@
      "vol_m5": 6186.86
     },
     "id": "66739c77",
-    "last_mcap": 100888,
+    "last_mcap": 91989,
     "missing": 0,
     "peak_mcap": 152335,
+    "pnl": 1.8701065828550778,
+    "pnl_pct": 18.701065828550778,
     "profile": "migrated",
-    "realized": 9.264883740016854,
+    "realized": 11.870106582855078,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ANSEM",
     "tf": "minute",
@@ -9336,10 +9337,11 @@
     ],
     "trough_mcap": 60618,
     "units": 9.73231127342778e-05,
-    "units_left": 2.9196933820283344e-05
+    "units_left": 0.0
    },
-   "f9e78822": {
+   {
     "chain": "solana",
+    "close_ts": 1796408620.1779416,
     "created_ts": 1796406571.3358307,
     "entry_mcap": 69100,
     "entry_ts": 1796406571.3358307,
@@ -9376,23 +9378,28 @@
      "vol_m5": 18859.93
     },
     "id": "f9e78822",
-    "last_mcap": 46051,
+    "last_mcap": 1284,
     "missing": 0,
     "peak_mcap": 82730,
+    "pnl": -9.825164167872648,
+    "pnl_pct": -98.25164167872649,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.17483583212735165,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "FALCON",
     "tf": "minute",
     "token": "5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump",
     "tp_done": [],
-    "trough_mcap": 43757,
+    "trough_mcap": 1284,
     "units": 0.00014037626628075252,
-    "units_left": 0.00014037626628075252
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-03",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -69192,7 +69199,6 @@
   "solana:3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump": 1796309487.4581175,
   "solana:3WsqUNArNSh5pYt6eTKbQ7uUJDgkPtFEA2XFvdEWpump": 1795812594.239345,
   "solana:4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump": 1796218115.7106318,
-  "solana:4WZLGbAp6oEPxFbDcsfADCo1AgYZkfiteQhtM5iwpump": 1795803591.9227178,
   "solana:4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump": 1795895819.868213,
   "solana:4hEsU2vkR8hEaosNRDScqCunMfXyGNNpxJoMdEGEpump": 1796255253.109924,
   "solana:5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump": 1796269087.7648737,
@@ -69204,7 +69210,6 @@
   "solana:7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump": 1796041998.702107,
   "solana:7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump": 1796227115.9639337,
   "solana:7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump": 1796312187.3622086,
-  "solana:8LX2fFyENqu1R6bmzk461BH3ZPVbmpCpppe1K7Zcpump": 1795803891.8684473,
   "solana:8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9": 1796251651.762847,
   "solana:9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 1796097391.036972,
   "solana:9SMvQzDmGMpACAqET5PAmwUtHfBYdQ5a7SPLfQa4pump": 1795814092.986436,
@@ -69251,5 +69256,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9313
+ "runs": 9316
 }
