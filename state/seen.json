@@ -486,6 +486,15 @@
    "profile": "migrated",
    "symbol": "TOY"
   },
+  "solana:CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump": {
+   "count": 1,
+   "first_mcap": 94507,
+   "first_ts": 1796364638.58202,
+   "last_mcap": 94507,
+   "last_ts": 1796364638.58202,
+   "profile": "migrated",
+   "symbol": "ELON"
+  },
   "solana:Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump": {
    "count": 1,
    "first_mcap": 231099,
@@ -793,10 +802,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 06:00:48 UTC",
+ "last_run": "2026-12-04 06:10:55 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -8948,7 +8957,7 @@
      "vol_m5": 72273.2
     },
     "id": "6737537a",
-    "last_mcap": 1636879,
+    "last_mcap": 1632590,
     "missing": 0,
     "peak_mcap": 2135910,
     "profile": "migrated",
@@ -8965,6 +8974,60 @@
     "trough_mcap": 687858,
     "units": 1.1137225544891629e-05,
     "units_left": 3.3411676634674898e-06
+   },
+   "744de41b": {
+    "chain": "solana",
+    "created_ts": 1796364638.5820382,
+    "entry_mcap": 94507,
+    "entry_ts": 1796364638.5820382,
+    "features": {
+     "age_min": 15.48222725391388,
+     "boosts": 0,
+     "buys_h1": 2803,
+     "buys_h24": 2803,
+     "buys_m5": 1189,
+     "change_h1": 233,
+     "change_h24": 233,
+     "change_h6": 233,
+     "change_m5": 0.23,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.38556776779770113,
+     "insiders": 0,
+     "liquidity": 20420.22,
+     "lp_locked_pct": 100,
+     "mcap": 94507,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.074771244419443,
+     "score": 85,
+     "sells_h1": 1365,
+     "sells_h24": 1365,
+     "sells_m5": 612,
+     "top1": 3.3221711197835284,
+     "top10": 10.124190143186425,
+     "top5": 6.8303383667950195,
+     "txns_h24": 4168,
+     "vol_h1": 152995.15,
+     "vol_h24": 152995.15,
+     "vol_m5": 68189.84
+    },
+    "id": "744de41b",
+    "last_mcap": 122468,
+    "missing": 0,
+    "peak_mcap": 122468,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "ELON",
+    "tf": "minute",
+    "token": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
+    "tp_done": [],
+    "trough_mcap": 94507,
+    "units": 0.00010263789983810722,
+    "units_left": 0.00010263789983810722
    }
   },
   "started_ts": 1795504739.2823005,
@@ -68824,5 +68887,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9166
+ "runs": 9168
 }
