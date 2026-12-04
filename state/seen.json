@@ -802,7 +802,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 06:20:48 UTC",
+ "last_run": "2026-12-04 06:35:49 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8957,7 +8957,7 @@
      "vol_m5": 72273.2
     },
     "id": "6737537a",
-    "last_mcap": 1643876,
+    "last_mcap": 1803118,
     "missing": 0,
     "peak_mcap": 2135910,
     "profile": "migrated",
@@ -9013,21 +9013,23 @@
      "vol_m5": 68189.84
     },
     "id": "744de41b",
-    "last_mcap": 91157,
+    "last_mcap": 111915,
     "missing": 0,
-    "peak_mcap": 122468,
+    "peak_mcap": 138558,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.814395244796682,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "ELON",
     "tf": "minute",
     "token": "CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 89391,
     "units": 0.00010263789983810722,
-    "units_left": 0.00010263789983810722
+    "units_left": 3.079136995143217e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -68887,5 +68889,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9170
+ "runs": 9173
 }
