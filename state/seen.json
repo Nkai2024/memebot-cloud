@@ -738,6 +738,15 @@
    "profile": "migrated",
    "symbol": "BUFFETT"
   },
+  "solana:J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump": {
+   "count": 1,
+   "first_mcap": 88548,
+   "first_ts": 1796393371.0435033,
+   "last_mcap": 88548,
+   "last_ts": 1796393371.0435033,
+   "profile": "migrated",
+   "symbol": "Cutebob"
+  },
   "solana:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": {
    "count": 1,
    "first_mcap": 362506,
@@ -793,7 +802,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 14:04:41 UTC",
+ "last_run": "2026-12-04 14:14:41 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -9068,7 +9077,7 @@
      "vol_m5": 642.96
     },
     "id": "270bc618",
-    "last_mcap": 364171,
+    "last_mcap": 335763,
     "missing": 0,
     "peak_mcap": 426650,
     "profile": "survivor",
@@ -9083,6 +9092,62 @@
     "trough_mcap": 329882,
     "units": 2.3225355383852868e-05,
     "units_left": 2.3225355383852868e-05
+   },
+   "5d05e68a": {
+    "chain": "solana",
+    "created_ts": 1796393371.0435257,
+    "entry_mcap": 88548,
+    "entry_ts": 1796393371.0435257,
+    "features": {
+     "age_min": 15.578940359751384,
+     "boosts": 0,
+     "buys_h1": 3386,
+     "buys_h24": 3386,
+     "buys_m5": 339,
+     "change_h1": 218,
+     "change_h24": 218,
+     "change_h6": 218,
+     "change_m5": -2.61,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.319665168835925,
+     "insiders": 0,
+     "liquidity": 20873.02,
+     "lp_locked_pct": 100,
+     "mcap": 88548,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2652780160723704,
+     "score": 76,
+     "sells_h1": 1714,
+     "sells_h24": 1714,
+     "sells_m5": 235,
+     "top1": 1.701105035330638,
+     "top10": 7.859043671552797,
+     "top5": 4.524903660396634,
+     "txns_h24": 5100,
+     "vol_h1": 149157.66,
+     "vol_h24": 149157.66,
+     "vol_m5": 15503.56
+    },
+    "id": "5d05e68a",
+    "last_mcap": 118574,
+    "missing": 0,
+    "peak_mcap": 121639,
+    "profile": "migrated",
+    "realized": 9.047645861001941,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "Cutebob",
+    "tf": "minute",
+    "token": "J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 80859,
+    "units": 0.00010954510547951393,
+    "units_left": 3.2863531643854185e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -68944,5 +69009,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9263
+ "runs": 9265
 }
