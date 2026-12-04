@@ -288,15 +288,6 @@
    "profile": "migrated",
    "symbol": "LMSM"
   },
-  "solana:8ob6WB1VTJasK2r6EjzbMyJ5Zv8bd6jDsTtahvxunyLV": {
-   "count": 1,
-   "first_mcap": 105186,
-   "first_ts": 1795797892.6326501,
-   "last_mcap": 105186,
-   "last_ts": 1795797892.6326501,
-   "profile": "migrated",
-   "symbol": "67"
-  },
   "solana:8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump": {
    "count": 1,
    "first_mcap": 64760,
@@ -802,10 +793,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 16:39:41 UTC",
+ "last_run": "2026-12-04 16:49:41 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -9137,7 +9128,7 @@
      "vol_m5": 642.96
     },
     "id": "270bc618",
-    "last_mcap": 339342,
+    "last_mcap": 354124,
     "missing": 0,
     "peak_mcap": 426650,
     "profile": "survivor",
@@ -69013,5 +69004,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9294
+ "runs": 9296
 }
