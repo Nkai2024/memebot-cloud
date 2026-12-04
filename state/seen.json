@@ -36,15 +36,6 @@
    "profile": "migrated",
    "symbol": "XMASS"
   },
-  "solana:2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump": {
-   "count": 1,
-   "first_mcap": 53924,
-   "first_ts": 1795807192.7358897,
-   "last_mcap": 53924,
-   "last_ts": 1795807192.7358897,
-   "profile": "migrated",
-   "symbol": "FARM"
-  },
   "solana:2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump": {
    "count": 1,
    "first_mcap": 81388,
@@ -811,10 +802,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 19:09:04 UTC",
+ "last_run": "2026-12-04 19:24:04 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 2,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -69256,5 +69247,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9324
+ "runs": 9327
 }
