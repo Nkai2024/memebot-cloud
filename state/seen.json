@@ -396,15 +396,6 @@
    "profile": "migrated",
    "symbol": "HOLD"
   },
-  "solana:AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump": {
-   "count": 1,
-   "first_mcap": 663336,
-   "first_ts": 1795798192.5504863,
-   "last_mcap": 663336,
-   "last_ts": 1795798192.5504863,
-   "profile": "migrated",
-   "symbol": "NBA"
-  },
   "solana:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
    "count": 1,
    "first_mcap": 197755,
@@ -793,7 +784,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 16:49:41 UTC",
+ "last_run": "2026-12-04 16:59:41 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -9128,7 +9119,7 @@
      "vol_m5": 642.96
     },
     "id": "270bc618",
-    "last_mcap": 354124,
+    "last_mcap": 348288,
     "missing": 0,
     "peak_mcap": 426650,
     "profile": "survivor",
@@ -68959,7 +68950,6 @@
   "solana:8LX2fFyENqu1R6bmzk461BH3ZPVbmpCpppe1K7Zcpump": 1795803891.8684473,
   "solana:8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9": 1796251651.762847,
   "solana:94Dwo5g4NywRxrcdALS8Vbq4s4xHqWSkgQsCGNpQpump": 1795798791.7828355,
-  "solana:99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump": 1795798193.0317519,
   "solana:9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 1796097391.036972,
   "solana:9SMvQzDmGMpACAqET5PAmwUtHfBYdQ5a7SPLfQa4pump": 1795814092.986436,
   "solana:9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": 1795990175.7512708,
@@ -69004,5 +68994,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9296
+ "runs": 9298
 }
