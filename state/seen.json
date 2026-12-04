@@ -802,7 +802,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 07:40:17 UTC",
+ "last_run": "2026-12-04 07:50:17 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8975,12 +8975,10 @@
     "trough_mcap": 89391,
     "units": 0.00010263789983810722,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-03",
-  "positions": {
-   "6737537a": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796370713.4890857,
     "created_ts": 1796357438.4800713,
     "entry_mcap": 870953,
     "entry_ts": 1796357438.4800713,
@@ -9017,13 +9015,16 @@
      "vol_m5": 72273.2
     },
     "id": "6737537a",
-    "last_mcap": 1846077,
+    "last_mcap": 118605,
     "missing": 0,
-    "peak_mcap": 2147323,
+    "peak_mcap": 2265727,
+    "pnl": 0.5413235253796671,
+    "pnl_pct": 5.413235253796667,
     "profile": "migrated",
-    "realized": 10.156932710375873,
+    "realized": 10.541323525379667,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Emmy",
     "tf": "minute",
@@ -9031,11 +9032,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 687858,
+    "trough_mcap": 118605,
     "units": 1.1137225544891629e-05,
-    "units_left": 3.3411676634674898e-06
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-03",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -68893,5 +68896,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9186
+ "runs": 9188
 }
