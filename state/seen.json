@@ -225,15 +225,6 @@
    "profile": "migrated",
    "symbol": "SFC"
   },
-  "solana:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": {
-   "count": 1,
-   "first_mcap": 152414,
-   "first_ts": 1795786232.0209658,
-   "last_mcap": 152414,
-   "last_ts": 1795786232.0209658,
-   "profile": "migrated",
-   "symbol": "WINSTON"
-  },
   "solana:7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump": {
    "count": 1,
    "first_mcap": 373915,
@@ -802,7 +793,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 13:29:41 UTC",
+ "last_run": "2026-12-04 13:39:41 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -9077,7 +9068,7 @@
      "vol_m5": 642.96
     },
     "id": "270bc618",
-    "last_mcap": 360639,
+    "last_mcap": 376861,
     "missing": 0,
     "peak_mcap": 426650,
     "profile": "survivor",
@@ -68954,5 +68945,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9256
+ "runs": 9258
 }
