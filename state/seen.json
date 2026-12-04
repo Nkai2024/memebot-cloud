@@ -802,7 +802,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 04:20:48 UTC",
+ "last_run": "2026-12-04 04:30:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8957,21 +8957,23 @@
      "vol_m5": 72273.2
     },
     "id": "6737537a",
-    "last_mcap": 1075212,
+    "last_mcap": 1868524,
     "missing": 0,
-    "peak_mcap": 1075212,
+    "peak_mcap": 2135910,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 10.156932710375873,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "Emmy",
     "tf": "minute",
     "token": "4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 687858,
     "units": 1.1137225544891629e-05,
-    "units_left": 1.1137225544891629e-05
+    "units_left": 3.3411676634674898e-06
    }
   },
   "started_ts": 1795504739.2823005,
@@ -68831,5 +68833,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9146
+ "runs": 9148
 }
