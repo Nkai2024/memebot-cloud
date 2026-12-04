@@ -126,15 +126,6 @@
    "profile": "migrated",
    "symbol": "Emmy"
   },
-  "solana:4tPsVjDAqgDjb5TzGazEDMvM2GK2xDvCG2LxpX8opump": {
-   "count": 1,
-   "first_mcap": 101011,
-   "first_ts": 1795755712.2357311,
-   "last_mcap": 101011,
-   "last_ts": 1795755712.2357311,
-   "profile": "migrated",
-   "symbol": "VOLALITY"
-  },
   "solana:4tqzkSWA9tiWYhzYpSt81We3cVNkrEbkD1tzjFDZpump": {
    "count": 1,
    "first_mcap": 72981,
@@ -802,7 +793,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 04:55:48 UTC",
+ "last_run": "2026-12-04 05:05:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -8957,7 +8948,7 @@
      "vol_m5": 72273.2
     },
     "id": "6737537a",
-    "last_mcap": 1798129,
+    "last_mcap": 1508420,
     "missing": 0,
     "peak_mcap": 2135910,
     "profile": "migrated",
@@ -68833,5 +68824,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9153
+ "runs": 9155
 }
