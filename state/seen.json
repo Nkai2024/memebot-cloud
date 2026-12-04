@@ -765,15 +765,6 @@
    "profile": "migrated",
    "symbol": "FINGART"
   },
-  "solana:cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump": {
-   "count": 1,
-   "first_mcap": 71568,
-   "first_ts": 1795751212.0495465,
-   "last_mcap": 71568,
-   "last_ts": 1795751212.0495465,
-   "profile": "migrated",
-   "symbol": "Dragon"
-  },
   "solana:ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
    "count": 1,
    "first_mcap": 163345,
@@ -802,7 +793,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-04 03:35:48 UTC",
+ "last_run": "2026-12-04 03:50:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -68776,5 +68767,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9137
+ "runs": 9140
 }
