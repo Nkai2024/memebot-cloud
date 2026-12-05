@@ -775,11 +775,11 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 17:32:48 UTC",
+ "last_run": "2026-12-05 17:42:49 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -69619,6 +69619,7 @@
   }
  },
  "rejected": {
+  "bsc:0x0e6DdC488eC8F739DC32291E7cdD8Fe511227777": 1796492569.227437,
   "bsc:0x41A0650681B8512653EC6bd3dea71dEAfee17777": 1796304435.5665264,
   "bsc:0x55f894413fFedef2343ed2946dD2a5EEAF227777": 1796475503.7985046,
   "bsc:0x619b057403Ff153633554B9a00A31d82efC511C1": 1796149828.858147,
@@ -69685,5 +69686,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9593
+ "runs": 9595
 }
