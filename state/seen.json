@@ -405,15 +405,6 @@
    "profile": "migrated",
    "symbol": "HOLD"
   },
-  "solana:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
-   "count": 1,
-   "first_mcap": 197755,
-   "first_ts": 1795825159.3125224,
-   "last_mcap": 197755,
-   "last_ts": 1795825159.3125224,
-   "profile": "migrated",
-   "symbol": "STEADY"
-  },
   "solana:BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": {
    "count": 1,
    "first_mcap": 429074,
@@ -766,7 +757,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 00:18:25 UTC",
+ "last_run": "2026-12-05 00:28:25 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -69268,5 +69259,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9386
+ "runs": 9388
 }
