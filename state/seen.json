@@ -135,6 +135,15 @@
    "profile": "migrated",
    "symbol": "Emmy"
   },
+  "solana:4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2": {
+   "count": 1,
+   "first_mcap": 109203,
+   "first_ts": 1796451228.1355886,
+   "last_mcap": 109203,
+   "last_ts": 1796451228.1355886,
+   "profile": "migrated",
+   "symbol": "KINDELIA"
+  },
   "solana:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": {
    "count": 3,
    "first_mcap": 1792755,
@@ -775,7 +784,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 06:08:58 UTC",
+ "last_run": "2026-12-05 06:23:58 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -9578,7 +9587,7 @@
      "vol_m5": 77677.68
     },
     "id": "071bb8b7",
-    "last_mcap": 725648,
+    "last_mcap": 705269,
     "missing": 0,
     "peak_mcap": 1082660,
     "profile": "migrated",
@@ -9632,7 +9641,7 @@
      "vol_m5": 11417.82
     },
     "id": "732ece18",
-    "last_mcap": 3500085,
+    "last_mcap": 3540230,
     "missing": 0,
     "peak_mcap": 3977116,
     "profile": "survivor",
@@ -9647,6 +9656,60 @@
     "trough_mcap": 3331976,
     "units": 2.8793541697649406e-06,
     "units_left": 2.8793541697649406e-06
+   },
+   "e29822bd": {
+    "chain": "solana",
+    "created_ts": 1796451228.135608,
+    "entry_mcap": 109203,
+    "entry_ts": 1796451228.135608,
+    "features": {
+     "age_min": 20.294373067220054,
+     "boosts": 0,
+     "buys_h1": 7908,
+     "buys_h24": 7908,
+     "buys_m5": 1142,
+     "change_h1": 361,
+     "change_h24": 361,
+     "change_h6": 361,
+     "change_m5": -3.88,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.0419334198944022,
+     "insiders": 0,
+     "liquidity": 21580.22,
+     "lp_locked_pct": 100,
+     "mcap": 109203,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.3959198482299363,
+     "score": 74,
+     "sells_h1": 6825,
+     "sells_h24": 6825,
+     "sells_m5": 889,
+     "top1": 3.44780651883292,
+     "top10": 21.796639787872042,
+     "top5": 14.152908878335943,
+     "txns_h24": 14733,
+     "vol_h1": 523861.17,
+     "vol_h24": 523861.17,
+     "vol_m5": 68381.61
+    },
+    "id": "e29822bd",
+    "last_mcap": 100736,
+    "missing": 0,
+    "peak_mcap": 123518,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "KINDELIA",
+    "tf": "minute",
+    "token": "4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2",
+    "tp_done": [],
+    "trough_mcap": 86923,
+    "units": 8.882539856963637e-05,
+    "units_left": 8.882539856963637e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -69504,5 +69567,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9456
+ "runs": 9459
 }
