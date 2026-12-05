@@ -766,10 +766,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 15:18:30 UTC",
+ "last_run": "2026-12-05 15:33:23 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -9703,12 +9703,10 @@
     "trough_mcap": 2306321,
     "units": 2.8793541697649406e-06,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-04",
-  "positions": {
-   "726e895a": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796484419.4056346,
     "created_ts": 1796483892.9340909,
     "entry_mcap": 73224,
     "entry_ts": 1796483892.9340909,
@@ -9745,23 +9743,28 @@
      "vol_m5": 47883.29
     },
     "id": "726e895a",
-    "last_mcap": 63289,
+    "last_mcap": 35552,
     "missing": 0,
     "peak_mcap": 73224,
+    "pnl": -5.431705888779636,
+    "pnl_pct": -54.31705888779636,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.568294111220364,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "FEAR",
     "tf": "minute",
     "token": "CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump",
     "tp_done": [],
-    "trough_mcap": 63289,
+    "trough_mcap": 35552,
     "units": 0.00013247022834043481,
-    "units_left": 0.00013247022834043481
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-04",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -69616,5 +69619,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9566
+ "runs": 9569
 }
