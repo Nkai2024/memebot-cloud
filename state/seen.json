@@ -216,15 +216,6 @@
    "profile": "migrated",
    "symbol": "QAI"
   },
-  "solana:7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump": {
-   "count": 1,
-   "first_mcap": 181736,
-   "first_ts": 1795906040.3168945,
-   "last_mcap": 181736,
-   "last_ts": 1795906040.3168945,
-   "profile": "migrated",
-   "symbol": "KarenBench"
-  },
   "solana:7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ": {
    "count": 1,
    "first_mcap": 115319,
@@ -793,7 +784,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 22:37:11 UTC",
+ "last_run": "2026-12-05 22:52:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10008,7 +9999,7 @@
      "vol_m5": 54259.08
     },
     "id": "dd8c7718",
-    "last_mcap": 166069,
+    "last_mcap": 176738,
     "missing": 0,
     "peak_mcap": 242219,
     "profile": "migrated",
@@ -69885,5 +69876,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9654
+ "runs": 9657
 }
