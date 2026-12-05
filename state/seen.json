@@ -522,6 +522,15 @@
    "profile": "migrated",
    "symbol": "Forever"
   },
+  "solana:EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump": {
+   "count": 1,
+   "first_mcap": 336130,
+   "first_ts": 1796434095.9393585,
+   "last_mcap": 336130,
+   "last_ts": 1796434095.9393585,
+   "profile": "migrated",
+   "symbol": "QPANIC"
+  },
   "solana:EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump": {
    "count": 1,
    "first_mcap": 68178,
@@ -748,7 +757,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 01:23:25 UTC",
+ "last_run": "2026-12-05 01:33:25 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -9390,6 +9399,64 @@
     "tp_done": [],
     "trough_mcap": 36076,
     "units": 0.00012390782279903938,
+    "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1796434321.4089131,
+    "created_ts": 1796434095.9393744,
+    "entry_mcap": 336130,
+    "entry_ts": 1796434095.9393744,
+    "features": {
+     "age_min": 15.37784253358841,
+     "boosts": 0,
+     "buys_h1": 2923,
+     "buys_h24": 2923,
+     "buys_m5": 1258,
+     "change_h1": 316,
+     "change_h24": 316,
+     "change_h6": 316,
+     "change_m5": 2.56,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.51386032863172,
+     "insiders": 0,
+     "liquidity": 37169.53,
+     "lp_locked_pct": 100,
+     "mcap": 336130,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.3447572007134728,
+     "score": 74,
+     "sells_h1": 1491,
+     "sells_h24": 1491,
+     "sells_m5": 510,
+     "top1": 2.125122825475147,
+     "top10": 20.953998389195206,
+     "top5": 10.542623869311676,
+     "txns_h24": 4414,
+     "vol_h1": 584677.8,
+     "vol_h24": 584677.8,
+     "vol_m5": 46424.01
+    },
+    "id": "ef2be794",
+    "last_mcap": 150912,
+    "missing": 0,
+    "peak_mcap": 358979,
+    "pnl": -5.775649278552941,
+    "pnl_pct": -57.75649278552941,
+    "profile": "migrated",
+    "realized": 4.224350721447059,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "QPANIC",
+    "tf": "minute",
+    "token": "EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump",
+    "tp_done": [],
+    "trough_mcap": 150912,
+    "units": 2.885788236694136e-05,
     "units_left": 0.0
    }
   ],
@@ -69250,5 +69317,5 @@
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9399
+ "runs": 9401
 }
