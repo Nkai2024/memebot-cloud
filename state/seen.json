@@ -775,7 +775,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 08:23:58 UTC",
+ "last_run": "2026-12-05 08:33:58 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -9594,12 +9594,10 @@
     "trough_mcap": 32355,
     "units": 8.882539856963637e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-04",
-  "positions": {
-   "071bb8b7": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796459254.4918377,
     "created_ts": 1796442495.2372952,
     "entry_mcap": 857289,
     "entry_ts": 1796442495.2372952,
@@ -9636,13 +9634,16 @@
      "vol_m5": 77677.68
     },
     "id": "071bb8b7",
-    "last_mcap": 1155982,
+    "last_mcap": 847037,
     "missing": 0,
     "peak_mcap": 1384764,
+    "pnl": 1.400298326935257,
+    "pnl_pct": 14.002983269352566,
     "profile": "migrated",
-    "realized": 8.611353945402307,
+    "realized": 11.400298326935257,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "QBTC",
     "tf": "minute",
@@ -9652,8 +9653,11 @@
     ],
     "trough_mcap": 522947,
     "units": 1.1314737503922247e-05,
-    "units_left": 3.394421251176675e-06
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-04",
+  "positions": {
    "732ece18": {
     "chain": "solana",
     "created_ts": 1796438895.251627,
@@ -9692,7 +9696,7 @@
      "vol_m5": 11417.82
     },
     "id": "732ece18",
-    "last_mcap": 3858557,
+    "last_mcap": 3436329,
     "missing": 0,
     "peak_mcap": 4057540,
     "profile": "survivor",
@@ -69564,5 +69568,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9483
+ "runs": 9485
 }
