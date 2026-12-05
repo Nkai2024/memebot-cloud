@@ -414,6 +414,15 @@
    "profile": "migrated",
    "symbol": "Biscuit"
   },
+  "solana:CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump": {
+   "count": 1,
+   "first_mcap": 73224,
+   "first_ts": 1796483892.9340699,
+   "last_mcap": 73224,
+   "last_ts": 1796483892.9340699,
+   "profile": "migrated",
+   "symbol": "FEAR"
+  },
   "solana:CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump": {
    "count": 1,
    "first_mcap": 59642,
@@ -757,10 +766,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 15:08:23 UTC",
+ "last_run": "2026-12-05 15:18:30 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -9636,12 +9645,10 @@
     "trough_mcap": 522947,
     "units": 1.1314737503922247e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-04",
-  "positions": {
-   "732ece18": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796483639.3995595,
     "created_ts": 1796438895.251627,
     "entry_mcap": 3368811,
     "entry_ts": 1796438895.251627,
@@ -9678,21 +9685,81 @@
      "vol_m5": 11417.82
     },
     "id": "732ece18",
-    "last_mcap": 2403500,
+    "last_mcap": 2306321,
     "missing": 0,
     "peak_mcap": 4057540,
+    "pnl": -3.5585064614785464,
+    "pnl_pct": -35.585064614785466,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 6.441493538521454,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "QI",
     "tf": "hour",
     "token": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
     "tp_done": [],
-    "trough_mcap": 2384100,
+    "trough_mcap": 2306321,
     "units": 2.8793541697649406e-06,
-    "units_left": 2.8793541697649406e-06
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-04",
+  "positions": {
+   "726e895a": {
+    "chain": "solana",
+    "created_ts": 1796483892.9340909,
+    "entry_mcap": 73224,
+    "entry_ts": 1796483892.9340909,
+    "features": {
+     "age_min": 27.775838569800058,
+     "boosts": 0,
+     "buys_h1": 4182,
+     "buys_h24": 4182,
+     "buys_m5": 843,
+     "change_h1": 227,
+     "change_h24": 227,
+     "change_h6": 227,
+     "change_m5": 51.38,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.0998322456908487,
+     "insiders": 0,
+     "liquidity": 16686.39,
+     "lp_locked_pct": 100,
+     "mcap": 73224,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2876634133412895,
+     "score": 72,
+     "sells_h1": 3238,
+     "sells_h24": 3238,
+     "sells_m5": 720,
+     "top1": 4.378952066472545,
+     "top10": 23.8604673243831,
+     "top5": 14.129427806962354,
+     "txns_h24": 7420,
+     "vol_h1": 181203.11,
+     "vol_h24": 181203.11,
+     "vol_m5": 47883.29
+    },
+    "id": "726e895a",
+    "last_mcap": 63289,
+    "missing": 0,
+    "peak_mcap": 73224,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "FEAR",
+    "tf": "minute",
+    "token": "CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump",
+    "tp_done": [],
+    "trough_mcap": 63289,
+    "units": 0.00013247022834043481,
+    "units_left": 0.00013247022834043481
    }
   },
   "started_ts": 1795504739.2823005,
@@ -69503,7 +69570,6 @@
   "solana:6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump": 1796398169.9868045,
   "solana:6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": 1796245686.3009515,
   "solana:6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump": 1796349337.4812908,
-  "solana:6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump": 1795879047.9691765,
   "solana:6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump": 1795886848.41553,
   "solana:7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump": 1796041998.702107,
   "solana:7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump": 1796227115.9639337,
@@ -69550,5 +69616,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9564
+ "runs": 9566
 }
