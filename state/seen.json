@@ -757,11 +757,11 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-05 12:48:23 UTC",
+ "last_run": "2026-12-05 12:58:23 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -9678,7 +9678,7 @@
      "vol_m5": 11417.82
     },
     "id": "732ece18",
-    "last_mcap": 3208050,
+    "last_mcap": 3082173,
     "missing": 0,
     "peak_mcap": 4057540,
     "profile": "survivor",
@@ -69483,6 +69483,7 @@
  },
  "rejected": {
   "bsc:0x41A0650681B8512653EC6bd3dea71dEAfee17777": 1796304435.5665264,
+  "bsc:0x55f894413fFedef2343ed2946dD2a5EEAF227777": 1796475503.7985046,
   "bsc:0x619b057403Ff153633554B9a00A31d82efC511C1": 1796149828.858147,
   "bsc:0x678030f7cDaD53a2283ef5CB66D7d9847B2E7777": 1795927912.731643,
   "bsc:0xBCC22c2eC4e6728625cF40435EDCc6CC0a567777": 1796180051.8770983,
@@ -69550,5 +69551,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9536
+ "runs": 9538
 }
