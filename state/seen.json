@@ -838,7 +838,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 14:25:22 UTC",
+ "last_run": "2026-12-06 14:35:22 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10351,9 +10351,9 @@
      "vol_m5": 10765.47
     },
     "id": "0879e74d",
-    "last_mcap": 48287,
+    "last_mcap": 61531,
     "missing": 0,
-    "peak_mcap": 62044,
+    "peak_mcap": 69686,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -10363,7 +10363,7 @@
     "tf": "minute",
     "token": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
     "tp_done": [],
-    "trough_mcap": 48287,
+    "trough_mcap": 45834,
     "units": 0.00015634066146605634,
     "units_left": 0.00015634066146605634
    },
@@ -10405,7 +10405,7 @@
      "vol_m5": 18004.66
     },
     "id": "1bddac1d",
-    "last_mcap": 112116,
+    "last_mcap": 100314,
     "missing": 0,
     "peak_mcap": 281749,
     "profile": "migrated",
@@ -70284,5 +70284,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9844
+ "runs": 9846
 }
