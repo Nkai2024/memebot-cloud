@@ -594,6 +594,15 @@
    "profile": "migrated",
    "symbol": "QPANIC"
   },
+  "solana:EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump": {
+   "count": 1,
+   "first_mcap": 84978,
+   "first_ts": 1796581211.4452345,
+   "last_mcap": 84978,
+   "last_ts": 1796581211.4452345,
+   "profile": "migrated",
+   "symbol": "Optus"
+  },
   "solana:EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump": {
    "count": 1,
    "first_mcap": 68178,
@@ -865,7 +874,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 18:15:21 UTC",
+ "last_run": "2026-12-06 18:25:21 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10635,7 +10644,62 @@
    }
   ],
   "last_summary_day": "2026-12-05",
-  "positions": {},
+  "positions": {
+   "619ac3e1": {
+    "chain": "solana",
+    "created_ts": 1796581211.4452505,
+    "entry_mcap": 84978,
+    "entry_ts": 1796581211.4452505,
+    "features": {
+     "age_min": 21.997735317548116,
+     "boosts": 0,
+     "buys_h1": 6339,
+     "buys_h24": 6339,
+     "buys_m5": 1146,
+     "change_h1": 250,
+     "change_h24": 250,
+     "change_h6": 250,
+     "change_m5": 37.21,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.16603315351888792,
+     "insiders": 0,
+     "liquidity": 19598.5,
+     "lp_locked_pct": 100,
+     "mcap": 84978,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.0,
+     "score": 74,
+     "sells_h1": 5066,
+     "sells_h24": 5066,
+     "sells_m5": 1038,
+     "top1": 3.8878256198162306,
+     "top10": 21.903953468365394,
+     "top5": 13.917717260005842,
+     "txns_h24": 11405,
+     "vol_h1": 259222.75,
+     "vol_h24": 259222.75,
+     "vol_m5": 56618.48
+    },
+    "id": "619ac3e1",
+    "last_mcap": 85470,
+    "missing": 0,
+    "peak_mcap": 96850,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "Optus",
+    "tf": "minute",
+    "token": "EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump",
+    "tp_done": [],
+    "trough_mcap": 76412,
+    "units": 0.00011414719103768033,
+    "units_left": 0.00011414719103768033
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -70496,5 +70560,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9890
+ "runs": 9892
 }
