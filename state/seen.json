@@ -802,7 +802,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 07:06:36 UTC",
+ "last_run": "2026-12-06 07:16:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10095,12 +10095,10 @@
     "trough_mcap": 807326,
     "units": 9.838825832496525e-06,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-05",
-  "positions": {
-   "03f73cfb": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796541251.8100703,
     "created_ts": 1796536585.4161162,
     "entry_mcap": 73122,
     "entry_ts": 1796536585.4161162,
@@ -10137,13 +10135,16 @@
      "vol_m5": 23925.63
     },
     "id": "03f73cfb",
-    "last_mcap": 101121,
+    "last_mcap": 53826,
     "missing": 0,
     "peak_mcap": 172483,
+    "pnl": 1.2359714272038502,
+    "pnl_pct": 12.359714272038502,
     "profile": "migrated",
-    "realized": 9.158147376986404,
+    "realized": 11.23597142720385,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "POGE",
     "tf": "minute",
@@ -10153,9 +10154,11 @@
     ],
     "trough_mcap": 41645,
     "units": 0.00013265501490659446,
-    "units_left": 3.979650447197835e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-05",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -70015,5 +70018,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9756
+ "runs": 9758
 }
