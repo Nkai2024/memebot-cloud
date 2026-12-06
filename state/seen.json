@@ -874,7 +874,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 18:25:21 UTC",
+ "last_run": "2026-12-06 18:35:21 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10641,12 +10641,10 @@
     "trough_mcap": 114668,
     "units": 3.20325477103333e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-05",
-  "positions": {
-   "619ac3e1": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796581977.730005,
     "created_ts": 1796581211.4452505,
     "entry_mcap": 84978,
     "entry_ts": 1796581211.4452505,
@@ -10683,23 +10681,28 @@
      "vol_m5": 56618.48
     },
     "id": "619ac3e1",
-    "last_mcap": 85470,
+    "last_mcap": 37724,
     "missing": 0,
     "peak_mcap": 96850,
+    "pnl": -5.823094024335711,
+    "pnl_pct": -58.23094024335711,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.176905975664289,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Optus",
     "tf": "minute",
     "token": "EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump",
     "tp_done": [],
-    "trough_mcap": 76412,
+    "trough_mcap": 37724,
     "units": 0.00011414719103768033,
-    "units_left": 0.00011414719103768033
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-05",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -70560,5 +70563,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9892
+ "runs": 9894
 }
