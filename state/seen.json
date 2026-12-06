@@ -811,7 +811,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 08:31:35 UTC",
+ "last_run": "2026-12-06 08:41:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10164,12 +10164,10 @@
     "trough_mcap": 41645,
     "units": 0.00013265501490659446,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-05",
-  "positions": {
-   "51887eaf": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796546651.8486912,
     "created_ts": 1796545585.5074213,
     "entry_mcap": 63656,
     "entry_ts": 1796545585.5074213,
@@ -10206,23 +10204,28 @@
      "vol_m5": 68040.65
     },
     "id": "51887eaf",
-    "last_mcap": 74181,
+    "last_mcap": 21034,
     "missing": 0,
-    "peak_mcap": 77402,
+    "peak_mcap": 78279,
+    "pnl": -6.890962265929371,
+    "pnl_pct": -68.90962265929372,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.109037734070629,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ELFONT",
     "tf": "minute",
     "token": "GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump",
     "tp_done": [],
-    "trough_mcap": 53651,
+    "trough_mcap": 21034,
     "units": 0.0001523815508357421,
-    "units_left": 0.0001523815508357421
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-05",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -70082,5 +70085,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9773
+ "runs": 9775
 }
