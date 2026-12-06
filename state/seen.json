@@ -883,7 +883,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 22:24:43 UTC",
+ "last_run": "2026-12-06 22:39:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10810,7 +10810,7 @@
      "vol_m5": 81408.65
     },
     "id": "7263c86e",
-    "last_mcap": 436214,
+    "last_mcap": 449920,
     "missing": 0,
     "peak_mcap": 509970,
     "profile": "migrated",
@@ -70686,5 +70686,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9940
+ "runs": 9943
 }
