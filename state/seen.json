@@ -838,7 +838,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 15:05:21 UTC",
+ "last_run": "2026-12-06 15:20:22 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10309,12 +10309,10 @@
     "trough_mcap": 52256,
     "units": 0.0001344160523252591,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-05",
-  "positions": {
-   "0879e74d": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796570217.6608942,
     "created_ts": 1796566811.2111642,
     "entry_mcap": 62044,
     "entry_ts": 1796566811.2111642,
@@ -10351,22 +10349,28 @@
      "vol_m5": 10765.47
     },
     "id": "0879e74d",
-    "last_mcap": 44949,
+    "last_mcap": 1390,
     "missing": 0,
     "peak_mcap": 80437,
+    "pnl": -9.789205886145316,
+    "pnl_pct": -97.89205886145315,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.21079411385468377,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "PQSB",
     "tf": "minute",
     "token": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
     "tp_done": [],
-    "trough_mcap": 44949,
+    "trough_mcap": 1390,
     "units": 0.00015634066146605634,
-    "units_left": 0.00015634066146605634
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-05",
+  "positions": {
    "1bddac1d": {
     "chain": "solana",
     "created_ts": 1796560849.1941671,
@@ -10405,7 +10409,7 @@
      "vol_m5": 18004.66
     },
     "id": "1bddac1d",
-    "last_mcap": 137257,
+    "last_mcap": 191580,
     "missing": 0,
     "peak_mcap": 281749,
     "profile": "migrated",
@@ -70284,5 +70288,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9852
+ "runs": 9855
 }
