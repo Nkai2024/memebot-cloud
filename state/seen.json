@@ -702,15 +702,6 @@
    "profile": "migrated",
    "symbol": "SIE"
   },
-  "solana:FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": {
-   "count": 1,
-   "first_mcap": 202876,
-   "first_ts": 1795985376.7873878,
-   "last_mcap": 202876,
-   "last_ts": 1795985376.7873878,
-   "profile": "migrated",
-   "symbol": "SOLBRO"
-  },
   "solana:FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump": {
    "count": 1,
    "first_mcap": 116447,
@@ -874,7 +865,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 20:49:43 UTC",
+ "last_run": "2026-12-06 20:59:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -70563,5 +70554,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9921
+ "runs": 9923
 }
