@@ -342,15 +342,6 @@
    "profile": "migrated",
    "symbol": "WINSTON"
   },
-  "solana:99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump": {
-   "count": 1,
-   "first_mcap": 389425,
-   "first_ts": 1795994349.0838633,
-   "last_mcap": 389425,
-   "last_ts": 1795994349.0838633,
-   "profile": "migrated",
-   "symbol": "Kimchi"
-  },
   "solana:9BS9gdFNT6XL3sfivTzCXm1s8JhubRLHmK3AyQCcpump": {
    "count": 1,
    "first_mcap": 68847,
@@ -702,15 +693,6 @@
    "profile": "migrated",
    "symbol": "VAULT"
   },
-  "solana:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
-   "count": 1,
-   "first_mcap": 386102,
-   "first_ts": 1795994343.1420262,
-   "last_mcap": 386102,
-   "last_ts": 1795994343.1420262,
-   "profile": "survivor",
-   "symbol": "CEO"
-  },
   "solana:FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump": {
    "count": 1,
    "first_mcap": 101851,
@@ -883,7 +865,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 23:09:43 UTC",
+ "last_run": "2026-12-06 23:19:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10810,7 +10792,7 @@
      "vol_m5": 81408.65
     },
     "id": "7263c86e",
-    "last_mcap": 539538,
+    "last_mcap": 396216,
     "missing": 0,
     "peak_mcap": 539538,
     "profile": "migrated",
@@ -70686,5 +70668,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9949
+ "runs": 9951
 }
