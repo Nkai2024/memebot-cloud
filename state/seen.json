@@ -856,10 +856,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 17:20:28 UTC",
+ "last_run": "2026-12-06 17:30:21 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -10507,12 +10507,10 @@
     "trough_mcap": 64006,
     "units": 0.00013785458473082826,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-05",
-  "positions": {
-   "85d8f8b0": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796578137.7050405,
     "created_ts": 1796577611.0166528,
     "entry_mcap": 56479,
     "entry_ts": 1796577611.0166528,
@@ -10549,23 +10547,28 @@
      "vol_m5": 23360.77
     },
     "id": "85d8f8b0",
-    "last_mcap": 56479,
+    "last_mcap": 26478,
     "missing": 0,
-    "peak_mcap": 56479,
+    "peak_mcap": 56808,
+    "pnl": -5.588953380902637,
+    "pnl_pct": -55.88953380902637,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.411046619097363,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ELEPHANT",
     "tf": "minute",
     "token": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
     "tp_done": [],
-    "trough_mcap": 56479,
+    "trough_mcap": 26478,
     "units": 0.00017174525044706882,
-    "units_left": 0.00017174525044706882
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-05",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -70426,5 +70429,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9879
+ "runs": 9881
 }
