@@ -865,10 +865,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 17:50:28 UTC",
+ "last_run": "2026-12-06 18:00:22 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -10574,12 +10574,10 @@
     "trough_mcap": 26478,
     "units": 0.00017174525044706882,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-05",
-  "positions": {
-   "ac4e31c7": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796579877.716088,
     "created_ts": 1796579411.362452,
     "entry_mcap": 302817,
     "entry_ts": 1796579411.362452,
@@ -10616,23 +10614,28 @@
      "vol_m5": 54978.83
     },
     "id": "ac4e31c7",
-    "last_mcap": 253790,
+    "last_mcap": 114668,
     "missing": 0,
     "peak_mcap": 322413,
+    "pnl": -6.437085064576957,
+    "pnl_pct": -64.37085064576956,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.5629149354230436,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "PQC",
     "tf": "minute",
     "token": "DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump",
     "tp_done": [],
-    "trough_mcap": 253790,
+    "trough_mcap": 114668,
     "units": 3.20325477103333e-05,
-    "units_left": 3.20325477103333e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-05",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -70426,7 +70429,6 @@
   "bsc:0x619b057403Ff153633554B9a00A31d82efC511C1": 1796149828.858147,
   "bsc:0xBCC22c2eC4e6728625cF40435EDCc6CC0a567777": 1796180051.8770983,
   "bsc:0xDeD6c9251BB147829c54d4E10bd806F17D3d5e56": 1796064168.196626,
-  "bsc:0xEaA121B22d2a5cf4065394718F734A9e2848F021": 1795975187.5845428,
   "bsc:0xEeE0E365c1EC0c4195Ab4D135B17239E58E1240a": 1796423045.0071862,
   "bsc:0xbf80D8Fd5C6a9e5E11F558417D4F986399597777": 1796512631.719455,
   "bsc:0xc2B12DBF427729233F290FE3552A48Daf3D14C77": 1796029448.560277,
@@ -70494,5 +70496,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9885
+ "runs": 9887
 }
