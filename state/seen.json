@@ -720,6 +720,15 @@
    "profile": "migrated",
    "symbol": "SOLANA"
   },
+  "solana:GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump": {
+   "count": 1,
+   "first_mcap": 56479,
+   "first_ts": 1796577611.016637,
+   "last_mcap": 56479,
+   "last_ts": 1796577611.016637,
+   "profile": "migrated",
+   "symbol": "ELEPHANT"
+  },
   "solana:GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump": {
    "count": 1,
    "first_mcap": 154096,
@@ -847,10 +856,10 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-06 17:10:21 UTC",
+ "last_run": "2026-12-06 17:20:28 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -10436,12 +10445,10 @@
     "trough_mcap": 60679,
     "units": 0.00014429585112238369,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-05",
-  "positions": {
-   "1bddac1d": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796577117.698871,
     "created_ts": 1796560849.1941671,
     "entry_mcap": 70364,
     "entry_ts": 1796560849.1941671,
@@ -10478,24 +10485,85 @@
      "vol_m5": 18004.66
     },
     "id": "1bddac1d",
-    "last_mcap": 669924,
+    "last_mcap": 714209,
     "missing": 0,
-    "peak_mcap": 697612,
+    "peak_mcap": 714209,
+    "pnl": 20.70241183630834,
+    "pnl_pct": 207.02411836308337,
     "profile": "migrated",
-    "realized": 16.37692050338241,
+    "realized": 30.70241183630834,
+    "reason": "all take-profits hit",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Blip",
     "tf": "minute",
     "token": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
     "tp_done": [
      0,
-     1
+     1,
+     2
     ],
     "trough_mcap": 64006,
     "units": 0.00013785458473082826,
-    "units_left": 2.067818770962424e-05
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-05",
+  "positions": {
+   "85d8f8b0": {
+    "chain": "solana",
+    "created_ts": 1796577611.0166528,
+    "entry_mcap": 56479,
+    "entry_ts": 1796577611.0166528,
+    "features": {
+     "age_min": 14.63285186290741,
+     "boosts": 0,
+     "buys_h1": 2029,
+     "buys_h24": 2029,
+     "buys_m5": 524,
+     "change_h1": 31.18,
+     "change_h24": 31.18,
+     "change_h6": 31.18,
+     "change_m5": 7.11,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.18953183971064827,
+     "insiders": 0,
+     "liquidity": 19668.52,
+     "lp_locked_pct": 100,
+     "mcap": 56479,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.22398231715089448,
+     "score": 75,
+     "sells_h1": 1247,
+     "sells_h24": 1247,
+     "sells_m5": 299,
+     "top1": 3.749188891639868,
+     "top10": 21.100367600317075,
+     "top5": 13.757472487869348,
+     "txns_h24": 3276,
+     "vol_h1": 100653.88,
+     "vol_h24": 100653.88,
+     "vol_m5": 23360.77
+    },
+    "id": "85d8f8b0",
+    "last_mcap": 56479,
+    "missing": 0,
+    "peak_mcap": 56479,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "ELEPHANT",
+    "tf": "minute",
+    "token": "GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump",
+    "tp_done": [],
+    "trough_mcap": 56479,
+    "units": 0.00017174525044706882,
+    "units_left": 0.00017174525044706882
    }
   },
   "started_ts": 1795504739.2823005,
@@ -70358,5 +70426,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9877
+ "runs": 9879
 }
