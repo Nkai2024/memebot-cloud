@@ -108,15 +108,6 @@
    "profile": "migrated",
    "symbol": "Yumi"
   },
-  "solana:3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": {
-   "count": 1,
-   "first_mcap": 126061,
-   "first_ts": 1796056357.0205903,
-   "last_mcap": 126061,
-   "last_ts": 1796056357.0205903,
-   "profile": "migrated",
-   "symbol": "DELIA"
-  },
   "solana:3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump": {
    "count": 1,
    "first_mcap": 71775,
@@ -910,10 +901,10 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 16:32:58 UTC",
+ "last_run": "2026-12-07 16:42:58 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -11254,7 +11245,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 484720,
+    "last_mcap": 464747,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11308,7 +11299,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 1952198,
+    "last_mcap": 1808970,
     "missing": 0,
     "peak_mcap": 2230688,
     "profile": "migrated",
@@ -71155,14 +71146,12 @@
   "solana:BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796494057.37016,
   "solana:BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK": 1796340661.6396618,
   "solana:BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump": 1796184839.9250028,
-  "solana:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1796056656.201538,
   "solana:BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump": 1796610236.6117187,
   "solana:C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump": 1796172542.2217095,
   "solana:CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump": 1796118651.9299576,
   "solana:Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump": 1796257961.9538145,
   "solana:Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump": 1796344860.3779123,
   "solana:CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump": 1796234586.2925677,
-  "solana:CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump": 1796056657.5060074,
   "solana:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796505157.5831344,
   "solana:DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": 1796077620.6674383,
   "solana:DQYyeTngpqipsEme4WEx2TxVWtqoZLmumm4K2XHmpump": 1796493757.487126,
@@ -71188,5 +71177,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10158
+ "runs": 10160
 }
