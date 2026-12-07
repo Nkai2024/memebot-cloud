@@ -883,10 +883,10 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 09:13:27 UTC",
+ "last_run": "2026-12-07 09:23:27 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -10928,7 +10928,7 @@
      "vol_m5": 38951.52
     },
     "id": "7571d6df",
-    "last_mcap": 72437,
+    "last_mcap": 69196,
     "missing": 0,
     "peak_mcap": 73933,
     "profile": "migrated",
@@ -10940,7 +10940,7 @@
     "tf": "minute",
     "token": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
     "tp_done": [],
-    "trough_mcap": 56838,
+    "trough_mcap": 48383,
     "units": 0.0001513496645342487,
     "units_left": 0.0001513496645342487
    },
@@ -10982,9 +10982,9 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 1671762,
+    "last_mcap": 2230688,
     "missing": 0,
-    "peak_mcap": 1795106,
+    "peak_mcap": 2230688,
     "profile": "migrated",
     "realized": 9.64522857464171,
     "size": 10,
@@ -11038,7 +11038,7 @@
      "vol_m5": 5646.56
     },
     "id": "e984b7ae",
-    "last_mcap": 327134,
+    "last_mcap": 357710,
     "missing": 0,
     "peak_mcap": 463303,
     "profile": "migrated",
@@ -70920,5 +70920,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10070
+ "runs": 10072
 }
