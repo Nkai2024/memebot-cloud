@@ -874,7 +874,7 @@
    "symbol": "QMEOW"
   }
  },
- "last_run": "2026-12-07 01:09:43 UTC",
+ "last_run": "2026-12-07 01:24:06 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10859,21 +10859,23 @@
      "vol_m5": 5646.56
     },
     "id": "e984b7ae",
-    "last_mcap": 199805,
+    "last_mcap": 273165,
     "missing": 0,
-    "peak_mcap": 203302,
+    "peak_mcap": 273165,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.695505771519892,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "SCHROD",
     "tf": "minute",
     "token": "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 165785,
     "units": 5.3455306954700755e-05,
-    "units_left": 5.3455306954700755e-05
+    "units_left": 1.603659208641023e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -70737,5 +70739,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump": 1796015636.3655934
  },
- "runs": 9973
+ "runs": 9976
 }
