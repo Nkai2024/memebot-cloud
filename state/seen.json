@@ -99,15 +99,6 @@
    "profile": "migrated",
    "symbol": "INF"
   },
-  "solana:3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump": {
-   "count": 1,
-   "first_mcap": 196196,
-   "first_ts": 1796059957.243047,
-   "last_mcap": 196196,
-   "last_ts": 1796059957.243047,
-   "profile": "migrated",
-   "symbol": "Yumi"
-  },
   "solana:3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump": {
    "count": 1,
    "first_mcap": 71775,
@@ -901,11 +892,11 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 17:27:59 UTC",
+ "last_run": "2026-12-07 17:38:00 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
-  "rejected_safety": 1
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -11245,7 +11236,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 415217,
+    "last_mcap": 420972,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11299,7 +11290,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 1585498,
+    "last_mcap": 1636119,
     "missing": 0,
     "peak_mcap": 2230688,
     "profile": "migrated",
@@ -71179,5 +71170,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10169
+ "runs": 10171
 }
