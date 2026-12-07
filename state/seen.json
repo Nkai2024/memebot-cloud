@@ -468,6 +468,15 @@
    "profile": "migrated",
    "symbol": "S-CLAUDIA"
   },
+  "solana:BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump": {
+   "count": 1,
+   "first_mcap": 83530,
+   "first_ts": 1796681843.6022933,
+   "last_mcap": 83530,
+   "last_ts": 1796681843.6022933,
+   "profile": "migrated",
+   "symbol": "AXOLOTL"
+  },
   "solana:BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad": {
    "count": 1,
    "first_mcap": 59824,
@@ -910,7 +919,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 22:12:34 UTC",
+ "last_run": "2026-12-07 22:22:38 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11610,7 +11619,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 406834,
+    "last_mcap": 382812,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11625,6 +11634,60 @@
     "trough_mcap": 346538,
     "units": 2.0356212737113153e-05,
     "units_left": 2.0356212737113153e-05
+   },
+   "d75954e9": {
+    "chain": "solana",
+    "created_ts": 1796681843.60231,
+    "entry_mcap": 83530,
+    "entry_ts": 1796681843.60231,
+    "features": {
+     "age_min": 28.743510337670646,
+     "boosts": 0,
+     "buys_h1": 4033,
+     "buys_h24": 4033,
+     "buys_m5": 1127,
+     "change_h1": 279,
+     "change_h24": 279,
+     "change_h6": 279,
+     "change_m5": 24.19,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.07114971625700695,
+     "insiders": 0,
+     "liquidity": 18464.29,
+     "lp_locked_pct": 100,
+     "mcap": 83530,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.07262564149133414,
+     "score": 72,
+     "sells_h1": 3130,
+     "sells_h24": 3130,
+     "sells_m5": 795,
+     "top1": 3.660620132762781,
+     "top10": 22.352338212823668,
+     "top5": 14.1957862713494,
+     "txns_h24": 7163,
+     "vol_h1": 179325.56,
+     "vol_h24": 179325.56,
+     "vol_m5": 61070.39
+    },
+    "id": "d75954e9",
+    "last_mcap": 57143,
+    "missing": 0,
+    "peak_mcap": 95909,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "AXOLOTL",
+    "tf": "minute",
+    "token": "BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump",
+    "tp_done": [],
+    "trough_mcap": 57143,
+    "units": 0.00011612594277505087,
+    "units_left": 0.00011612594277505087
    }
   },
   "started_ts": 1795504739.2823005,
@@ -71491,5 +71554,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10226
+ "runs": 10228
 }
