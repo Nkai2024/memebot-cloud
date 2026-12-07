@@ -765,6 +765,15 @@
    "profile": "migrated",
    "symbol": "PMC"
   },
+  "solana:GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump": {
+   "count": 1,
+   "first_mcap": 64090,
+   "first_ts": 1796634498.2524745,
+   "last_mcap": 64090,
+   "last_ts": 1796634498.2524745,
+   "profile": "migrated",
+   "symbol": "DOOM"
+  },
   "solana:H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump": {
    "count": 1,
    "first_mcap": 110163,
@@ -874,7 +883,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 09:03:27 UTC",
+ "last_run": "2026-12-07 09:13:27 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -10881,6 +10890,60 @@
   ],
   "last_summary_day": "2026-12-06",
   "positions": {
+   "7571d6df": {
+    "chain": "solana",
+    "created_ts": 1796634498.2524946,
+    "entry_mcap": 64090,
+    "entry_ts": 1796634498.2524946,
+    "features": {
+     "age_min": 15.506224743525188,
+     "boosts": 0,
+     "buys_h1": 2709,
+     "buys_h24": 2709,
+     "buys_m5": 691,
+     "change_h1": 149,
+     "change_h24": 149,
+     "change_h6": 149,
+     "change_m5": 39,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.023929226780542864,
+     "insiders": 0,
+     "liquidity": 17106.85,
+     "lp_locked_pct": 100,
+     "mcap": 64090,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2477218820703946,
+     "score": 89,
+     "sells_h1": 1454,
+     "sells_h24": 1454,
+     "sells_m5": 411,
+     "top1": 0.6947811129374537,
+     "top10": 6.227583879425652,
+     "top5": 3.2402016525671553,
+     "txns_h24": 4163,
+     "vol_h1": 115166.43,
+     "vol_h24": 115166.43,
+     "vol_m5": 38951.52
+    },
+    "id": "7571d6df",
+    "last_mcap": 72437,
+    "missing": 0,
+    "peak_mcap": 73933,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "DOOM",
+    "tf": "minute",
+    "token": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
+    "tp_done": [],
+    "trough_mcap": 56838,
+    "units": 0.0001513496645342487,
+    "units_left": 0.0001513496645342487
+   },
    "cfc84a2b": {
     "chain": "solana",
     "created_ts": 1796610236.421348,
@@ -10919,7 +10982,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 1541541,
+    "last_mcap": 1671762,
     "missing": 0,
     "peak_mcap": 1795106,
     "profile": "migrated",
@@ -10975,7 +11038,7 @@
      "vol_m5": 5646.56
     },
     "id": "e984b7ae",
-    "last_mcap": 330643,
+    "last_mcap": 327134,
     "missing": 0,
     "peak_mcap": 463303,
     "profile": "migrated",
@@ -70789,7 +70852,6 @@
   "bsc:0xDeD6c9251BB147829c54d4E10bd806F17D3d5e56": 1796064168.196626,
   "bsc:0xEeE0E365c1EC0c4195Ab4D135B17239E58E1240a": 1796423045.0071862,
   "bsc:0xbf80D8Fd5C6a9e5E11F558417D4F986399597777": 1796512631.719455,
-  "bsc:0xc2B12DBF427729233F290FE3552A48Daf3D14C77": 1796029448.560277,
   "bsc:0xd51DfD38F1c451b70b9657aD3A1e726C62B1ffcA": 1796585122.020561,
   "bsc:0xeafEAA29B2d4ecbfAc69D9831419Bf34fa3fA5bc": 1796618647.665254,
   "bsc:0xf1BF4391b6e9a7019C07a0d5b4F237528D34D3D4": 1796082732.6653502,
@@ -70858,5 +70920,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10068
+ "runs": 10070
 }
