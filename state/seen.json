@@ -675,15 +675,6 @@
    "profile": "survivor",
    "symbol": "Warren"
   },
-  "solana:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": {
-   "count": 1,
-   "first_mcap": 55596,
-   "first_ts": 1796073721.5445666,
-   "last_mcap": 55596,
-   "last_ts": 1796073721.5445666,
-   "profile": "migrated",
-   "symbol": "geeg"
-  },
   "solana:FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump": {
    "count": 1,
    "first_mcap": 480253,
@@ -910,7 +901,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 21:17:34 UTC",
+ "last_run": "2026-12-07 21:27:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11494,7 +11485,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 371440,
+    "last_mcap": 376289,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11548,7 +11539,7 @@
      "vol_m5": 12142.76
     },
     "id": "927e2092",
-    "last_mcap": 55837,
+    "last_mcap": 57369,
     "missing": 0,
     "peak_mcap": 80449,
     "profile": "migrated",
@@ -71429,5 +71420,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10215
+ "runs": 10217
 }
