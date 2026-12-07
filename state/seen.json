@@ -216,6 +216,15 @@
    "profile": "migrated",
    "symbol": "QI"
   },
+  "solana:6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump": {
+   "count": 1,
+   "first_mcap": 280184,
+   "first_ts": 1796669836.379956,
+   "last_mcap": 280184,
+   "last_ts": 1796669836.379956,
+   "profile": "migrated",
+   "symbol": "SOLCAT"
+  },
   "solana:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
    "count": 1,
    "first_mcap": 60968,
@@ -883,10 +892,10 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 18:47:27 UTC",
+ "last_run": "2026-12-07 18:57:33 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -11227,7 +11236,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 424826,
+    "last_mcap": 409497,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11239,9 +11248,63 @@
     "tf": "hour",
     "token": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
     "tp_done": [],
-    "trough_mcap": 414110,
+    "trough_mcap": 409497,
     "units": 2.0356212737113153e-05,
     "units_left": 2.0356212737113153e-05
+   },
+   "49b75be0": {
+    "chain": "solana",
+    "created_ts": 1796669836.3799744,
+    "entry_mcap": 280184,
+    "entry_ts": 1796669836.3799744,
+    "features": {
+     "age_min": 21.316250252723695,
+     "boosts": 0,
+     "buys_h1": 3827,
+     "buys_h24": 3827,
+     "buys_m5": 1502,
+     "change_h1": 415,
+     "change_h24": 415,
+     "change_h6": 415,
+     "change_m5": 82.44,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.28618256579078594,
+     "insiders": 0,
+     "liquidity": 34520.35,
+     "lp_locked_pct": 100,
+     "mcap": 280184,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.0,
+     "score": 83,
+     "sells_h1": 948,
+     "sells_h24": 948,
+     "sells_m5": 414,
+     "top1": 1.5082885633793313,
+     "top10": 14.63321482664772,
+     "top5": 7.475230499131918,
+     "txns_h24": 4775,
+     "vol_h1": 392631.74,
+     "vol_h24": 392631.74,
+     "vol_m5": 67871.93
+    },
+    "id": "49b75be0",
+    "last_mcap": 280184,
+    "missing": 0,
+    "peak_mcap": 280184,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "SOLCAT",
+    "tf": "minute",
+    "token": "6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump",
+    "tp_done": [],
+    "trough_mcap": 280184,
+    "units": 3.462010678696856e-05,
+    "units_left": 3.462010678696856e-05
    },
    "cfc84a2b": {
     "chain": "solana",
@@ -11281,7 +11344,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 1655331,
+    "last_mcap": 1632611,
     "missing": 0,
     "peak_mcap": 2230688,
     "profile": "migrated",
@@ -71162,5 +71225,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10185
+ "runs": 10187
 }
