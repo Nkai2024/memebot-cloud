@@ -72,6 +72,15 @@
    "profile": "migrated",
    "symbol": "BOOBILLIONS"
   },
+  "solana:3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump": {
+   "count": 1,
+   "first_mcap": 223932,
+   "first_ts": 1796681243.8486123,
+   "last_mcap": 223932,
+   "last_ts": 1796681243.8486123,
+   "profile": "migrated",
+   "symbol": "AMC"
+  },
   "solana:3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump": {
    "count": 1,
    "first_mcap": 390394,
@@ -901,7 +910,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 22:02:34 UTC",
+ "last_run": "2026-12-07 22:12:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11501,6 +11510,64 @@
     "trough_mcap": 1332,
     "units": 0.00013639687271500082,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1796681530.4043584,
+    "created_ts": 1796681243.8486278,
+    "entry_mcap": 223932,
+    "entry_ts": 1796681243.8486278,
+    "features": {
+     "age_min": 13.175145149230957,
+     "boosts": 0,
+     "buys_h1": 3095,
+     "buys_h24": 3095,
+     "buys_m5": 1815,
+     "change_h1": 279,
+     "change_h24": 279,
+     "change_h6": 279,
+     "change_m5": 50.66,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.5090473733229368,
+     "insiders": 0,
+     "liquidity": 30491.93,
+     "lp_locked_pct": 100,
+     "mcap": 223932,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.05146386311321166,
+     "score": 81,
+     "sells_h1": 752,
+     "sells_h24": 752,
+     "sells_m5": 452,
+     "top1": 1.814121528053974,
+     "top10": 17.708810707588366,
+     "top5": 9.031322965235304,
+     "txns_h24": 3847,
+     "vol_h1": 330026.34,
+     "vol_h24": 330026.34,
+     "vol_m5": 52307.73
+    },
+    "id": "fa246fac",
+    "last_mcap": 111739,
+    "missing": 0,
+    "peak_mcap": 246985,
+    "pnl": -5.305037908829466,
+    "pnl_pct": -53.05037908829466,
+    "profile": "migrated",
+    "realized": 4.694962091170534,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "AMC",
+    "tf": "minute",
+    "token": "3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump",
+    "tp_done": [],
+    "trough_mcap": 111739,
+    "units": 4.33167211474912e-05,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-07",
@@ -11543,7 +11610,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 382102,
+    "last_mcap": 406834,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -71424,5 +71491,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10224
+ "runs": 10226
 }
