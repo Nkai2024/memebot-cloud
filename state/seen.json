@@ -919,7 +919,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 20:32:36 UTC",
+ "last_run": "2026-12-07 20:42:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11383,7 +11383,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 375581,
+    "last_mcap": 363840,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11437,7 +11437,7 @@
      "vol_m5": 67871.93
     },
     "id": "49b75be0",
-    "last_mcap": 367755,
+    "last_mcap": 302577,
     "missing": 0,
     "peak_mcap": 380775,
     "profile": "migrated",
@@ -11493,7 +11493,7 @@
      "vol_m5": 12142.76
     },
     "id": "927e2092",
-    "last_mcap": 63138,
+    "last_mcap": 46426,
     "missing": 0,
     "peak_mcap": 71116,
     "profile": "migrated",
@@ -11505,7 +11505,7 @@
     "tf": "minute",
     "token": "4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump",
     "tp_done": [],
-    "trough_mcap": 51664,
+    "trough_mcap": 46426,
     "units": 0.00013639687271500082,
     "units_left": 0.00013639687271500082
    },
@@ -11547,7 +11547,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 1732481,
+    "last_mcap": 1827115,
     "missing": 0,
     "peak_mcap": 2230688,
     "profile": "migrated",
@@ -71416,7 +71416,6 @@
   "solana:EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump": 1796404171.6563332,
   "solana:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796258853.0160966,
   "solana:FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump": 1796308924.5787435,
-  "solana:FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": 1796071056.195644,
   "solana:FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp": 1796240586.3924208,
   "solana:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796578510.4907026,
   "solana:FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump": 1796171639.914132,
@@ -71432,5 +71431,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10206
+ "runs": 10208
 }
