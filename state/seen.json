@@ -901,7 +901,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 20:02:27 UTC",
+ "last_run": "2026-12-07 20:12:28 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -11245,7 +11245,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 366414,
+    "last_mcap": 366898,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11299,7 +11299,7 @@
      "vol_m5": 67871.93
     },
     "id": "49b75be0",
-    "last_mcap": 339415,
+    "last_mcap": 328978,
     "missing": 0,
     "peak_mcap": 355444,
     "profile": "migrated",
@@ -11353,7 +11353,7 @@
      "vol_m5": 54992.9
     },
     "id": "4c01ec91",
-    "last_mcap": 691872,
+    "last_mcap": 589864,
     "missing": 0,
     "peak_mcap": 696994,
     "profile": "migrated",
@@ -11410,7 +11410,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 1798228,
+    "last_mcap": 1741103,
     "missing": 0,
     "peak_mcap": 2230688,
     "profile": "migrated",
@@ -71294,5 +71294,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10200
+ "runs": 10202
 }
