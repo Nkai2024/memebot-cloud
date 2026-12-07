@@ -901,7 +901,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 19:27:27 UTC",
+ "last_run": "2026-12-07 19:37:27 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11245,7 +11245,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 364449,
+    "last_mcap": 365980,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11299,7 +11299,7 @@
      "vol_m5": 67871.93
     },
     "id": "49b75be0",
-    "last_mcap": 274390,
+    "last_mcap": 319366,
     "missing": 0,
     "peak_mcap": 346743,
     "profile": "migrated",
@@ -11353,9 +11353,9 @@
      "vol_m5": 54992.9
     },
     "id": "4c01ec91",
-    "last_mcap": 146900,
+    "last_mcap": 205670,
     "missing": 0,
-    "peak_mcap": 148529,
+    "peak_mcap": 207101,
     "profile": "migrated",
     "realized": 10.032322774451096,
     "size": 10,
@@ -11409,7 +11409,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 1776563,
+    "last_mcap": 1780552,
     "missing": 0,
     "peak_mcap": 2230688,
     "profile": "migrated",
@@ -71227,6 +71227,7 @@
   "bsc:0xf1BF4391b6e9a7019C07a0d5b4F237528D34D3D4": 1796082732.6653502,
   "solana:2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump": 1796385306.157692,
   "solana:3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump": 1796618035.389148,
+  "solana:3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump": 1796671936.6887276,
   "solana:3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump": 1796309487.4581175,
   "solana:4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump": 1796218115.7106318,
   "solana:4gMrgCFwS7nzWGyaU8jkfixp6ovMqGgK6excekUEpump": 1796500657.4483166,
@@ -71264,6 +71265,7 @@
   "solana:CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump": 1796234586.2925677,
   "solana:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796505157.5831344,
   "solana:DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": 1796077620.6674383,
+  "solana:DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump": 1796671939.4799685,
   "solana:DQYyeTngpqipsEme4WEx2TxVWtqoZLmumm4K2XHmpump": 1796493757.487126,
   "solana:DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump": 1796270252.9898055,
   "solana:DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump": 1796603971.8725538,
@@ -71271,6 +71273,7 @@
   "solana:E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump": 1796662666.8739076,
   "solana:EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump": 1796501857.447221,
   "solana:EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump": 1796299023.5072348,
+  "solana:En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump": 1796671937.979861,
   "solana:EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump": 1796404171.6563332,
   "solana:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796258853.0160966,
   "solana:FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump": 1796308924.5787435,
@@ -71290,5 +71293,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10193
+ "runs": 10195
 }
