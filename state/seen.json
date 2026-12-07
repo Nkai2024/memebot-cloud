@@ -883,7 +883,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 09:23:27 UTC",
+ "last_run": "2026-12-07 09:38:27 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -10886,12 +10886,10 @@
     "trough_mcap": 490890,
     "units": 1.5198211311542961e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-06",
-  "positions": {
-   "7571d6df": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796636223.4626622,
     "created_ts": 1796634498.2524946,
     "entry_mcap": 64090,
     "entry_ts": 1796634498.2524946,
@@ -10928,22 +10926,30 @@
      "vol_m5": 38951.52
     },
     "id": "7571d6df",
-    "last_mcap": 69196,
+    "last_mcap": 60634,
     "missing": 0,
-    "peak_mcap": 73933,
+    "peak_mcap": 96502,
+    "pnl": 1.6191827617412997,
+    "pnl_pct": 16.191827617413,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 11.6191827617413,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "DOOM",
     "tf": "minute",
     "token": "GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 48383,
     "units": 0.0001513496645342487,
-    "units_left": 0.0001513496645342487
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-06",
+  "positions": {
    "cfc84a2b": {
     "chain": "solana",
     "created_ts": 1796610236.421348,
@@ -10982,7 +10988,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 2230688,
+    "last_mcap": 1920339,
     "missing": 0,
     "peak_mcap": 2230688,
     "profile": "migrated",
@@ -11038,7 +11044,7 @@
      "vol_m5": 5646.56
     },
     "id": "e984b7ae",
-    "last_mcap": 357710,
+    "last_mcap": 404229,
     "missing": 0,
     "peak_mcap": 463303,
     "profile": "migrated",
@@ -70920,5 +70926,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10072
+ "runs": 10075
 }
