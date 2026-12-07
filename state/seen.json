@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "solana:27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump": {
-   "count": 1,
-   "first_mcap": 94802,
-   "first_ts": 1796081521.5019474,
-   "last_mcap": 94802,
-   "last_ts": 1796081521.5019474,
-   "profile": "migrated",
-   "symbol": "Larpinu"
-  },
   "solana:2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump": {
    "count": 1,
    "first_mcap": 220183,
@@ -278,15 +269,6 @@
    "last_ts": 1796162079.58913,
    "profile": "migrated",
    "symbol": "cleudia"
-  },
-  "solana:7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump": {
-   "count": 1,
-   "first_mcap": 302104,
-   "first_ts": 1796081821.5519474,
-   "last_mcap": 302104,
-   "last_ts": 1796081821.5519474,
-   "profile": "migrated",
-   "symbol": "Winston"
   },
   "solana:7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm": {
    "count": 1,
@@ -919,7 +901,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 23:31:55 UTC",
+ "last_run": "2026-12-07 23:41:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11677,7 +11659,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 423570,
+    "last_mcap": 419971,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11731,9 +11713,9 @@
      "vol_m5": 23466.62
     },
     "id": "aba83e54",
-    "last_mcap": 58853,
+    "last_mcap": 78325,
     "missing": 0,
-    "peak_mcap": 92294,
+    "peak_mcap": 100984,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -71611,5 +71593,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10242
+ "runs": 10244
 }
