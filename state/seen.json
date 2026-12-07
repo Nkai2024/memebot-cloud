@@ -882,15 +882,6 @@
    "profile": "migrated",
    "symbol": "FI"
   },
-  "solana:V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump": {
-   "count": 1,
-   "first_mcap": 62557,
-   "first_ts": 1796080921.7889626,
-   "last_mcap": 62557,
-   "last_ts": 1796080921.7889626,
-   "profile": "migrated",
-   "symbol": "MOG"
-  },
   "solana:ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
    "count": 1,
    "first_mcap": 163345,
@@ -928,7 +919,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 23:21:55 UTC",
+ "last_run": "2026-12-07 23:31:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11686,7 +11677,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 444014,
+    "last_mcap": 423570,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11740,7 +11731,7 @@
      "vol_m5": 23466.62
     },
     "id": "aba83e54",
-    "last_mcap": 67603,
+    "last_mcap": 58853,
     "missing": 0,
     "peak_mcap": 92294,
     "profile": "migrated",
@@ -11752,7 +11743,7 @@
     "tf": "minute",
     "token": "H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump",
     "tp_done": [],
-    "trough_mcap": 67603,
+    "trough_mcap": 48403,
     "units": 0.00010648224381140566,
     "units_left": 0.00010648224381140566
    }
@@ -71620,5 +71611,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10240
+ "runs": 10242
 }
