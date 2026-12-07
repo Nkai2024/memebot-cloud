@@ -910,10 +910,10 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-07 16:22:58 UTC",
+ "last_run": "2026-12-07 16:32:58 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -11254,7 +11254,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 475919,
+    "last_mcap": 484720,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11308,7 +11308,7 @@
      "vol_m5": 37518.99
     },
     "id": "cfc84a2b",
-    "last_mcap": 2186846,
+    "last_mcap": 1952198,
     "missing": 0,
     "peak_mcap": 2230688,
     "profile": "migrated",
@@ -71188,5 +71188,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10156
+ "runs": 10158
 }
