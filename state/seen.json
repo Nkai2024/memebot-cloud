@@ -711,15 +711,6 @@
    "profile": "migrated",
    "symbol": "ELEPHANT"
   },
-  "solana:GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump": {
-   "count": 1,
-   "first_mcap": 154096,
-   "first_ts": 1796159379.6992579,
-   "last_mcap": 154096,
-   "last_ts": 1796159379.6992579,
-   "profile": "migrated",
-   "symbol": "SHEEP"
-  },
   "solana:GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump": {
    "count": 1,
    "first_mcap": 63656,
@@ -874,7 +865,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 21:05:53 UTC",
+ "last_run": "2026-12-08 21:20:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12283,7 +12274,7 @@
      "vol_m5": 4027.4
     },
     "id": "2863ec2e",
-    "last_mcap": 159030,
+    "last_mcap": 143047,
     "missing": 0,
     "peak_mcap": 183011,
     "profile": "survivor",
@@ -12295,7 +12286,7 @@
     "tf": "hour",
     "token": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
     "tp_done": [],
-    "trough_mcap": 152108,
+    "trough_mcap": 143047,
     "units": 5.3909554218005786e-05,
     "units_left": 5.3909554218005786e-05
    }
@@ -72170,5 +72161,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361
  },
- "runs": 10501
+ "runs": 10504
 }
