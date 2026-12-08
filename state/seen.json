@@ -919,7 +919,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 03:21:55 UTC",
+ "last_run": "2026-12-08 03:31:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11973,7 +11973,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 410507,
+    "last_mcap": 377256,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -71856,5 +71856,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10288
+ "runs": 10290
 }
