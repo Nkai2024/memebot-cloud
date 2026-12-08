@@ -189,6 +189,15 @@
    "profile": "survivor",
    "symbol": "SANTAHAT"
   },
+  "solana:4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump": {
+   "count": 1,
+   "first_mcap": 94662,
+   "first_ts": 1796765722.6657932,
+   "last_mcap": 94662,
+   "last_ts": 1796765722.6657932,
+   "profile": "migrated",
+   "symbol": "401k"
+  },
   "solana:4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair": {
    "count": 1,
    "first_mcap": 67223,
@@ -865,7 +874,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 21:30:33 UTC",
+ "last_run": "2026-12-08 21:40:33 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12274,7 +12283,7 @@
      "vol_m5": 4027.4
     },
     "id": "2863ec2e",
-    "last_mcap": 156775,
+    "last_mcap": 152146,
     "missing": 0,
     "peak_mcap": 183011,
     "profile": "survivor",
@@ -12289,6 +12298,60 @@
     "trough_mcap": 142964,
     "units": 5.3909554218005786e-05,
     "units_left": 5.3909554218005786e-05
+   },
+   "65750ae1": {
+    "chain": "solana",
+    "created_ts": 1796765722.6658106,
+    "entry_mcap": 94662,
+    "entry_ts": 1796765722.6658106,
+    "features": {
+     "age_min": 31.369771814346315,
+     "boosts": 0,
+     "buys_h1": 3221,
+     "buys_h24": 3221,
+     "buys_m5": 684,
+     "change_h1": 219,
+     "change_h24": 219,
+     "change_h6": 219,
+     "change_m5": -0.02,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.7938037799826222,
+     "insiders": 0,
+     "liquidity": 19185.29,
+     "lp_locked_pct": 100,
+     "mcap": 94662,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.45448338362321833,
+     "score": 70,
+     "sells_h1": 1257,
+     "sells_h24": 1257,
+     "sells_m5": 136,
+     "top1": 2.206865334946473,
+     "top10": 19.679348583319296,
+     "top5": 10.53530946895994,
+     "txns_h24": 4478,
+     "vol_h1": 143117.4,
+     "vol_h24": 143117.4,
+     "vol_m5": 14342.3
+    },
+    "id": "65750ae1",
+    "last_mcap": 87518,
+    "missing": 0,
+    "peak_mcap": 104973,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "401k",
+    "tf": "minute",
+    "token": "4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump",
+    "tp_done": [],
+    "trough_mcap": 85065,
+    "units": 0.00010246984006253829,
+    "units_left": 0.00010246984006253829
    }
   },
   "started_ts": 1795504739.2823005,
@@ -72161,5 +72224,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361
  },
- "runs": 10506
+ "runs": 10508
 }
