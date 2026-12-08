@@ -892,7 +892,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 09:46:19 UTC",
+ "last_run": "2026-12-08 09:56:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11962,12 +11962,10 @@
     "trough_mcap": 327374,
     "units": 2.0356212737113153e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-07",
-  "positions": {
-   "55808e99": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796723335.5214121,
     "created_ts": 1796720769.1139991,
     "entry_mcap": 58188,
     "entry_ts": 1796720769.1139991,
@@ -12004,13 +12002,16 @@
      "vol_m5": 31132.1
     },
     "id": "55808e99",
-    "last_mcap": 84126,
+    "last_mcap": 1422,
     "missing": 0,
     "peak_mcap": 169223,
+    "pnl": -0.7994151388602475,
+    "pnl_pct": -7.994151388602477,
     "profile": "migrated",
-    "realized": 9.131603638207189,
+    "realized": 9.200584861139752,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "WAJ",
     "tf": "minute",
@@ -12018,11 +12019,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 58188,
+    "trough_mcap": 1422,
     "units": 0.00016670103801471093,
-    "units_left": 5.001031140441329e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-07",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -71858,7 +71861,6 @@
   "solana:C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump": 1796172542.2217095,
   "solana:CQn2xDp2LebjkEhfDgkhpSBXKPTeo3aeBdohQTynpump": 1796702506.8495383,
   "solana:CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump": 1796692303.4488556,
-  "solana:CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump": 1796118651.9299576,
   "solana:Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump": 1796257961.9538145,
   "solana:Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump": 1796344860.3779123,
   "solana:CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump": 1796234586.2925677,
@@ -71891,5 +71893,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10365
+ "runs": 10367
 }
