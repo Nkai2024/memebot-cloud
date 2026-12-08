@@ -774,6 +774,15 @@
    "profile": "migrated",
    "symbol": "DOOM"
   },
+  "solana:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": {
+   "count": 1,
+   "first_mcap": 255480,
+   "first_ts": 1796728534.4741466,
+   "last_mcap": 255480,
+   "last_ts": 1796728534.4741466,
+   "profile": "migrated",
+   "symbol": "URANUS"
+  },
   "solana:H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump": {
    "count": 1,
    "first_mcap": 91095,
@@ -892,10 +901,10 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 11:00:44 UTC",
+ "last_run": "2026-12-08 11:15:51 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -12025,7 +12034,62 @@
    }
   ],
   "last_summary_day": "2026-12-07",
-  "positions": {},
+  "positions": {
+   "4a5b7b37": {
+    "chain": "solana",
+    "created_ts": 1796728534.4741647,
+    "entry_mcap": 255480,
+    "entry_ts": 1796728534.4741647,
+    "features": {
+     "age_min": 25.78133091926575,
+     "boosts": 100,
+     "buys_h1": 1003,
+     "buys_h24": 1003,
+     "buys_m5": 115,
+     "change_h1": 894,
+     "change_h24": 894,
+     "change_h6": 894,
+     "change_m5": -1.24,
+     "creator_pct": null,
+     "dex": "raydium",
+     "first_candle_share": 0.8529697429082745,
+     "insiders": 0,
+     "liquidity": 33288.27,
+     "lp_locked_pct": 100,
+     "mcap": 255480,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.10710175558714223,
+     "score": 73,
+     "sells_h1": 698,
+     "sells_h24": 698,
+     "sells_m5": 87,
+     "top1": 1.5319684899618,
+     "top10": 9.434642489115198,
+     "top5": 5.8744916673096,
+     "txns_h24": 1701,
+     "vol_h1": 158366.21,
+     "vol_h24": 158366.21,
+     "vol_m5": 11969.48
+    },
+    "id": "4a5b7b37",
+    "last_mcap": 255480,
+    "missing": 0,
+    "peak_mcap": 255480,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "URANUS",
+    "tf": "minute",
+    "token": "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF",
+    "tp_done": [],
+    "trough_mcap": 255480,
+    "units": 3.796774698606544e-05,
+    "units_left": 3.796774698606544e-05
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -71893,5 +71957,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10380
+ "runs": 10383
 }
