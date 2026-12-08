@@ -901,7 +901,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 12:10:44 UTC",
+ "last_run": "2026-12-08 12:20:44 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12031,12 +12031,10 @@
     "trough_mcap": 1422,
     "units": 0.00016670103801471093,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-07",
-  "positions": {
-   "4a5b7b37": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796732360.804276,
     "created_ts": 1796728534.4741647,
     "entry_mcap": 255480,
     "entry_ts": 1796728534.4741647,
@@ -12073,13 +12071,16 @@
      "vol_m5": 11969.48
     },
     "id": "4a5b7b37",
-    "last_mcap": 281260,
+    "last_mcap": 253381,
     "missing": 0,
     "peak_mcap": 342796,
+    "pnl": 1.6368241878033487,
+    "pnl_pct": 16.368241878033494,
     "profile": "migrated",
-    "realized": 8.83731522937216,
+    "realized": 11.636824187803349,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "URANUS",
     "tf": "minute",
@@ -12089,9 +12090,11 @@
     ],
     "trough_mcap": 249749,
     "units": 3.796774698606544e-05,
-    "units_left": 1.1390324095819634e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-07",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -71959,5 +71962,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10394
+ "runs": 10396
 }
