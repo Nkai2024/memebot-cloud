@@ -216,6 +216,15 @@
    "profile": "migrated",
    "symbol": "CASINU"
   },
+  "solana:59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump": {
+   "count": 1,
+   "first_mcap": 390259,
+   "first_ts": 1796767522.5372972,
+   "last_mcap": 390259,
+   "last_ts": 1796767522.5372972,
+   "profile": "migrated",
+   "symbol": "Cepsey"
+  },
   "solana:5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump": {
    "count": 1,
    "first_mcap": 69100,
@@ -856,7 +865,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 22:00:33 UTC",
+ "last_run": "2026-12-08 22:15:33 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12265,7 +12274,7 @@
      "vol_m5": 4027.4
     },
     "id": "2863ec2e",
-    "last_mcap": 145272,
+    "last_mcap": 143843,
     "missing": 0,
     "peak_mcap": 183011,
     "profile": "survivor",
@@ -12319,7 +12328,7 @@
      "vol_m5": 14342.3
     },
     "id": "65750ae1",
-    "last_mcap": 96276,
+    "last_mcap": 103211,
     "missing": 0,
     "peak_mcap": 112669,
     "profile": "migrated",
@@ -12334,6 +12343,60 @@
     "trough_mcap": 82042,
     "units": 0.00010246984006253829,
     "units_left": 0.00010246984006253829
+   },
+   "665cd4b0": {
+    "chain": "solana",
+    "created_ts": 1796767522.537315,
+    "entry_mcap": 390259,
+    "entry_ts": 1796767522.537315,
+    "features": {
+     "age_min": 11.087656998634339,
+     "boosts": 0,
+     "buys_h1": 1586,
+     "buys_h24": 1586,
+     "buys_m5": 1075,
+     "change_h1": 340,
+     "change_h24": 340,
+     "change_h6": 340,
+     "change_m5": 23.38,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.5202235858897291,
+     "insiders": 0,
+     "liquidity": 40934.21,
+     "lp_locked_pct": 100,
+     "mcap": 390259,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.3345516827484965,
+     "score": 75,
+     "sells_h1": 778,
+     "sells_h24": 778,
+     "sells_m5": 581,
+     "top1": 2.7878285956445623,
+     "top10": 27.609005480781935,
+     "top5": 13.892904968906613,
+     "txns_h24": 2364,
+     "vol_h1": 558654.86,
+     "vol_h24": 558654.86,
+     "vol_m5": 136554.42
+    },
+    "id": "665cd4b0",
+    "last_mcap": 420088,
+    "missing": 0,
+    "peak_mcap": 456419,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "Cepsey",
+    "tf": "minute",
+    "token": "59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump",
+    "tp_done": [],
+    "trough_mcap": 325331,
+    "units": 2.4855288411029598e-05,
+    "units_left": 2.4855288411029598e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -72200,6 +72263,7 @@
   "solana:HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump": 1796668037.095832,
   "solana:HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump": 1796750401.4820473,
   "solana:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796704603.6589801,
+  "solana:HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump": 1796767525.7219272,
   "solana:J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump": 1796766921.567893,
   "solana:J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump": 1796383206.1825294,
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
@@ -72207,5 +72271,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361
  },
- "runs": 10512
+ "runs": 10515
 }
