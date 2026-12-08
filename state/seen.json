@@ -180,6 +180,15 @@
    "profile": "migrated",
    "symbol": "KINDELIA"
   },
+  "solana:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": {
+   "count": 1,
+   "first_mcap": 179931,
+   "first_ts": 1796761502.037346,
+   "last_mcap": 179931,
+   "last_ts": 1796761502.037346,
+   "profile": "survivor",
+   "symbol": "SANTAHAT"
+  },
   "solana:4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair": {
    "count": 1,
    "first_mcap": 67223,
@@ -865,10 +874,10 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 20:10:12 UTC",
+ "last_run": "2026-12-08 20:25:18 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -12177,7 +12186,62 @@
    }
   ],
   "last_summary_day": "2026-12-08",
-  "positions": {},
+  "positions": {
+   "2863ec2e": {
+    "chain": "solana",
+    "created_ts": 1796761502.0373626,
+    "entry_mcap": 179931,
+    "entry_ts": 1796761502.0373626,
+    "features": {
+     "age_min": 1628.5057068943977,
+     "boosts": 0,
+     "buys_h1": 231,
+     "buys_h24": 14739,
+     "buys_m5": 27,
+     "change_h1": 20.21,
+     "change_h24": 2.15,
+     "change_h6": 0.49,
+     "change_m5": 15.9,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.4977889188578955,
+     "insiders": 0,
+     "liquidity": 32959.7,
+     "lp_locked_pct": 100,
+     "mcap": 179931,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.6040845175709412,
+     "score": 76,
+     "sells_h1": 209,
+     "sells_h24": 12498,
+     "sells_m5": 27,
+     "top1": 4.543017302530533,
+     "top10": 20.805639275771362,
+     "top5": 13.573891407412649,
+     "txns_h24": 27237,
+     "vol_h1": 13815.33,
+     "vol_h24": 815499.94,
+     "vol_m5": 4027.4
+    },
+    "id": "2863ec2e",
+    "last_mcap": 179931,
+    "missing": 0,
+    "peak_mcap": 179931,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "SANTAHAT",
+    "tf": "hour",
+    "token": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
+    "tp_done": [],
+    "trough_mcap": 179931,
+    "units": 5.3909554218005786e-05,
+    "units_left": 5.3909554218005786e-05
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -72048,5 +72112,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361
  },
- "runs": 10490
+ "runs": 10493
 }
