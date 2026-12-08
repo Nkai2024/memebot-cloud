@@ -910,7 +910,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 05:31:23 UTC",
+ "last_run": "2026-12-08 05:46:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11922,12 +11922,10 @@
     "trough_mcap": 59826,
     "units": 0.00014702984554287358,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-07",
-  "positions": {
-   "299801b4": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796708515.4279811,
     "created_ts": 1796643197.070445,
     "entry_mcap": 476513,
     "entry_ts": 1796643197.070445,
@@ -11964,23 +11962,28 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 375662,
+    "last_mcap": 327374,
     "missing": 0,
     "peak_mcap": 507336,
+    "pnl": -3.5358280550583094,
+    "pnl_pct": -35.358280550583096,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 6.464171944941691,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Suzy",
     "tf": "hour",
     "token": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
     "tp_done": [],
-    "trough_mcap": 346538,
+    "trough_mcap": 327374,
     "units": 2.0356212737113153e-05,
-    "units_left": 2.0356212737113153e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-07",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -71849,5 +71852,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10314
+ "runs": 10317
 }
