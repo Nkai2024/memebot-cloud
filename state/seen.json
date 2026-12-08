@@ -883,7 +883,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 14:55:45 UTC",
+ "last_run": "2026-12-08 15:05:45 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12115,9 +12115,9 @@
      "vol_m5": 22845.4
     },
     "id": "e2767e14",
-    "last_mcap": 93104,
+    "last_mcap": 87406,
     "missing": 0,
-    "peak_mcap": 100394,
+    "peak_mcap": 104180,
     "profile": "migrated",
     "realized": 8.642582635986921,
     "size": 10,
@@ -71922,6 +71922,7 @@
  },
  "rejected": {
   "bsc:0x0e6DdC488eC8F739DC32291E7cdD8Fe511227777": 1796492569.227437,
+  "bsc:0x2599e20731a3108c4a52c08Fe363B5fa01ea7777": 1796742045.207311,
   "bsc:0x41A0650681B8512653EC6bd3dea71dEAfee17777": 1796304435.5665264,
   "bsc:0x55f894413fFedef2343ed2946dD2a5EEAF227777": 1796475503.7985046,
   "bsc:0x619b057403Ff153633554B9a00A31d82efC511C1": 1796149828.858147,
@@ -72000,5 +72001,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10427
+ "runs": 10429
 }
