@@ -883,10 +883,10 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 20:48:10 UTC",
+ "last_run": "2026-12-08 20:55:59 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -12192,12 +12192,10 @@
     "trough_mcap": 40185,
     "units": 0.0001696011749689647,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-08",
-  "positions": {
-   "25e68a8c": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796763012.5901403,
     "created_ts": 1796762797.4655542,
     "entry_mcap": 71391,
     "entry_ts": 1796762797.4655542,
@@ -12234,22 +12232,28 @@
      "vol_m5": 73179.78
     },
     "id": "25e68a8c",
-    "last_mcap": 71391,
+    "last_mcap": 25811,
     "missing": 0,
     "peak_mcap": 71391,
+    "pnl": -6.5982308834446926,
+    "pnl_pct": -65.98230883444693,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.4017691165553074,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Tamtry",
     "tf": "minute",
     "token": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
     "tp_done": [],
-    "trough_mcap": 71391,
+    "trough_mcap": 25811,
     "units": 0.00013587146839237437,
-    "units_left": 0.00013587146839237437
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-08",
+  "positions": {
    "2863ec2e": {
     "chain": "solana",
     "created_ts": 1796761502.0373626,
@@ -12288,7 +12292,7 @@
      "vol_m5": 4027.4
     },
     "id": "2863ec2e",
-    "last_mcap": 158193,
+    "last_mcap": 158879,
     "missing": 0,
     "peak_mcap": 183011,
     "profile": "survivor",
@@ -12300,7 +12304,7 @@
     "tf": "hour",
     "token": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
     "tp_done": [],
-    "trough_mcap": 158193,
+    "trough_mcap": 156479,
     "units": 5.3909554218005786e-05,
     "units_left": 5.3909554218005786e-05
    }
@@ -72175,5 +72179,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361
  },
- "runs": 10497
+ "runs": 10499
 }
