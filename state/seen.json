@@ -874,7 +874,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 19:30:12 UTC",
+ "last_run": "2026-12-08 19:40:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12122,12 +12122,10 @@
     "trough_mcap": 54050,
     "units": 7.921988827545653e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-08",
-  "positions": {
-   "e2767e14": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796758728.2404163,
     "created_ts": 1796739634.4965775,
     "entry_mcap": 57193,
     "entry_ts": 1796739634.4965775,
@@ -12164,13 +12162,16 @@
      "vol_m5": 22845.4
     },
     "id": "e2767e14",
-    "last_mcap": 95991,
+    "last_mcap": 55988,
     "missing": 0,
     "peak_mcap": 295198,
+    "pnl": 7.237028727291801,
+    "pnl_pct": 72.370287272918,
     "profile": "migrated",
-    "realized": 15.855414477296172,
+    "realized": 17.2370287272918,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Shitcoin",
     "tf": "minute",
@@ -12181,9 +12182,11 @@
     ],
     "trough_mcap": 40185,
     "units": 0.0001696011749689647,
-    "units_left": 2.5440176245344708e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-08",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -72054,5 +72057,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361
  },
- "runs": 10482
+ "runs": 10484
 }
