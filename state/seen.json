@@ -883,7 +883,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 17:15:19 UTC",
+ "last_run": "2026-12-08 17:25:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12115,9 +12115,9 @@
      "vol_m5": 22845.4
     },
     "id": "e2767e14",
-    "last_mcap": 221198,
+    "last_mcap": 262775,
     "missing": 0,
-    "peak_mcap": 249518,
+    "peak_mcap": 280657,
     "profile": "migrated",
     "realized": 8.642582635986921,
     "size": 10,
@@ -71996,11 +71996,12 @@
   "solana:H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump": 1796268787.9140186,
   "solana:HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump": 1796664467.8342624,
   "solana:HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump": 1796668037.095832,
+  "solana:HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump": 1796750401.4820473,
   "solana:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796704603.6589801,
   "solana:J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump": 1796383206.1825294,
   "solana:NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump": 1796196250.12449,
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10455
+ "runs": 10457
 }
