@@ -874,11 +874,11 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 23:40:33 UTC",
+ "last_run": "2026-12-08 23:50:33 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -12417,12 +12417,10 @@
     "trough_mcap": 100300,
     "units": 5.3909554218005786e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-08",
-  "positions": {
-   "e3d72287": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796773689.1554863,
     "created_ts": 1796769922.718349,
     "entry_mcap": 247487,
     "entry_ts": 1796769922.718349,
@@ -12459,13 +12457,16 @@
      "vol_m5": 102117.56
     },
     "id": "e3d72287",
-    "last_mcap": 276769,
+    "last_mcap": 246041,
     "missing": 0,
     "peak_mcap": 362550,
+    "pnl": 2.3884868857758157,
+    "pnl_pct": 23.884868857758157,
     "profile": "migrated",
-    "realized": 9.58227916294593,
+    "realized": 12.388486885775816,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BITCAT",
     "tf": "minute",
@@ -12475,9 +12476,11 @@
     ],
     "trough_mcap": 160856,
     "units": 3.919397786550404e-05,
-    "units_left": 1.1758193359651216e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-08",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -72352,5 +72355,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10532
+ "runs": 10534
 }
