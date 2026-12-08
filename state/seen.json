@@ -874,10 +874,10 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 18:35:18 UTC",
+ "last_run": "2026-12-08 18:45:12 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -12064,12 +12064,10 @@
     "trough_mcap": 249749,
     "units": 3.796774698606544e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-07",
-  "positions": {
-   "21465038": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796755368.2215343,
     "created_ts": 1796754901.772535,
     "entry_mcap": 122444,
     "entry_ts": 1796754901.772535,
@@ -12106,22 +12104,28 @@
      "vol_m5": 15182.33
     },
     "id": "21465038",
-    "last_mcap": 122444,
+    "last_mcap": 54050,
     "missing": 0,
     "peak_mcap": 122444,
+    "pnl": -5.846620087550227,
+    "pnl_pct": -58.466200875502274,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.153379912449773,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "SHITCAT",
     "tf": "minute",
     "token": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
     "tp_done": [],
-    "trough_mcap": 122444,
+    "trough_mcap": 54050,
     "units": 7.921988827545653e-05,
-    "units_left": 7.921988827545653e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-07",
+  "positions": {
    "e2767e14": {
     "chain": "solana",
     "created_ts": 1796739634.4965775,
@@ -12160,7 +12164,7 @@
      "vol_m5": 22845.4
     },
     "id": "e2767e14",
-    "last_mcap": 192641,
+    "last_mcap": 176781,
     "missing": 0,
     "peak_mcap": 295198,
     "profile": "migrated",
@@ -72049,5 +72053,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10471
+ "runs": 10473
 }
