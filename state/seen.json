@@ -874,7 +874,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 19:15:12 UTC",
+ "last_run": "2026-12-08 19:30:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12164,7 +12164,7 @@
      "vol_m5": 22845.4
     },
     "id": "e2767e14",
-    "last_mcap": 72000,
+    "last_mcap": 95991,
     "missing": 0,
     "peak_mcap": 295198,
     "profile": "migrated",
@@ -72054,5 +72054,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361
  },
- "runs": 10479
+ "runs": 10482
 }
