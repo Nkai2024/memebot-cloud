@@ -36,15 +36,6 @@
    "profile": "migrated",
    "symbol": "Blip"
   },
-  "solana:2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump": {
-   "count": 1,
-   "first_mcap": 244876,
-   "first_ts": 1796155179.9005675,
-   "last_mcap": 244876,
-   "last_ts": 1796155179.9005675,
-   "profile": "migrated",
-   "symbol": "XMASS"
-  },
   "solana:2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump": {
    "count": 1,
    "first_mcap": 385719,
@@ -874,7 +865,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 19:50:12 UTC",
+ "last_run": "2026-12-08 20:00:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -72057,5 +72048,5 @@
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255,
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361
  },
- "runs": 10486
+ "runs": 10488
 }
