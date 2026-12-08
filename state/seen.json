@@ -855,15 +855,6 @@
    "profile": "migrated",
    "symbol": "Cutebob"
   },
-  "solana:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": {
-   "count": 1,
-   "first_mcap": 362506,
-   "first_ts": 1796089021.5955992,
-   "last_mcap": 362506,
-   "last_ts": 1796089021.5955992,
-   "profile": "migrated",
-   "symbol": "FI"
-  },
   "solana:ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": {
    "count": 1,
    "first_mcap": 163345,
@@ -901,7 +892,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 01:31:55 UTC",
+ "last_run": "2026-12-08 01:41:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11779,7 +11770,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 372867,
+    "last_mcap": 364044,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -71661,5 +71652,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10266
+ "runs": 10268
 }
