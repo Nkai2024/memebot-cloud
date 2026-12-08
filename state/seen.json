@@ -81,6 +81,15 @@
    "profile": "migrated",
    "symbol": "PQS"
   },
+  "solana:3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump": {
+   "count": 1,
+   "first_mcap": 301152,
+   "first_ts": 1796697104.6237829,
+   "last_mcap": 301152,
+   "last_ts": 1796697104.6237829,
+   "profile": "migrated",
+   "symbol": "GRINDOOR"
+  },
   "solana:3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU": {
    "count": 1,
    "first_mcap": 72100,
@@ -901,7 +910,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 02:26:55 UTC",
+ "last_run": "2026-12-08 02:36:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -11737,12 +11746,10 @@
     "trough_mcap": 64119,
     "units": 0.0001472195240407965,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-07",
-  "positions": {
-   "14328fdf": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796697510.9508078,
     "created_ts": 1796694704.6574273,
     "entry_mcap": 229338,
     "entry_ts": 1796694704.6574273,
@@ -11779,22 +11786,28 @@
      "vol_m5": 229926.97
     },
     "id": "14328fdf",
-    "last_mcap": 117608,
+    "last_mcap": 111702,
     "missing": 0,
     "peak_mcap": 229338,
+    "pnl": -5.417226460508072,
+    "pnl_pct": -54.17226460508072,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.582773539491928,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ballhog",
     "tf": "minute",
     "token": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
     "tp_done": [],
-    "trough_mcap": 117608,
+    "trough_mcap": 111702,
     "units": 4.229565096059091e-05,
-    "units_left": 4.229565096059091e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-07",
+  "positions": {
    "299801b4": {
     "chain": "solana",
     "created_ts": 1796643197.070445,
@@ -11833,7 +11846,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 453889,
+    "last_mcap": 405740,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11848,6 +11861,60 @@
     "trough_mcap": 346538,
     "units": 2.0356212737113153e-05,
     "units_left": 2.0356212737113153e-05
+   },
+   "969b775e": {
+    "chain": "solana",
+    "created_ts": 1796697104.6237993,
+    "entry_mcap": 301152,
+    "entry_ts": 1796697104.6237993,
+    "features": {
+     "age_min": 10.986294015248616,
+     "boosts": 0,
+     "buys_h1": 2241,
+     "buys_h24": 2241,
+     "buys_m5": 1265,
+     "change_h1": 231,
+     "change_h24": 231,
+     "change_h6": 231,
+     "change_m5": -7.88,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.8449319587637796,
+     "insiders": 0,
+     "liquidity": 35683.8,
+     "lp_locked_pct": 100,
+     "mcap": 301152,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.27800805687542834,
+     "score": 75,
+     "sells_h1": 854,
+     "sells_h24": 854,
+     "sells_m5": 479,
+     "top1": 2.232606134120341,
+     "top10": 22.23959841403693,
+     "top5": 11.151656329607025,
+     "txns_h24": 3095,
+     "vol_h1": 535654.05,
+     "vol_h24": 535654.05,
+     "vol_m5": 68887.37
+    },
+    "id": "969b775e",
+    "last_mcap": 259282,
+    "missing": 0,
+    "peak_mcap": 301152,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "GRINDOOR",
+    "tf": "minute",
+    "token": "3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump",
+    "tp_done": [],
+    "trough_mcap": 238550,
+    "units": 3.220964828392307e-05,
+    "units_left": 3.220964828392307e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -71715,5 +71782,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10277
+ "runs": 10279
 }
