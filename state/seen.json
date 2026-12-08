@@ -882,6 +882,15 @@
    "profile": "migrated",
    "symbol": "AI"
   },
+  "solana:e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump": {
+   "count": 1,
+   "first_mcap": 65973,
+   "first_ts": 1796698604.2076674,
+   "last_mcap": 65973,
+   "last_ts": 1796698604.2076674,
+   "profile": "migrated",
+   "symbol": "MEMELESS"
+  },
   "solana:kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": {
    "count": 1,
    "first_mcap": 70674,
@@ -910,7 +919,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 02:46:55 UTC",
+ "last_run": "2026-12-08 03:01:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -11904,7 +11913,7 @@
      "vol_m5": 1520.88
     },
     "id": "299801b4",
-    "last_mcap": 432722,
+    "last_mcap": 425680,
     "missing": 0,
     "peak_mcap": 507336,
     "profile": "survivor",
@@ -11919,6 +11928,62 @@
     "trough_mcap": 346538,
     "units": 2.0356212737113153e-05,
     "units_left": 2.0356212737113153e-05
+   },
+   "be3a641f": {
+    "chain": "solana",
+    "created_ts": 1796698604.2076836,
+    "entry_mcap": 65973,
+    "entry_ts": 1796698604.2076836,
+    "features": {
+     "age_min": 18.317829978466033,
+     "boosts": 0,
+     "buys_h1": 1282,
+     "buys_h24": 1282,
+     "buys_m5": 376,
+     "change_h1": 143,
+     "change_h24": 143,
+     "change_h6": 143,
+     "change_m5": 0.62,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.5097402705972122,
+     "insiders": 0,
+     "liquidity": 15674.73,
+     "lp_locked_pct": 100,
+     "mcap": 65973,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.6810126603877418,
+     "score": 70,
+     "sells_h1": 322,
+     "sells_h24": 322,
+     "sells_m5": 44,
+     "top1": 2.34249916526393,
+     "top10": 22.730767294216566,
+     "top5": 11.547645757148537,
+     "txns_h24": 1604,
+     "vol_h1": 84555.66,
+     "vol_h24": 84555.66,
+     "vol_m5": 15517.32
+    },
+    "id": "be3a641f",
+    "last_mcap": 87920,
+    "missing": 0,
+    "peak_mcap": 87920,
+    "profile": "migrated",
+    "realized": 8.777340669667893,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "MEMELESS",
+    "tf": "minute",
+    "token": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 59826,
+    "units": 0.00014702984554287358,
+    "units_left": 4.410895366286208e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -71786,5 +71851,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10281
+ "runs": 10284
 }
