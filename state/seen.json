@@ -378,15 +378,6 @@
    "profile": "migrated",
    "symbol": "\u0e14\u0e38\u0e1a\u0e48"
   },
-  "solana:9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump": {
-   "count": 1,
-   "first_mcap": 70895,
-   "first_ts": 1796128252.9924781,
-   "last_mcap": 70895,
-   "last_ts": 1796128252.9924781,
-   "profile": "migrated",
-   "symbol": "TTerminal"
-  },
   "solana:9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump": {
    "count": 1,
    "first_mcap": 374628,
@@ -901,7 +892,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 12:30:45 UTC",
+ "last_run": "2026-12-08 12:40:44 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -71962,5 +71953,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10398
+ "runs": 10400
 }
