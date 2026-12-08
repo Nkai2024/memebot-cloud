@@ -666,15 +666,6 @@
    "profile": "migrated",
    "symbol": "BUFFETT"
   },
-  "solana:FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA": {
-   "count": 1,
-   "first_mcap": 57812,
-   "first_ts": 1796128853.136546,
-   "last_mcap": 57812,
-   "last_ts": 1796128853.136546,
-   "profile": "migrated",
-   "symbol": "PUMPTRA"
-  },
   "solana:Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump": {
    "count": 1,
    "first_mcap": 119150,
@@ -892,7 +883,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-08 12:40:44 UTC",
+ "last_run": "2026-12-08 12:50:44 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -71907,7 +71898,6 @@
   "solana:9BRY3Pzxcbow5WKDfBXoowV4fX1KGPxx4YD6YAB4pump": 1796675243.3226795,
   "solana:9UZVhssVEckj7BHx7H7AW1W3godJgW8eU3Kd4Ygnpump": 1796600972.0668814,
   "solana:A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump": 1796667735.8533373,
-  "solana:ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump": 1796128851.951189,
   "solana:AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump": 1796229215.8288724,
   "solana:AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump": 1796401770.2846422,
   "solana:ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump": 1796162378.9485142,
@@ -71953,5 +71943,5 @@
   "solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump": 1796439494.0380027,
   "solana:bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump": 1796436494.0239255
  },
- "runs": 10400
+ "runs": 10402
 }
