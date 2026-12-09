@@ -775,7 +775,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-09 18:53:58 UTC",
+ "last_run": "2026-12-09 19:03:58 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12614,7 +12614,7 @@
     "units_left": 0.0
    }
   ],
-  "last_summary_day": "2026-12-08",
+  "last_summary_day": "2026-12-09",
   "positions": {
    "a71af707": {
     "chain": "solana",
@@ -12654,7 +12654,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 518777,
+    "last_mcap": 525435,
     "missing": 0,
     "peak_mcap": 529431,
     "profile": "survivor",
@@ -72550,5 +72550,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10763
+ "runs": 10765
 }
