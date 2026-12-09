@@ -793,10 +793,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-09 21:47:10 UTC",
+ "last_run": "2026-12-09 21:56:35 UTC",
  "last_summary": {
-  "alerts": 2,
-  "checked": 2,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -12672,7 +12672,7 @@
      "vol_m5": 75656.02
     },
     "id": "04587ff3",
-    "last_mcap": 64397,
+    "last_mcap": 51033,
     "missing": 0,
     "peak_mcap": 64397,
     "profile": "migrated",
@@ -12684,7 +12684,7 @@
     "tf": "minute",
     "token": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
     "tp_done": [],
-    "trough_mcap": 64397,
+    "trough_mcap": 51033,
     "units": 0.00015062813485100236,
     "units_left": 0.00015062813485100236
    },
@@ -12726,7 +12726,7 @@
      "vol_m5": 21782.01
     },
     "id": "8dc73f42",
-    "last_mcap": 131610,
+    "last_mcap": 140361,
     "missing": 0,
     "peak_mcap": 144414,
     "profile": "migrated",
@@ -12780,7 +12780,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 537614,
+    "last_mcap": 500910,
     "missing": 0,
     "peak_mcap": 550310,
     "profile": "survivor",
@@ -12836,9 +12836,9 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 401564,
+    "last_mcap": 403337,
     "missing": 0,
-    "peak_mcap": 401564,
+    "peak_mcap": 470251,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -12848,7 +12848,7 @@
     "tf": "minute",
     "token": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
     "tp_done": [],
-    "trough_mcap": 401564,
+    "trough_mcap": 354477,
     "units": 2.4155551792491356e-05,
     "units_left": 2.4155551792491356e-05
    }
@@ -72727,5 +72727,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10793
+ "runs": 10795
 }
