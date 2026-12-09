@@ -630,15 +630,6 @@
    "profile": "survivor",
    "symbol": "Warren"
   },
-  "solana:FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump": {
-   "count": 1,
-   "first_mcap": 480253,
-   "first_ts": 1796186940.9367058,
-   "last_mcap": 480253,
-   "last_ts": 1796186940.9367058,
-   "profile": "migrated",
-   "symbol": "BUFFETT"
-  },
   "solana:FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump": {
    "count": 1,
    "first_mcap": 59111,
@@ -847,7 +838,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-09 04:40:08 UTC",
+ "last_run": "2026-12-09 04:50:08 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -72389,5 +72380,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10592
+ "runs": 10594
 }
