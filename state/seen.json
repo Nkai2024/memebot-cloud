@@ -405,15 +405,6 @@
    "profile": "survivor",
    "symbol": "QI"
   },
-  "solana:ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump": {
-   "count": 1,
-   "first_mcap": 50797,
-   "first_ts": 1796194460.420333,
-   "last_mcap": 50797,
-   "last_ts": 1796194460.420333,
-   "profile": "migrated",
-   "symbol": "DAYBREAK"
-  },
   "solana:ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump": {
    "count": 1,
    "first_mcap": 694172,
@@ -829,7 +820,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-09 06:50:08 UTC",
+ "last_run": "2026-12-09 07:00:08 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -72373,5 +72364,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10618
+ "runs": 10620
 }
