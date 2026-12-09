@@ -342,15 +342,6 @@
    "profile": "migrated",
    "symbol": "GIGAPILL"
   },
-  "solana:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": {
-   "count": 1,
-   "first_mcap": 662967,
-   "first_ts": 1796171940.8453593,
-   "last_mcap": 662967,
-   "last_ts": 1796171940.8453593,
-   "profile": "migrated",
-   "symbol": "CatBoy"
-  },
   "solana:87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump": {
    "count": 1,
    "first_mcap": 72164,
@@ -883,11 +874,11 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-09 00:35:33 UTC",
+ "last_run": "2026-12-09 00:45:33 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 2,
-  "rejected_safety": 2
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -72425,5 +72416,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10543
+ "runs": 10545
 }
