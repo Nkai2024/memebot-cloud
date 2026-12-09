@@ -432,15 +432,6 @@
    "profile": "migrated",
    "symbol": "PumpFrog"
   },
-  "solana:Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump": {
-   "count": 1,
-   "first_mcap": 54060,
-   "first_ts": 1796191730.4055872,
-   "last_mcap": 54060,
-   "last_ts": 1796191730.4055872,
-   "profile": "migrated",
-   "symbol": "HOLD"
-  },
   "solana:BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": {
    "count": 1,
    "first_mcap": 429074,
@@ -838,7 +829,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-09 06:05:08 UTC",
+ "last_run": "2026-12-09 06:15:08 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -72381,5 +72372,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10609
+ "runs": 10611
 }
