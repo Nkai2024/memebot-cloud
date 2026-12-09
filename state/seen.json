@@ -775,7 +775,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-09 18:43:58 UTC",
+ "last_run": "2026-12-09 18:53:58 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12554,12 +12554,10 @@
     "trough_mcap": 1309,
     "units": 0.00016958041958041957,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-08",
-  "positions": {
-   "0d02a75c": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796842114.0491192,
     "created_ts": 1796807962.972287,
     "entry_mcap": 276181,
     "entry_ts": 1796807962.972287,
@@ -12596,22 +12594,28 @@
      "vol_m5": 6834.85
     },
     "id": "0d02a75c",
-    "last_mcap": 206657,
+    "last_mcap": 191089,
     "missing": 0,
     "peak_mcap": 310430,
+    "pnl": -3.4899344958559784,
+    "pnl_pct": -34.89934495855979,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 6.510065504144022,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "LAURA",
     "tf": "hour",
     "token": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
     "tp_done": [],
-    "trough_mcap": 195776,
+    "trough_mcap": 191089,
     "units": 3.512189469949055e-05,
-    "units_left": 3.512189469949055e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-08",
+  "positions": {
    "a71af707": {
     "chain": "solana",
     "created_ts": 1796821163.247035,
@@ -12650,9 +12654,9 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 508958,
+    "last_mcap": 518777,
     "missing": 0,
-    "peak_mcap": 510430,
+    "peak_mcap": 529431,
     "profile": "survivor",
     "realized": 8.877033350047519,
     "size": 10,
@@ -72529,6 +72533,7 @@
   "solana:FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump": 1796308924.5787435,
   "solana:FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp": 1796240586.3924208,
   "solana:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796578510.4907026,
+  "solana:G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump": 1796842126.4656057,
   "solana:GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": 1796776521.5643723,
   "solana:GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump": 1796354437.4197502,
   "solana:H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump": 1796268787.9140186,
@@ -72545,5 +72550,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10761
+ "runs": 10763
 }
