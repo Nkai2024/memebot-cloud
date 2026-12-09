@@ -793,7 +793,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-09 21:56:35 UTC",
+ "last_run": "2026-12-09 22:06:36 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12630,12 +12630,10 @@
     "trough_mcap": 191089,
     "units": 3.512189469949055e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-09",
-  "positions": {
-   "04587ff3": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796853731.8868241,
     "created_ts": 1796852782.7103412,
     "entry_mcap": 64397,
     "entry_ts": 1796852782.7103412,
@@ -12672,22 +12670,28 @@
      "vol_m5": 75656.02
     },
     "id": "04587ff3",
-    "last_mcap": 51033,
+    "last_mcap": 31791,
     "missing": 0,
     "peak_mcap": 64397,
+    "pnl": -5.35503953600323,
+    "pnl_pct": -53.5503953600323,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.64496046399677,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "QWALLET",
     "tf": "minute",
     "token": "QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW",
     "tp_done": [],
-    "trough_mcap": 51033,
+    "trough_mcap": 31791,
     "units": 0.00015062813485100236,
-    "units_left": 0.00015062813485100236
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-09",
+  "positions": {
    "8dc73f42": {
     "chain": "solana",
     "created_ts": 1796845695.4201024,
@@ -12726,21 +12730,23 @@
      "vol_m5": 21782.01
     },
     "id": "8dc73f42",
-    "last_mcap": 140361,
+    "last_mcap": 120947,
     "missing": 0,
-    "peak_mcap": 144414,
+    "peak_mcap": 160198,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.457205870911647,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "smol",
     "tf": "minute",
     "token": "DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 90005,
     "units": 8.694327175598518e-05,
-    "units_left": 8.694327175598518e-05
+    "units_left": 2.6082981526795562e-05
    },
    "a71af707": {
     "chain": "solana",
@@ -12780,7 +12786,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 500910,
+    "last_mcap": 476831,
     "missing": 0,
     "peak_mcap": 550310,
     "profile": "survivor",
@@ -12836,21 +12842,23 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 403337,
+    "last_mcap": 523389,
     "missing": 0,
-    "peak_mcap": 470251,
+    "peak_mcap": 547000,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.97168595790459,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "CLAWDE",
     "tf": "minute",
     "token": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 354477,
     "units": 2.4155551792491356e-05,
-    "units_left": 2.4155551792491356e-05
+    "units_left": 7.2466655377474086e-06
    }
   },
   "started_ts": 1795504739.2823005,
@@ -72727,5 +72735,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10795
+ "runs": 10797
 }
