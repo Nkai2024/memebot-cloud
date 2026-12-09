@@ -693,15 +693,6 @@
    "profile": "survivor",
    "symbol": "Suzy"
   },
-  "solana:HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump": {
-   "count": 1,
-   "first_mcap": 323223,
-   "first_ts": 1796231887.7817492,
-   "last_mcap": 323223,
-   "last_ts": 1796231887.7817492,
-   "profile": "migrated",
-   "symbol": "BUFFETT"
-  },
   "solana:HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump": {
    "count": 1,
    "first_mcap": 62044,
@@ -793,7 +784,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-09 17:13:58 UTC",
+ "last_run": "2026-12-09 17:28:58 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12556,7 +12547,7 @@
      "vol_m5": 6834.85
     },
     "id": "0d02a75c",
-    "last_mcap": 245385,
+    "last_mcap": 244023,
     "missing": 0,
     "peak_mcap": 310430,
     "profile": "survivor",
@@ -12610,21 +12601,23 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 394976,
+    "last_mcap": 459509,
     "missing": 0,
-    "peak_mcap": 402531,
+    "peak_mcap": 464344,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 8.877033350047519,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "LILBOO",
     "tf": "hour",
     "token": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 302081,
     "units": 2.8278069628187113e-05,
-    "units_left": 2.8278069628187113e-05
+    "units_left": 8.483420888456134e-06
    },
    "d8ce3d2d": {
     "chain": "solana",
@@ -12664,7 +12657,7 @@
      "vol_m5": 4577.09
     },
     "id": "d8ce3d2d",
-    "last_mcap": 44657,
+    "last_mcap": 41061,
     "missing": 0,
     "peak_mcap": 58172,
     "profile": "migrated",
@@ -12676,7 +12669,7 @@
     "tf": "minute",
     "token": "2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump",
     "tp_done": [],
-    "trough_mcap": 42086,
+    "trough_mcap": 36692,
     "units": 0.00016958041958041957,
     "units_left": 0.00016958041958041957
    }
@@ -72556,5 +72549,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10743
+ "runs": 10746
 }
