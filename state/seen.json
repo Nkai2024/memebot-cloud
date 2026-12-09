@@ -99,15 +99,6 @@
    "profile": "migrated",
    "symbol": "ballhog"
   },
-  "solana:3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump": {
-   "count": 1,
-   "first_mcap": 71775,
-   "first_ts": 1796212716.7408981,
-   "last_mcap": 71775,
-   "last_ts": 1796212716.7408981,
-   "profile": "migrated",
-   "symbol": "Social"
-  },
   "solana:3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump": {
    "count": 1,
    "first_mcap": 96977,
@@ -829,7 +820,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-09 11:44:33 UTC",
+ "last_run": "2026-12-09 11:59:33 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12534,7 +12525,7 @@
      "vol_m5": 6834.85
     },
     "id": "0d02a75c",
-    "last_mcap": 260619,
+    "last_mcap": 250291,
     "missing": 0,
     "peak_mcap": 280716,
     "profile": "survivor",
@@ -72428,5 +72419,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10677
+ "runs": 10680
 }
