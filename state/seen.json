@@ -829,7 +829,7 @@
    "symbol": "SATINU"
   }
  },
- "last_run": "2026-12-09 06:15:08 UTC",
+ "last_run": "2026-12-09 06:30:08 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -72319,6 +72319,7 @@
   "solana:8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump": 1796514419.4239285,
   "solana:8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9": 1796251651.762847,
   "solana:9BRY3Pzxcbow5WKDfBXoowV4fX1KGPxx4YD6YAB4pump": 1796675243.3226795,
+  "solana:9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": 1796797196.795966,
   "solana:9UZVhssVEckj7BHx7H7AW1W3godJgW8eU3Kd4Ygnpump": 1796600972.0668814,
   "solana:A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump": 1796667735.8533373,
   "solana:AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump": 1796229215.8288724,
@@ -72372,5 +72373,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10611
+ "runs": 10614
 }
