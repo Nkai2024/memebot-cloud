@@ -13172,7 +13172,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 677989,
+    "last_mcap": 678374,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13228,7 +13228,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 915681,
+    "last_mcap": 911891,
     "missing": 0,
     "peak_mcap": 1844374,
     "profile": "migrated",
@@ -13284,9 +13284,9 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 265565,
+    "last_mcap": 279492,
     "missing": 0,
-    "peak_mcap": 267486,
+    "peak_mcap": 279492,
     "profile": "migrated",
     "realized": 8.823932608059321,
     "size": 10,
