@@ -369,15 +369,6 @@
    "profile": "migrated",
    "symbol": "ZAT"
   },
-  "solana:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": {
-   "count": 1,
-   "first_mcap": 355176,
-   "first_ts": 1796329561.428016,
-   "last_mcap": 355176,
-   "last_ts": 1796329561.428016,
-   "profile": "migrated",
-   "symbol": "QEPE"
-  },
   "solana:9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat": {
    "count": 1,
    "first_mcap": 71919,
@@ -775,7 +766,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 20:21:23 UTC",
+ "last_run": "2026-12-10 20:31:23 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -13488,7 +13479,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 588506,
+    "last_mcap": 591792,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13544,21 +13535,23 @@
      "vol_m5": 23632.01
     },
     "id": "bc5d358a",
-    "last_mcap": 68872,
+    "last_mcap": 57922,
     "missing": 0,
-    "peak_mcap": 68872,
+    "peak_mcap": 87731,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.70663006303246,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "NOVA",
     "tf": "minute",
     "token": "CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 48077,
     "units": 0.00017620025067664527,
-    "units_left": 0.00017620025067664527
+    "units_left": 5.286007520299358e-05
    },
    "e2f444e0": {
     "chain": "solana",
@@ -13598,7 +13591,7 @@
      "vol_m5": 6063.04
     },
     "id": "e2f444e0",
-    "last_mcap": 1495730,
+    "last_mcap": 1433158,
     "missing": 0,
     "peak_mcap": 1696386,
     "profile": "survivor",
@@ -13652,7 +13645,7 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 321751,
+    "last_mcap": 279085,
     "missing": 0,
     "peak_mcap": 361282,
     "profile": "migrated",
@@ -73545,5 +73538,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11065
+ "runs": 11067
 }
