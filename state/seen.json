@@ -63,15 +63,6 @@
    "profile": "migrated",
    "symbol": "AMC"
   },
-  "solana:3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump": {
-   "count": 1,
-   "first_mcap": 390394,
-   "first_ts": 1796331661.5018163,
-   "last_mcap": 390394,
-   "last_ts": 1796331661.5018163,
-   "profile": "migrated",
-   "symbol": "PQS"
-  },
   "solana:3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump": {
    "count": 1,
    "first_mcap": 301152,
@@ -775,7 +766,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 20:51:23 UTC",
+ "last_run": "2026-12-10 21:06:23 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -13488,21 +13479,23 @@
      "vol_m5": 39700.58
     },
     "id": "6cb0d251",
-    "last_mcap": 134495,
+    "last_mcap": 205366,
     "missing": 0,
-    "peak_mcap": 160241,
+    "peak_mcap": 205366,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.66248705319812,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "ABTC",
     "tf": "minute",
     "token": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 110575,
     "units": 7.373846411141349e-05,
-    "units_left": 7.373846411141349e-05
+    "units_left": 2.2121539233424047e-05
    },
    "a71af707": {
     "chain": "solana",
@@ -13542,7 +13535,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 588970,
+    "last_mcap": 637715,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13598,9 +13591,9 @@
      "vol_m5": 23632.01
     },
     "id": "bc5d358a",
-    "last_mcap": 79237,
+    "last_mcap": 118996,
     "missing": 0,
-    "peak_mcap": 103928,
+    "peak_mcap": 128121,
     "profile": "migrated",
     "realized": 9.70663006303246,
     "size": 10,
@@ -13654,7 +13647,7 @@
      "vol_m5": 6063.04
     },
     "id": "e2f444e0",
-    "last_mcap": 1429481,
+    "last_mcap": 1361622,
     "missing": 0,
     "peak_mcap": 1696386,
     "profile": "survivor",
@@ -13708,7 +13701,7 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 279792,
+    "last_mcap": 292470,
     "missing": 0,
     "peak_mcap": 361282,
     "profile": "migrated",
@@ -73601,5 +73594,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11071
+ "runs": 11074
 }
