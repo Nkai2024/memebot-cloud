@@ -711,15 +711,6 @@
    "profile": "migrated",
    "symbol": "Tamtry"
   },
-  "solana:kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": {
-   "count": 1,
-   "first_mcap": 70674,
-   "first_ts": 1796270854.0389407,
-   "last_mcap": 70674,
-   "last_ts": 1796270854.0389407,
-   "profile": "migrated",
-   "symbol": "PQC"
-  },
   "solana:qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump": {
    "count": 1,
    "first_mcap": 278827,
@@ -748,7 +739,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 04:03:06 UTC",
+ "last_run": "2026-12-10 04:13:06 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -12865,7 +12856,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 456900,
+    "last_mcap": 445194,
     "missing": 0,
     "peak_mcap": 550310,
     "profile": "survivor",
@@ -12921,7 +12912,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 565409,
+    "last_mcap": 602853,
     "missing": 0,
     "peak_mcap": 890595,
     "profile": "migrated",
@@ -72809,5 +72800,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10869
+ "runs": 10871
 }
