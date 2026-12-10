@@ -468,6 +468,15 @@
    "profile": "migrated",
    "symbol": "FEAR"
   },
+  "solana:CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump": {
+   "count": 1,
+   "first_mcap": 55051,
+   "first_ts": 1796933772.7987669,
+   "last_mcap": 55051,
+   "last_ts": 1796933772.7987669,
+   "profile": "migrated",
+   "symbol": "NOVA"
+  },
   "solana:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": {
    "count": 1,
    "first_mcap": 276181,
@@ -766,7 +775,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 20:11:23 UTC",
+ "last_run": "2026-12-10 20:21:23 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -13479,7 +13488,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 614740,
+    "last_mcap": 588506,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13496,6 +13505,60 @@
     "trough_mcap": 302081,
     "units": 2.8278069628187113e-05,
     "units_left": 8.483420888456134e-06
+   },
+   "bc5d358a": {
+    "chain": "solana",
+    "created_ts": 1796933772.7987876,
+    "entry_mcap": 55051,
+    "entry_ts": 1796933772.7987876,
+    "features": {
+     "age_min": 15.587819417317709,
+     "boosts": 0,
+     "buys_h1": 2436,
+     "buys_h24": 2436,
+     "buys_m5": 564,
+     "change_h1": 130,
+     "change_h24": 130,
+     "change_h6": 130,
+     "change_m5": 24.33,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.15198631561620854,
+     "insiders": 0,
+     "liquidity": 15064.58,
+     "lp_locked_pct": 100,
+     "mcap": 55051,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.0,
+     "score": 80,
+     "sells_h1": 1711,
+     "sells_h24": 1711,
+     "sells_m5": 405,
+     "top1": 3.4635509973409655,
+     "top10": 19.8200063838579,
+     "top5": 12.758216899290211,
+     "txns_h24": 4147,
+     "vol_h1": 94375.81,
+     "vol_h24": 94375.81,
+     "vol_m5": 23632.01
+    },
+    "id": "bc5d358a",
+    "last_mcap": 68872,
+    "missing": 0,
+    "peak_mcap": 68872,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "NOVA",
+    "tf": "minute",
+    "token": "CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump",
+    "tp_done": [],
+    "trough_mcap": 48077,
+    "units": 0.00017620025067664527,
+    "units_left": 0.00017620025067664527
    },
    "e2f444e0": {
     "chain": "solana",
@@ -13535,7 +13598,7 @@
      "vol_m5": 6063.04
     },
     "id": "e2f444e0",
-    "last_mcap": 1522935,
+    "last_mcap": 1495730,
     "missing": 0,
     "peak_mcap": 1696386,
     "profile": "survivor",
@@ -13589,7 +13652,7 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 274019,
+    "last_mcap": 321751,
     "missing": 0,
     "peak_mcap": 361282,
     "profile": "migrated",
@@ -73482,5 +73545,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11063
+ "runs": 11065
 }
