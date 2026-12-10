@@ -766,7 +766,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 21:06:23 UTC",
+ "last_run": "2026-12-10 21:16:37 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -13437,12 +13437,10 @@
     "trough_mcap": 354477,
     "units": 2.4155551792491356e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-10",
-  "positions": {
-   "6cb0d251": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796937239.0290627,
     "created_ts": 1796935272.8241408,
     "entry_mcap": 131546,
     "entry_ts": 1796935272.8241408,
@@ -13479,13 +13477,16 @@
      "vol_m5": 39700.58
     },
     "id": "6cb0d251",
-    "last_mcap": 205366,
+    "last_mcap": 127291,
     "missing": 0,
     "peak_mcap": 205366,
+    "pnl": 1.3938837182430461,
+    "pnl_pct": 13.938837182430452,
     "profile": "migrated",
-    "realized": 8.66248705319812,
+    "realized": 11.393883718243046,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ABTC",
     "tf": "minute",
@@ -13495,8 +13496,11 @@
     ],
     "trough_mcap": 110575,
     "units": 7.373846411141349e-05,
-    "units_left": 2.2121539233424047e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-10",
+  "positions": {
    "a71af707": {
     "chain": "solana",
     "created_ts": 1796821163.247035,
@@ -13535,7 +13539,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 637715,
+    "last_mcap": 657117,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13591,9 +13595,9 @@
      "vol_m5": 23632.01
     },
     "id": "bc5d358a",
-    "last_mcap": 118996,
+    "last_mcap": 210990,
     "missing": 0,
-    "peak_mcap": 128121,
+    "peak_mcap": 210990,
     "profile": "migrated",
     "realized": 9.70663006303246,
     "size": 10,
@@ -13647,7 +13651,7 @@
      "vol_m5": 6063.04
     },
     "id": "e2f444e0",
-    "last_mcap": 1361622,
+    "last_mcap": 1296405,
     "missing": 0,
     "peak_mcap": 1696386,
     "profile": "survivor",
@@ -13659,7 +13663,7 @@
     "tf": "hour",
     "token": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
     "tp_done": [],
-    "trough_mcap": 1257213,
+    "trough_mcap": 1216335,
     "units": 6.224756047318413e-06,
     "units_left": 6.224756047318413e-06
    },
@@ -13701,7 +13705,7 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 292470,
+    "last_mcap": 238488,
     "missing": 0,
     "peak_mcap": 361282,
     "profile": "migrated",
@@ -73594,5 +73598,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11074
+ "runs": 11076
 }
