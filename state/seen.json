@@ -405,6 +405,15 @@
    "profile": "migrated",
    "symbol": "AXOLOTL"
   },
+  "solana:BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3": {
+   "count": 1,
+   "first_mcap": 40304,
+   "first_ts": 1796865176.1840105,
+   "last_mcap": 40304,
+   "last_ts": 1796865176.1840105,
+   "profile": "migrated",
+   "symbol": "earth"
+  },
   "solana:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": {
    "count": 1,
    "first_mcap": 69771,
@@ -775,10 +784,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 01:08:06 UTC",
+ "last_run": "2026-12-10 01:18:06 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -12790,6 +12799,66 @@
     "trough_mcap": 47742,
     "units": 0.00013487395542207203,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1796865522.3708189,
+    "created_ts": 1796865176.1840289,
+    "entry_mcap": 40304,
+    "entry_ts": 1796865176.1840289,
+    "features": {
+     "age_min": 19.2109544356664,
+     "boosts": 0,
+     "buys_h1": 1030,
+     "buys_h24": 1030,
+     "buys_m5": 201,
+     "change_h1": 59.34,
+     "change_h24": 59.34,
+     "change_h6": 59.34,
+     "change_m5": 164,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.4522386827116229,
+     "insiders": 0,
+     "liquidity": 15240.41,
+     "lp_locked_pct": 99.99999999761543,
+     "mcap": 40304,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.3058016367945597,
+     "score": 71,
+     "sells_h1": 797,
+     "sells_h24": 797,
+     "sells_m5": 142,
+     "top1": 3.8585623409103,
+     "top10": 28.7234082227642,
+     "top5": 17.2674087076025,
+     "txns_h24": 1827,
+     "vol_h1": 78133.91,
+     "vol_h24": 78133.91,
+     "vol_m5": 19983.72
+    },
+    "id": "52eaa553",
+    "last_mcap": 36685,
+    "missing": 0,
+    "peak_mcap": 57547,
+    "pnl": 1.9733166832076208,
+    "pnl_pct": 19.7331668320762,
+    "profile": "migrated",
+    "realized": 11.97331668320762,
+    "reason": "moon bag stopped at entry",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "earth",
+    "tf": "minute",
+    "token": "BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 36685,
+    "units": 0.00024067090115125047,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-09",
@@ -12832,7 +12901,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 455087,
+    "last_mcap": 446715,
     "missing": 0,
     "peak_mcap": 550310,
     "profile": "survivor",
@@ -12888,7 +12957,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 635669,
+    "last_mcap": 624406,
     "missing": 0,
     "peak_mcap": 703971,
     "profile": "migrated",
@@ -72779,5 +72848,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10834
+ "runs": 10836
 }
