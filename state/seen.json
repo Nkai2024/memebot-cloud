@@ -757,10 +757,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 07:42:33 UTC",
+ "last_run": "2026-12-10 07:52:27 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -12952,12 +12952,10 @@
     "trough_mcap": 37323,
     "units": 0.00019692632519235844,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-09",
-  "positions": {
-   "24e4bce4": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796888943.11574,
     "created_ts": 1796888536.6286001,
     "entry_mcap": 141929,
     "entry_ts": 1796888536.6286001,
@@ -12994,22 +12992,28 @@
      "vol_m5": 47706.27
     },
     "id": "24e4bce4",
-    "last_mcap": 99185,
+    "last_mcap": 62620,
     "missing": 0,
     "peak_mcap": 141929,
+    "pnl": -5.848687865059291,
+    "pnl_pct": -58.486878650592914,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.151312134940709,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "satoshipad",
     "tf": "minute",
     "token": "3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump",
     "tp_done": [],
-    "trough_mcap": 99185,
+    "trough_mcap": 62620,
     "units": 6.834403117051483e-05,
-    "units_left": 6.834403117051483e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-09",
+  "positions": {
    "a71af707": {
     "chain": "solana",
     "created_ts": 1796821163.247035,
@@ -13048,7 +13052,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 508500,
+    "last_mcap": 529129,
     "missing": 0,
     "peak_mcap": 558666,
     "profile": "survivor",
@@ -13104,7 +13108,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 1360153,
+    "last_mcap": 1420335,
     "missing": 0,
     "peak_mcap": 1527775,
     "profile": "migrated",
@@ -72993,5 +72997,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10913
+ "runs": 10915
 }
