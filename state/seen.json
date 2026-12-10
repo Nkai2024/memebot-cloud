@@ -270,6 +270,15 @@
    "profile": "migrated",
    "symbol": "TopP"
   },
+  "solana:6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump": {
+   "count": 1,
+   "first_mcap": 76290,
+   "first_ts": 1796910405.0999444,
+   "last_mcap": 76290,
+   "last_ts": 1796910405.0999444,
+   "profile": "migrated",
+   "symbol": "Calypso"
+  },
   "solana:78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump": {
    "count": 1,
    "first_mcap": 952572,
@@ -739,10 +748,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 13:36:55 UTC",
+ "last_run": "2026-12-10 13:47:02 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -13034,7 +13043,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 652442,
+    "last_mcap": 642962,
     "missing": 0,
     "peak_mcap": 658862,
     "profile": "survivor",
@@ -13051,6 +13060,60 @@
     "trough_mcap": 302081,
     "units": 2.8278069628187113e-05,
     "units_left": 8.483420888456134e-06
+   },
+   "cc913392": {
+    "chain": "solana",
+    "created_ts": 1796910405.099964,
+    "entry_mcap": 76290,
+    "entry_ts": 1796910405.099964,
+    "features": {
+     "age_min": 16.445661290486655,
+     "boosts": 0,
+     "buys_h1": 3619,
+     "buys_h24": 3619,
+     "buys_m5": 949,
+     "change_h1": 205,
+     "change_h24": 205,
+     "change_h6": 205,
+     "change_m5": 37.76,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.04915280601635026,
+     "insiders": 0,
+     "liquidity": 18390.14,
+     "lp_locked_pct": 100,
+     "mcap": 76290,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.05842304992899053,
+     "score": 89,
+     "sells_h1": 1790,
+     "sells_h24": 1790,
+     "sells_m5": 517,
+     "top1": 0.7029282758474811,
+     "top10": 6.769372263164035,
+     "top5": 3.4910651711657503,
+     "txns_h24": 5409,
+     "vol_h1": 121680.82,
+     "vol_h24": 121680.82,
+     "vol_m5": 41016.4
+    },
+    "id": "cc913392",
+    "last_mcap": 76290,
+    "missing": 0,
+    "peak_mcap": 76290,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "Calypso",
+    "tf": "minute",
+    "token": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+    "tp_done": [],
+    "trough_mcap": 76290,
+    "units": 0.00012714641499541224,
+    "units_left": 0.00012714641499541224
    },
    "f08fdad7": {
     "chain": "solana",
@@ -13090,7 +13153,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 1014730,
+    "last_mcap": 1041077,
     "missing": 0,
     "peak_mcap": 1844374,
     "profile": "migrated",
@@ -72980,5 +73043,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10984
+ "runs": 10986
 }
