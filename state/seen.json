@@ -540,15 +540,6 @@
    "profile": "migrated",
    "symbol": "BITCAT"
   },
-  "solana:EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah": {
-   "count": 1,
-   "first_mcap": 94908,
-   "first_ts": 1796262788.6266925,
-   "last_mcap": 94908,
-   "last_ts": 1796262788.6266925,
-   "profile": "migrated",
-   "symbol": "hCAT"
-  },
   "solana:EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump": {
    "count": 1,
    "first_mcap": 56592,
@@ -766,10 +757,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 01:53:06 UTC",
+ "last_run": "2026-12-10 02:03:06 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -12883,7 +12874,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 448856,
+    "last_mcap": 452865,
     "missing": 0,
     "peak_mcap": 550310,
     "profile": "survivor",
@@ -12939,7 +12930,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 756394,
+    "last_mcap": 723227,
     "missing": 0,
     "peak_mcap": 836068,
     "profile": "migrated",
@@ -72830,5 +72821,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10843
+ "runs": 10845
 }
