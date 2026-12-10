@@ -387,15 +387,6 @@
    "profile": "migrated",
    "symbol": "PumpFrog"
   },
-  "solana:BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": {
-   "count": 1,
-   "first_mcap": 429074,
-   "first_ts": 1796262188.5101702,
-   "last_mcap": 429074,
-   "last_ts": 1796262188.5101702,
-   "profile": "migrated",
-   "symbol": "S-CLAUDIA"
-  },
   "solana:BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump": {
    "count": 1,
    "first_mcap": 83530,
@@ -775,7 +766,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 01:43:06 UTC",
+ "last_run": "2026-12-10 01:53:06 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -12892,7 +12883,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 446494,
+    "last_mcap": 448856,
     "missing": 0,
     "peak_mcap": 550310,
     "profile": "survivor",
@@ -12948,9 +12939,9 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 778606,
+    "last_mcap": 756394,
     "missing": 0,
-    "peak_mcap": 786543,
+    "peak_mcap": 836068,
     "profile": "migrated",
     "realized": 8.97168595790459,
     "size": 10,
@@ -72839,5 +72830,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10841
+ "runs": 10843
 }
