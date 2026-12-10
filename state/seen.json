@@ -757,7 +757,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 17:01:55 UTC",
+ "last_run": "2026-12-10 17:16:23 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -13172,7 +13172,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 678374,
+    "last_mcap": 677332,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13228,7 +13228,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 911891,
+    "last_mcap": 897509,
     "missing": 0,
     "peak_mcap": 1844374,
     "profile": "migrated",
@@ -13284,11 +13284,11 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 279492,
+    "last_mcap": 356009,
     "missing": 0,
-    "peak_mcap": 279492,
+    "peak_mcap": 361282,
     "profile": "migrated",
-    "realized": 8.823932608059321,
+    "realized": 15.931181408639167,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
@@ -13296,11 +13296,12 @@
     "tf": "minute",
     "token": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
     "tp_done": [
-     0
+     0,
+     1
     ],
     "trough_mcap": 71743,
     "units": 0.00013520482834562255,
-    "units_left": 4.0561448503686765e-05
+    "units_left": 2.0280724251843383e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -73172,5 +73173,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11025
+ "runs": 11028
 }
