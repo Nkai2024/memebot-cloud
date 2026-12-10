@@ -775,10 +775,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 20:41:29 UTC",
+ "last_run": "2026-12-10 20:51:23 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -13488,9 +13488,9 @@
      "vol_m5": 39700.58
     },
     "id": "6cb0d251",
-    "last_mcap": 121011,
+    "last_mcap": 134495,
     "missing": 0,
-    "peak_mcap": 142677,
+    "peak_mcap": 160241,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -13500,7 +13500,7 @@
     "tf": "minute",
     "token": "4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump",
     "tp_done": [],
-    "trough_mcap": 121011,
+    "trough_mcap": 110575,
     "units": 7.373846411141349e-05,
     "units_left": 7.373846411141349e-05
    },
@@ -13542,7 +13542,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 558068,
+    "last_mcap": 588970,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13598,7 +13598,7 @@
      "vol_m5": 23632.01
     },
     "id": "bc5d358a",
-    "last_mcap": 80856,
+    "last_mcap": 79237,
     "missing": 0,
     "peak_mcap": 103928,
     "profile": "migrated",
@@ -13654,7 +13654,7 @@
      "vol_m5": 6063.04
     },
     "id": "e2f444e0",
-    "last_mcap": 1474713,
+    "last_mcap": 1429481,
     "missing": 0,
     "peak_mcap": 1696386,
     "profile": "survivor",
@@ -13708,7 +13708,7 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 272702,
+    "last_mcap": 279792,
     "missing": 0,
     "peak_mcap": 361282,
     "profile": "migrated",
@@ -73519,7 +73519,7 @@
   "bsc:0x2599e20731a3108c4a52c08Fe363B5fa01ea7777": 1796742045.207311,
   "bsc:0x55f894413fFedef2343ed2946dD2a5EEAF227777": 1796475503.7985046,
   "bsc:0x5Aa85056d1b0732B879eC549db676D9435c0ffff": 1796901447.8011367,
-  "bsc:0x69C98386f337109d5E3AfC734A8c07c4251F6666": 1796911916.102332,
+  "bsc:0x69C98386f337109d5E3AfC734A8c07c4251F6666": 1796935583.5003319,
   "bsc:0x71E6Dd8249b5eb61AbE103E35175924D21df7777": 1796889447.6765876,
   "bsc:0xCd823370D9f1C05D78fF2e68fde5404695417777": 1796792731.448401,
   "bsc:0xEb07E5468B38fBa7f59eD714378D51c0f5077777": 1796832838.42114,
@@ -73601,5 +73601,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11069
+ "runs": 11071
 }
