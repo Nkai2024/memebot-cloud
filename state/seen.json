@@ -757,10 +757,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 15:57:02 UTC",
+ "last_run": "2026-12-10 16:06:55 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -13070,12 +13070,10 @@
     "trough_mcap": 57753,
     "units": 0.00012714641499541224,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-09",
-  "positions": {
-   "0a94654c": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796918551.7154164,
     "created_ts": 1796918205.1455734,
     "entry_mcap": 71727,
     "entry_ts": 1796918205.1455734,
@@ -13112,13 +13110,16 @@
      "vol_m5": 25063.89
     },
     "id": "0a94654c",
-    "last_mcap": 98490,
+    "last_mcap": 63645,
     "missing": 0,
     "peak_mcap": 98490,
+    "pnl": 1.493443679507017,
+    "pnl_pct": 14.93443679507016,
     "profile": "migrated",
-    "realized": 8.98879770937025,
+    "realized": 11.493443679507017,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "1",
     "tf": "minute",
@@ -13126,10 +13127,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 71727,
+    "trough_mcap": 63645,
     "units": 0.00013523498821922008,
-    "units_left": 4.0570496465766026e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-09",
+  "positions": {
    "a71af707": {
     "chain": "solana",
     "created_ts": 1796821163.247035,
@@ -13168,7 +13172,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 665685,
+    "last_mcap": 667101,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13224,7 +13228,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 1088039,
+    "last_mcap": 1018570,
     "missing": 0,
     "peak_mcap": 1844374,
     "profile": "migrated",
@@ -73112,5 +73116,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11012
+ "runs": 11014
 }
