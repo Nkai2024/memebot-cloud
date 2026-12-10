@@ -12934,7 +12934,7 @@
      "vol_m5": 9841.82
     },
     "id": "71ec2275",
-    "last_mcap": 56127,
+    "last_mcap": 49943,
     "missing": 0,
     "peak_mcap": 72476,
     "profile": "migrated",
@@ -13046,9 +13046,9 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 1316023,
+    "last_mcap": 1318682,
     "missing": 0,
-    "peak_mcap": 1316023,
+    "peak_mcap": 1318682,
     "profile": "migrated",
     "realized": 8.97168595790459,
     "size": 10,
