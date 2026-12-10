@@ -748,10 +748,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 05:08:13 UTC",
+ "last_run": "2026-12-10 05:23:06 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -12823,12 +12823,10 @@
     "trough_mcap": 36685,
     "units": 0.00024067090115125047,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-09",
-  "positions": {
-   "5a3d0a66": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796879562.4670174,
     "created_ts": 1796879276.2061327,
     "entry_mcap": 279988,
     "entry_ts": 1796879276.2061327,
@@ -12865,13 +12863,16 @@
      "vol_m5": 56627.39
     },
     "id": "5a3d0a66",
-    "last_mcap": 290151,
+    "last_mcap": 233710,
     "missing": 0,
     "peak_mcap": 394388,
+    "pnl": 1.6335375137505892,
+    "pnl_pct": 16.335375137505892,
     "profile": "migrated",
-    "realized": 9.27738933239996,
+    "realized": 11.63353751375059,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "PEQE",
     "tf": "minute",
@@ -12879,10 +12880,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 279988,
+    "trough_mcap": 233710,
     "units": 3.464434190036716e-05,
-    "units_left": 1.0393302570110148e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-09",
+  "positions": {
    "a71af707": {
     "chain": "solana",
     "created_ts": 1796821163.247035,
@@ -12921,7 +12925,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 483703,
+    "last_mcap": 488790,
     "missing": 0,
     "peak_mcap": 550310,
     "profile": "survivor",
@@ -12977,7 +12981,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 790441,
+    "last_mcap": 784331,
     "missing": 0,
     "peak_mcap": 890595,
     "profile": "migrated",
@@ -72865,5 +72869,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 10882
+ "runs": 10885
 }
