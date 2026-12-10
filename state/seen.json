@@ -27,15 +27,6 @@
    "profile": "migrated",
    "symbol": "Patchup"
   },
-  "solana:2MgBrmnVooswWRRZwGPBibK1NPKVZPnSkfd4oVPapump": {
-   "count": 1,
-   "first_mcap": 413471,
-   "first_ts": 1796326294.7584486,
-   "last_mcap": 413471,
-   "last_ts": 1796326294.7584486,
-   "profile": "migrated",
-   "symbol": "QEPE"
-  },
   "solana:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": {
    "count": 1,
    "first_mcap": 70364,
@@ -504,15 +495,6 @@
    "profile": "migrated",
    "symbol": "WBTC"
   },
-  "solana:D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump": {
-   "count": 1,
-   "first_mcap": 96403,
-   "first_ts": 1796326288.2484784,
-   "last_mcap": 96403,
-   "last_ts": 1796326288.2484784,
-   "profile": "migrated",
-   "symbol": "QUANTITTY"
-  },
   "solana:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": {
    "count": 1,
    "first_mcap": 400035,
@@ -784,7 +766,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-10 19:26:23 UTC",
+ "last_run": "2026-12-10 19:36:23 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -13437,7 +13419,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 628308,
+    "last_mcap": 613642,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -13493,9 +13475,9 @@
      "vol_m5": 6063.04
     },
     "id": "e2f444e0",
-    "last_mcap": 1483260,
+    "last_mcap": 1587816,
     "missing": 0,
-    "peak_mcap": 1558294,
+    "peak_mcap": 1594029,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -13547,7 +13529,7 @@
      "vol_m5": 24828.1
     },
     "id": "f08fdad7",
-    "last_mcap": 1141443,
+    "last_mcap": 674566,
     "missing": 0,
     "peak_mcap": 1844374,
     "profile": "migrated",
@@ -13603,7 +13585,7 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 254245,
+    "last_mcap": 239406,
     "missing": 0,
     "peak_mcap": 361282,
     "profile": "migrated",
@@ -73496,5 +73478,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11054
+ "runs": 11056
 }
