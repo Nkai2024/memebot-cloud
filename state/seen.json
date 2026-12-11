@@ -820,7 +820,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-11 18:39:14 UTC",
+ "last_run": "2026-12-11 18:54:14 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -14715,9 +14715,9 @@
      "vol_m5": 14628.37
     },
     "id": "e0373536",
-    "last_mcap": 91716,
+    "last_mcap": 115009,
     "missing": 0,
-    "peak_mcap": 102900,
+    "peak_mcap": 116100,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -14769,7 +14769,7 @@
      "vol_m5": 1175.18
     },
     "id": "f0cbaeec",
-    "last_mcap": 662295,
+    "last_mcap": 659100,
     "missing": 0,
     "peak_mcap": 852514,
     "profile": "survivor",
@@ -74579,6 +74579,7 @@
   "bsc:0x0e6DdC488eC8F739DC32291E7cdD8Fe511227777": 1796492569.227437,
   "bsc:0x2599e20731a3108c4a52c08Fe363B5fa01ea7777": 1796742045.207311,
   "bsc:0x55f894413fFedef2343ed2946dD2a5EEAF227777": 1796475503.7985046,
+  "bsc:0x58A09f96F9F59B9a753B731165993F4C16e67777": 1797014955.1270177,
   "bsc:0x5Aa85056d1b0732B879eC549db676D9435c0ffff": 1796901447.8011367,
   "bsc:0x69C98386f337109d5E3AfC734A8c07c4251F6666": 1797001191.7169015,
   "bsc:0x71E6Dd8249b5eb61AbE103E35175924D21df7777": 1796889447.6765876,
@@ -74660,5 +74661,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11333
+ "runs": 11336
 }
