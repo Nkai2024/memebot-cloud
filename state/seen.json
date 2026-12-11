@@ -811,7 +811,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-11 16:49:14 UTC",
+ "last_run": "2026-12-11 17:04:14 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -14310,12 +14310,10 @@
     "trough_mcap": 49332,
     "units": 9.442502944698083e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-10",
-  "positions": {
-   "1c2b5152": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797008150.7700539,
     "created_ts": 1797007144.0348132,
     "entry_mcap": 186728,
     "entry_ts": 1797007144.0348132,
@@ -14352,13 +14350,16 @@
      "vol_m5": 168360.23
     },
     "id": "1c2b5152",
-    "last_mcap": 215550,
+    "last_mcap": 182474,
     "missing": 0,
     "peak_mcap": 279024,
+    "pnl": 2.567370035559742,
+    "pnl_pct": 25.67370035559742,
     "profile": "migrated",
-    "realized": 9.808976223169527,
+    "realized": 12.567370035559742,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "FOOL",
     "tf": "minute",
@@ -14366,10 +14367,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 186728,
+    "trough_mcap": 182474,
     "units": 5.194721734287305e-05,
-    "units_left": 1.558416520286192e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-10",
+  "positions": {
    "a71af707": {
     "chain": "solana",
     "created_ts": 1796821163.247035,
@@ -14408,7 +14412,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 402738,
+    "last_mcap": 443094,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -14464,7 +14468,7 @@
      "vol_m5": 1175.18
     },
     "id": "f0cbaeec",
-    "last_mcap": 723207,
+    "last_mcap": 762261,
     "missing": 0,
     "peak_mcap": 852514,
     "profile": "survivor",
@@ -74355,5 +74359,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11311
+ "runs": 11314
 }
