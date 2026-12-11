@@ -153,15 +153,6 @@
    "profile": "migrated",
    "symbol": "SCHROD"
   },
-  "solana:4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": {
-   "count": 1,
-   "first_mcap": 870953,
-   "first_ts": 1796357438.4800513,
-   "last_mcap": 870953,
-   "last_ts": 1796357438.4800513,
-   "profile": "migrated",
-   "symbol": "Emmy"
-  },
   "solana:4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump": {
    "count": 1,
    "first_mcap": 131546,
@@ -811,11 +802,11 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-11 04:00:52 UTC",
+ "last_run": "2026-12-11 04:15:17 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -14057,7 +14048,7 @@
      "vol_m5": 51299.33
     },
     "id": "66d7893c",
-    "last_mcap": 412526,
+    "last_mcap": 443968,
     "missing": 0,
     "peak_mcap": 536290,
     "profile": "migrated",
@@ -14113,7 +14104,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 546733,
+    "last_mcap": 523320,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -14169,7 +14160,7 @@
      "vol_m5": 1175.18
     },
     "id": "f0cbaeec",
-    "last_mcap": 611709,
+    "last_mcap": 619410,
     "missing": 0,
     "peak_mcap": 651258,
     "profile": "survivor",
@@ -14223,7 +14214,7 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 114233,
+    "last_mcap": 116966,
     "missing": 0,
     "peak_mcap": 361282,
     "profile": "migrated",
@@ -74044,6 +74035,7 @@
   "bsc:0xd51DfD38F1c451b70b9657aD3A1e726C62B1ffcA": 1796585122.020561,
   "bsc:0xd5a07faddbad6BE2D3e5aa26688368ce56e7c8eE": 1796785208.4149523,
   "bsc:0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935": 1796804973.9524856,
+  "bsc:0xe540d14436B4E95e72EAbFe913c87e7a9f9818bc": 1796962517.4988685,
   "bsc:0xeafEAA29B2d4ecbfAc69D9831419Bf34fa3fA5bc": 1796618647.665254,
   "solana:14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump": 1796699803.7683332,
   "solana:2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump": 1796925071.722638,
@@ -74117,5 +74109,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11157
+ "runs": 11160
 }
