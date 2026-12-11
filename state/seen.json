@@ -558,15 +558,6 @@
    "profile": "migrated",
    "symbol": "PQC"
   },
-  "solana:E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump": {
-   "count": 1,
-   "first_mcap": 78284,
-   "first_ts": 1796412833.595218,
-   "last_mcap": 78284,
-   "last_ts": 1796412833.595218,
-   "profile": "migrated",
-   "symbol": "Jesusinu"
-  },
   "solana:EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump": {
    "count": 1,
    "first_mcap": 336130,
@@ -820,7 +811,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-11 19:34:14 UTC",
+ "last_run": "2026-12-11 19:47:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -14673,12 +14664,10 @@
     "trough_mcap": 1370,
     "units": 6.732698007260208e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-11",
-  "positions": {
-   "e0373536": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797017990.8349955,
     "created_ts": 1797011944.065232,
     "entry_mcap": 102900,
     "entry_ts": 1797011944.065232,
@@ -14715,22 +14704,28 @@
      "vol_m5": 14628.37
     },
     "id": "e0373536",
-    "last_mcap": 73071,
+    "last_mcap": 1285,
     "missing": 0,
     "peak_mcap": 118679,
+    "pnl": -9.882501797862002,
+    "pnl_pct": -98.82501797862002,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.11749820213799804,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "NOTHING",
     "tf": "minute",
     "token": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
     "tp_done": [],
-    "trough_mcap": 69292,
+    "trough_mcap": 1285,
     "units": 9.426627793974732e-05,
-    "units_left": 9.426627793974732e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-11",
+  "positions": {
    "f0cbaeec": {
     "chain": "solana",
     "created_ts": 1796952942.5400057,
@@ -74662,5 +74657,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11344
+ "runs": 11346
 }
