@@ -18,15 +18,6 @@
    "profile": "migrated",
    "symbol": "Shitcoin"
   },
-  "solana:2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump": {
-   "count": 1,
-   "first_mcap": 220183,
-   "first_ts": 1796407770.8526528,
-   "last_mcap": 220183,
-   "last_ts": 1796407770.8526528,
-   "profile": "migrated",
-   "symbol": "POCAT"
-  },
   "solana:2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump": {
    "count": 1,
    "first_mcap": 57200,
@@ -288,6 +279,15 @@
    "profile": "migrated",
    "symbol": "Poppy"
   },
+  "solana:6jHK9vduJLZbmCA1SdgNHx3kggsQ1kV6RoF3n6xdpump": {
+   "count": 1,
+   "first_mcap": 144073,
+   "first_ts": 1797012844.060623,
+   "last_mcap": 144073,
+   "last_ts": 1797012844.060623,
+   "profile": "migrated",
+   "symbol": "BELIEVE"
+  },
   "solana:6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK": {
    "count": 1,
    "first_mcap": 80978,
@@ -449,6 +449,15 @@
    "last_ts": 1796865176.1840105,
    "profile": "migrated",
    "symbol": "earth"
+  },
+  "solana:C1HUv14xJRzUzwZvQmMPE1dpjpkN8911xwzW5PobnSGm": {
+   "count": 1,
+   "first_mcap": 99919,
+   "first_ts": 1797013144.0673106,
+   "last_mcap": 99919,
+   "last_ts": 1797013144.0673106,
+   "profile": "migrated",
+   "symbol": "FOOLCOIN"
   },
   "solana:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": {
    "count": 1,
@@ -811,10 +820,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-11 18:09:14 UTC",
+ "last_run": "2026-12-11 18:19:21 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -14552,6 +14561,114 @@
   ],
   "last_summary_day": "2026-12-10",
   "positions": {
+   "1eec1f4c": {
+    "chain": "solana",
+    "created_ts": 1797012844.060641,
+    "entry_mcap": 144073,
+    "entry_ts": 1797012844.060641,
+    "features": {
+     "age_min": 14.448923889795939,
+     "boosts": 0,
+     "buys_h1": 2084,
+     "buys_h24": 2084,
+     "buys_m5": 1249,
+     "change_h1": 364,
+     "change_h24": 364,
+     "change_h6": 364,
+     "change_m5": 16.55,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.8273267148941134,
+     "insiders": 0,
+     "liquidity": 23371.97,
+     "lp_locked_pct": 100,
+     "mcap": 144073,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.0,
+     "score": 75,
+     "sells_h1": 617,
+     "sells_h24": 617,
+     "sells_m5": 320,
+     "top1": 3.2271367102028035,
+     "top10": 23.54367073834809,
+     "top5": 15.156725850580376,
+     "txns_h24": 2701,
+     "vol_h1": 147682.57,
+     "vol_h24": 147682.57,
+     "vol_m5": 51072.41
+    },
+    "id": "1eec1f4c",
+    "last_mcap": 80211,
+    "missing": 0,
+    "peak_mcap": 144073,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "BELIEVE",
+    "tf": "minute",
+    "token": "6jHK9vduJLZbmCA1SdgNHx3kggsQ1kV6RoF3n6xdpump",
+    "tp_done": [],
+    "trough_mcap": 80211,
+    "units": 6.732698007260208e-05,
+    "units_left": 6.732698007260208e-05
+   },
+   "2e062cfe": {
+    "chain": "solana",
+    "created_ts": 1797013144.0673301,
+    "entry_mcap": 99919,
+    "entry_ts": 1797013144.0673301,
+    "features": {
+     "age_min": 11.982744113604229,
+     "boosts": 0,
+     "buys_h1": 1038,
+     "buys_h24": 1038,
+     "buys_m5": 587,
+     "change_h1": 130,
+     "change_h24": 130,
+     "change_h6": 130,
+     "change_m5": 42.34,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.12292600831491021,
+     "insiders": 0,
+     "liquidity": 26210.14,
+     "lp_locked_pct": 100,
+     "mcap": 99919,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.15189496109396594,
+     "score": 79,
+     "sells_h1": 691,
+     "sells_h24": 691,
+     "sells_m5": 409,
+     "top1": 3.404399754903446,
+     "top10": 25.125273843053694,
+     "top5": 14.07007758914629,
+     "txns_h24": 1729,
+     "vol_h1": 83414.31,
+     "vol_h24": 83414.31,
+     "vol_m5": 44889.94
+    },
+    "id": "2e062cfe",
+    "last_mcap": 93610,
+    "missing": 0,
+    "peak_mcap": 99919,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "FOOLCOIN",
+    "tf": "minute",
+    "token": "C1HUv14xJRzUzwZvQmMPE1dpjpkN8911xwzW5PobnSGm",
+    "tp_done": [],
+    "trough_mcap": 93610,
+    "units": 9.707863369329156e-05,
+    "units_left": 9.707863369329156e-05
+   },
    "e0373536": {
     "chain": "solana",
     "created_ts": 1797011944.065232,
@@ -14590,7 +14707,7 @@
      "vol_m5": 14628.37
     },
     "id": "e0373536",
-    "last_mcap": 81598,
+    "last_mcap": 94713,
     "missing": 0,
     "peak_mcap": 102900,
     "profile": "migrated",
@@ -14644,7 +14761,7 @@
      "vol_m5": 1175.18
     },
     "id": "f0cbaeec",
-    "last_mcap": 665034,
+    "last_mcap": 663571,
     "missing": 0,
     "peak_mcap": 852514,
     "profile": "survivor",
@@ -74535,5 +74652,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11327
+ "runs": 11329
 }
