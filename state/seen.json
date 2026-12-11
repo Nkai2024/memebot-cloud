@@ -820,10 +820,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-11 18:19:21 UTC",
+ "last_run": "2026-12-11 18:29:14 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -14599,7 +14599,7 @@
      "vol_m5": 51072.41
     },
     "id": "1eec1f4c",
-    "last_mcap": 80211,
+    "last_mcap": 92452,
     "missing": 0,
     "peak_mcap": 144073,
     "profile": "migrated",
@@ -14611,7 +14611,7 @@
     "tf": "minute",
     "token": "6jHK9vduJLZbmCA1SdgNHx3kggsQ1kV6RoF3n6xdpump",
     "tp_done": [],
-    "trough_mcap": 80211,
+    "trough_mcap": 73085,
     "units": 6.732698007260208e-05,
     "units_left": 6.732698007260208e-05
    },
@@ -14653,7 +14653,7 @@
      "vol_m5": 44889.94
     },
     "id": "2e062cfe",
-    "last_mcap": 93610,
+    "last_mcap": 60932,
     "missing": 0,
     "peak_mcap": 99919,
     "profile": "migrated",
@@ -14665,7 +14665,7 @@
     "tf": "minute",
     "token": "C1HUv14xJRzUzwZvQmMPE1dpjpkN8911xwzW5PobnSGm",
     "tp_done": [],
-    "trough_mcap": 93610,
+    "trough_mcap": 53292,
     "units": 9.707863369329156e-05,
     "units_left": 9.707863369329156e-05
    },
@@ -14707,7 +14707,7 @@
      "vol_m5": 14628.37
     },
     "id": "e0373536",
-    "last_mcap": 94713,
+    "last_mcap": 86070,
     "missing": 0,
     "peak_mcap": 102900,
     "profile": "migrated",
@@ -14719,7 +14719,7 @@
     "tf": "minute",
     "token": "6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump",
     "tp_done": [],
-    "trough_mcap": 81598,
+    "trough_mcap": 73171,
     "units": 9.426627793974732e-05,
     "units_left": 9.426627793974732e-05
    },
@@ -14761,7 +14761,7 @@
      "vol_m5": 1175.18
     },
     "id": "f0cbaeec",
-    "last_mcap": 663571,
+    "last_mcap": 646786,
     "missing": 0,
     "peak_mcap": 852514,
     "profile": "survivor",
@@ -74652,5 +74652,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11329
+ "runs": 11331
 }
