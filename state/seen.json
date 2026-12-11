@@ -793,7 +793,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-11 08:05:16 UTC",
+ "last_run": "2026-12-11 08:15:17 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -13997,12 +13997,10 @@
     "trough_mcap": 59864,
     "units": 0.00012348193599307481,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-10",
-  "positions": {
-   "66d7893c": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1796977012.9735174,
     "created_ts": 1796954742.2526116,
     "entry_mcap": 220962,
     "entry_ts": 1796954742.2526116,
@@ -14039,13 +14037,16 @@
      "vol_m5": 51299.33
     },
     "id": "66d7893c",
-    "last_mcap": 690618,
+    "last_mcap": 93716,
     "missing": 0,
-    "peak_mcap": 690618,
+    "peak_mcap": 1084690,
+    "pnl": 0.06935286700880638,
+    "pnl_pct": 0.6935286700880727,
     "profile": "migrated",
-    "realized": 8.87216894760185,
+    "realized": 10.069352867008806,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "QWOJAK",
     "tf": "minute",
@@ -14053,10 +14054,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 142798,
+    "trough_mcap": 93716,
     "units": 4.3898950950842226e-05,
-    "units_left": 1.3169685285252673e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-10",
+  "positions": {
    "a71af707": {
     "chain": "solana",
     "created_ts": 1796821163.247035,
@@ -14095,7 +14099,7 @@
      "vol_m5": 144.17
     },
     "id": "a71af707",
-    "last_mcap": 489323,
+    "last_mcap": 470559,
     "missing": 0,
     "peak_mcap": 735846,
     "profile": "survivor",
@@ -14151,7 +14155,7 @@
      "vol_m5": 1175.18
     },
     "id": "f0cbaeec",
-    "last_mcap": 596708,
+    "last_mcap": 577340,
     "missing": 0,
     "peak_mcap": 684218,
     "profile": "survivor",
@@ -14205,7 +14209,7 @@
      "vol_m5": 31997.3
     },
     "id": "fae4fe59",
-    "last_mcap": 166174,
+    "last_mcap": 127800,
     "missing": 0,
     "peak_mcap": 361282,
     "profile": "migrated",
@@ -74101,5 +74105,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11206
+ "runs": 11208
 }
