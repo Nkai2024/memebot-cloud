@@ -279,6 +279,15 @@
    "profile": "migrated",
    "symbol": "Poppy"
   },
+  "solana:6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump": {
+   "count": 1,
+   "first_mcap": 174758,
+   "first_ts": 1797111226.9604025,
+   "last_mcap": 174758,
+   "last_ts": 1797111226.9604025,
+   "profile": "migrated",
+   "symbol": "GAS"
+  },
   "solana:6jHK9vduJLZbmCA1SdgNHx3kggsQ1kV6RoF3n6xdpump": {
    "count": 1,
    "first_mcap": 144073,
@@ -847,7 +856,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-12 21:28:57 UTC",
+ "last_run": "2026-12-12 21:38:57 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -15684,7 +15693,7 @@
      "vol_m5": 7562.83
     },
     "id": "230ac63d",
-    "last_mcap": 181537,
+    "last_mcap": 186309,
     "missing": 0,
     "peak_mcap": 259595,
     "profile": "survivor",
@@ -15699,6 +15708,60 @@
     "trough_mcap": 170351,
     "units": 4.2453552749633454e-05,
     "units_left": 4.2453552749633454e-05
+   },
+   "943ab65a": {
+    "chain": "solana",
+    "created_ts": 1797111226.9604185,
+    "entry_mcap": 174758,
+    "entry_ts": 1797111226.9604185,
+    "features": {
+     "age_min": 19.007945716381073,
+     "boosts": 0,
+     "buys_h1": 6673,
+     "buys_h24": 6673,
+     "buys_m5": 1650,
+     "change_h1": 441,
+     "change_h24": 441,
+     "change_h6": 441,
+     "change_m5": 47.7,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.06009537881535768,
+     "insiders": 0,
+     "liquidity": 27062.75,
+     "lp_locked_pct": 100,
+     "mcap": 174758,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.24763304027013355,
+     "score": 79,
+     "sells_h1": 5553,
+     "sells_h24": 5553,
+     "sells_m5": 1357,
+     "top1": 3.000828393349364,
+     "top10": 16.618082958126877,
+     "top5": 10.435857819266655,
+     "txns_h24": 12226,
+     "vol_h1": 449550.11,
+     "vol_h24": 449550.11,
+     "vol_m5": 113111.99
+    },
+    "id": "943ab65a",
+    "last_mcap": 173360,
+    "missing": 0,
+    "peak_mcap": 193138,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "GAS",
+    "tf": "minute",
+    "token": "6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump",
+    "tp_done": [],
+    "trough_mcap": 167779,
+    "units": 5.5505327366987486e-05,
+    "units_left": 5.5505327366987486e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -75569,5 +75632,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11655
+ "runs": 11657
 }
