@@ -451,11 +451,11 @@
    "symbol": "bob"
   },
   "solana:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
-   "count": 2,
+   "count": 3,
    "first_mcap": 340941,
    "first_ts": 1796949642.2874174,
-   "last_mcap": 228485,
-   "last_ts": 1797044645.417094,
+   "last_mcap": 223478,
+   "last_ts": 1797066847.2895029,
    "profile": "survivor",
    "symbol": "QEPE"
   },
@@ -865,7 +865,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-12 09:09:17 UTC",
+ "last_run": "2026-12-12 09:19:17 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -15526,7 +15526,7 @@
      "vol_m5": 7562.83
     },
     "id": "230ac63d",
-    "last_mcap": 210385,
+    "last_mcap": 230036,
     "missing": 0,
     "peak_mcap": 259595,
     "profile": "survivor",
@@ -75417,5 +75417,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11507
+ "runs": 11509
 }
