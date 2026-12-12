@@ -342,6 +342,15 @@
    "profile": "migrated",
    "symbol": "QWOJAK"
   },
+  "solana:7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump": {
+   "count": 1,
+   "first_mcap": 344425,
+   "first_ts": 1797033867.418853,
+   "last_mcap": 344425,
+   "last_ts": 1797033867.418853,
+   "profile": "migrated",
+   "symbol": "SATCAT"
+  },
   "solana:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": {
    "count": 1,
    "first_mcap": 122444,
@@ -838,7 +847,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-11 23:59:37 UTC",
+ "last_run": "2026-12-12 00:09:37 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -14984,6 +14993,64 @@
     "tp_done": [],
     "trough_mcap": 47086,
     "units": 0.00010230017190647443,
+    "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1797034333.8635774,
+    "created_ts": 1797033867.4188702,
+    "entry_mcap": 344425,
+    "entry_ts": 1797033867.4188702,
+    "features": {
+     "age_min": 10.366700061162312,
+     "boosts": 0,
+     "buys_h1": 1687,
+     "buys_h24": 1687,
+     "buys_m5": 877,
+     "change_h1": 335,
+     "change_h24": 335,
+     "change_h6": 335,
+     "change_m5": 9.52,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.5733314485936504,
+     "insiders": 0,
+     "liquidity": 37562.24,
+     "lp_locked_pct": 100,
+     "mcap": 344425,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2420737822077822,
+     "score": 75,
+     "sells_h1": 1195,
+     "sells_h24": 1195,
+     "sells_m5": 679,
+     "top1": 2.528656843983493,
+     "top10": 24.94414758396537,
+     "top5": 12.57989009101446,
+     "txns_h24": 2882,
+     "vol_h1": 460165.48,
+     "vol_h24": 460165.48,
+     "vol_m5": 74705.71
+    },
+    "id": "fff99c6e",
+    "last_mcap": 110253,
+    "missing": 0,
+    "peak_mcap": 357551,
+    "pnl": -6.988109234230965,
+    "pnl_pct": -69.88109234230966,
+    "profile": "migrated",
+    "realized": 3.0118907657690346,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "SATCAT",
+    "tf": "minute",
+    "token": "7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump",
+    "tp_done": [],
+    "trough_mcap": 110253,
+    "units": 2.816288016258982e-05,
     "units_left": 0.0
    }
   ],
@@ -74865,5 +74932,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11397
+ "runs": 11399
 }
