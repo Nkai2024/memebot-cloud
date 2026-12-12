@@ -189,15 +189,6 @@
    "profile": "migrated",
    "symbol": "Pikku"
   },
-  "solana:4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2": {
-   "count": 1,
-   "first_mcap": 109203,
-   "first_ts": 1796451228.1355886,
-   "last_mcap": 109203,
-   "last_ts": 1796451228.1355886,
-   "profile": "migrated",
-   "symbol": "KINDELIA"
-  },
   "solana:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": {
    "count": 1,
    "first_mcap": 179931,
@@ -874,7 +865,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-12 06:09:20 UTC",
+ "last_run": "2026-12-12 06:24:20 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -15535,7 +15526,7 @@
      "vol_m5": 7562.83
     },
     "id": "230ac63d",
-    "last_mcap": 233555,
+    "last_mcap": 253045,
     "missing": 0,
     "peak_mcap": 259595,
     "profile": "survivor",
@@ -75425,5 +75416,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11471
+ "runs": 11474
 }
