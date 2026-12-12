@@ -865,10 +865,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-12 02:24:22 UTC",
+ "last_run": "2026-12-12 02:34:15 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -15188,12 +15188,10 @@
     "trough_mcap": 1121,
     "units": 4.6217986896962475e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-11",
-  "positions": {
-   "2109b455": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797042771.7514238,
     "created_ts": 1797042245.5810702,
     "entry_mcap": 159365,
     "entry_ts": 1797042245.5810702,
@@ -15230,23 +15228,28 @@
      "vol_m5": 67109.69
     },
     "id": "2109b455",
-    "last_mcap": 159365,
+    "last_mcap": 79002,
     "missing": 0,
-    "peak_mcap": 159365,
+    "peak_mcap": 200658,
+    "pnl": -5.335677106014495,
+    "pnl_pct": -53.35677106014496,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.664322893985505,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "TRUMPMAS",
     "tf": "minute",
     "token": "Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump",
     "tp_done": [],
-    "trough_mcap": 159365,
+    "trough_mcap": 79002,
     "units": 6.086656417657578e-05,
-    "units_left": 6.086656417657578e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-11",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -75121,5 +75124,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11426
+ "runs": 11428
 }
