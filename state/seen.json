@@ -558,6 +558,15 @@
    "profile": "survivor",
    "symbol": "LAURA"
   },
+  "solana:CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump": {
+   "count": 1,
+   "first_mcap": 150379,
+   "first_ts": 1797068347.1481419,
+   "last_mcap": 150379,
+   "last_ts": 1797068347.1481419,
+   "profile": "migrated",
+   "symbol": "TRUMPMAS"
+  },
   "solana:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": {
    "count": 1,
    "first_mcap": 505653,
@@ -865,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-12 09:34:17 UTC",
+ "last_run": "2026-12-12 09:44:17 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -15484,6 +15493,64 @@
     "trough_mcap": 3865,
     "units": 4.237436220032152e-05,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1797068393.4158409,
+    "created_ts": 1797068347.1481588,
+    "entry_mcap": 150379,
+    "entry_ts": 1797068347.1481588,
+    "features": {
+     "age_min": 13.593290531635285,
+     "boosts": 0,
+     "buys_h1": 3863,
+     "buys_h24": 3863,
+     "buys_m5": 2347,
+     "change_h1": 524,
+     "change_h24": 524,
+     "change_h6": 524,
+     "change_m5": 13.81,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.06757753199907396,
+     "insiders": 0,
+     "liquidity": 24268.32,
+     "lp_locked_pct": 100,
+     "mcap": 150379,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.054867889485077835,
+     "score": 81,
+     "sells_h1": 671,
+     "sells_h24": 671,
+     "sells_m5": 430,
+     "top1": 2.27120223939321,
+     "top10": 22.368743172884983,
+     "top5": 11.259106161351394,
+     "txns_h24": 4534,
+     "vol_h1": 243030.45,
+     "vol_h24": 243030.45,
+     "vol_m5": 97927.94
+    },
+    "id": "af8c3cca",
+    "last_mcap": 58760,
+    "missing": 0,
+    "peak_mcap": 150379,
+    "pnl": -6.323470431376722,
+    "pnl_pct": -63.23470431376722,
+    "profile": "migrated",
+    "realized": 3.6765295686232777,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "TRUMPMAS",
+    "tf": "minute",
+    "token": "CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump",
+    "tp_done": [],
+    "trough_mcap": 58760,
+    "units": 6.450368734996242e-05,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-11",
@@ -15526,7 +15593,7 @@
      "vol_m5": 7562.83
     },
     "id": "230ac63d",
-    "last_mcap": 232508,
+    "last_mcap": 227139,
     "missing": 0,
     "peak_mcap": 259595,
     "profile": "survivor",
@@ -75417,5 +75484,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11512
+ "runs": 11514
 }
