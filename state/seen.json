@@ -865,7 +865,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-12 22:43:57 UTC",
+ "last_run": "2026-12-12 22:53:57 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -15778,12 +15778,10 @@
     "trough_mcap": 210469,
     "units": 3.7181988584746184e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-12",
-  "positions": {
-   "943ab65a": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797115953.3476548,
     "created_ts": 1797111226.9604185,
     "entry_mcap": 174758,
     "entry_ts": 1797111226.9604185,
@@ -15820,23 +15818,28 @@
      "vol_m5": 113111.99
     },
     "id": "943ab65a",
-    "last_mcap": 116173,
+    "last_mcap": 62755,
     "missing": 0,
     "peak_mcap": 193138,
+    "pnl": -6.621260285652159,
+    "pnl_pct": -66.2126028565216,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.378739714347841,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "GAS",
     "tf": "minute",
     "token": "6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump",
     "tp_done": [],
-    "trough_mcap": 87933,
+    "trough_mcap": 62755,
     "units": 5.5505327366987486e-05,
-    "units_left": 5.5505327366987486e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-12",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -75705,5 +75708,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11670
+ "runs": 11672
 }
