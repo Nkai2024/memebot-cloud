@@ -892,7 +892,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 01:18:25 UTC",
+ "last_run": "2026-12-13 01:28:25 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -15965,7 +15965,7 @@
      "vol_m5": 43067.31
     },
     "id": "383facba",
-    "last_mcap": 105991,
+    "last_mcap": 98664,
     "missing": 0,
     "peak_mcap": 139097,
     "profile": "migrated",
@@ -15977,7 +15977,7 @@
     "tf": "minute",
     "token": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
     "tp_done": [],
-    "trough_mcap": 75008,
+    "trough_mcap": 74658,
     "units": 8.033259350051345e-05,
     "units_left": 8.033259350051345e-05
    },
@@ -16019,7 +16019,7 @@
      "vol_m5": 54254.86
     },
     "id": "d0efeb53",
-    "last_mcap": 699936,
+    "last_mcap": 535187,
     "missing": 0,
     "peak_mcap": 911415,
     "profile": "migrated",
@@ -75906,5 +75906,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11701
+ "runs": 11703
 }
