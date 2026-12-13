@@ -901,11 +901,11 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 01:48:26 UTC",
+ "last_run": "2026-12-13 02:03:25 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 2,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -16034,9 +16034,9 @@
      "vol_m5": 43067.31
     },
     "id": "383facba",
-    "last_mcap": 133206,
+    "last_mcap": 86551,
     "missing": 0,
-    "peak_mcap": 144367,
+    "peak_mcap": 147234,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -16088,7 +16088,7 @@
      "vol_m5": 57991.42
     },
     "id": "537b11a7",
-    "last_mcap": 428915,
+    "last_mcap": 372736,
     "missing": 0,
     "peak_mcap": 428915,
     "profile": "migrated",
@@ -75902,6 +75902,7 @@
   "bsc:0x69C98386f337109d5E3AfC734A8c07c4251F6666": 1797091473.3191385,
   "bsc:0x71E6Dd8249b5eb61AbE103E35175924D21df7777": 1796889447.6765876,
   "bsc:0xCd823370D9f1C05D78fF2e68fde5404695417777": 1796792731.448401,
+  "bsc:0xD4DF8a0Ef60772d15e3277d2a9E8eB93320FaFa3": 1797127105.93033,
   "bsc:0xEb07E5468B38fBa7f59eD714378D51c0f5077777": 1796832838.42114,
   "bsc:0xd51DfD38F1c451b70b9657aD3A1e726C62B1ffcA": 1796585122.020561,
   "bsc:0xd5a07faddbad6BE2D3e5aa26688368ce56e7c8eE": 1796785208.4149523,
@@ -75976,5 +75977,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11707
+ "runs": 11710
 }
