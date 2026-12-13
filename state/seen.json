@@ -901,7 +901,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 14:37:24 UTC",
+ "last_run": "2026-12-13 14:47:24 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -16409,12 +16409,10 @@
     "trough_mcap": 42399,
     "units": 0.00015699095278942171,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-12",
-  "positions": {
-   "c6c89abc": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797172800.1012828,
     "created_ts": 1797172053.1533074,
     "entry_mcap": 69719,
     "entry_ts": 1797172053.1533074,
@@ -16451,23 +16449,28 @@
      "vol_m5": 37619.69
     },
     "id": "c6c89abc",
-    "last_mcap": 61305,
+    "last_mcap": 16891,
     "missing": 0,
     "peak_mcap": 69719,
+    "pnl": -7.720457565369555,
+    "pnl_pct": -77.20457565369556,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 2.279542434630445,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BIRD",
     "tf": "minute",
     "token": "C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump",
     "tp_done": [],
-    "trough_mcap": 55739,
+    "trough_mcap": 16891,
     "units": 0.00013912993588548314,
-    "units_left": 0.00013912993588548314
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-12",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -76342,5 +76345,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11861
+ "runs": 11863
 }
