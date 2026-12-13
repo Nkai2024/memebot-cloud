@@ -639,15 +639,6 @@
    "profile": "migrated",
    "symbol": "Jo\u00e3o"
   },
-  "solana:EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump": {
-   "count": 1,
-   "first_mcap": 84978,
-   "first_ts": 1796581211.4452345,
-   "last_mcap": 84978,
-   "last_ts": 1796581211.4452345,
-   "profile": "migrated",
-   "symbol": "Optus"
-  },
   "solana:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": {
    "count": 1,
    "first_mcap": 247487,
@@ -874,7 +865,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 18:17:13 UTC",
+ "last_run": "2026-12-13 18:27:13 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -76318,5 +76309,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11905
+ "runs": 11907
 }
