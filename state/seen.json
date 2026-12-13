@@ -910,7 +910,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 09:42:49 UTC",
+ "last_run": "2026-12-13 09:52:49 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -16240,12 +16240,10 @@
     "trough_mcap": 56254,
     "units": 0.00016504177088118692,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-12",
-  "positions": {
-   "954e55e0": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797155425.634648,
     "created_ts": 1797154359.2242498,
     "entry_mcap": 73182,
     "entry_ts": 1797154359.2242498,
@@ -16282,22 +16280,28 @@
      "vol_m5": 32178.24
     },
     "id": "954e55e0",
-    "last_mcap": 74427,
+    "last_mcap": 1882,
     "missing": 0,
-    "peak_mcap": 74427,
+    "peak_mcap": 93707,
+    "pnl": -9.75803151048072,
+    "pnl_pct": -97.5803151048072,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.24196848951928068,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Uni",
     "tf": "minute",
     "token": "79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump",
     "tp_done": [],
-    "trough_mcap": 56800,
+    "trough_mcap": 1882,
     "units": 0.00013254625454346697,
-    "units_left": 0.00013254625454346697
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-12",
+  "positions": {
    "d3d22811": {
     "chain": "solana",
     "created_ts": 1797151058.9754198,
@@ -16336,7 +16340,7 @@
      "vol_m5": 145364.2
     },
     "id": "d3d22811",
-    "last_mcap": 216499,
+    "last_mcap": 225588,
     "missing": 0,
     "peak_mcap": 329734,
     "profile": "migrated",
@@ -76230,5 +76234,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11802
+ "runs": 11804
 }
