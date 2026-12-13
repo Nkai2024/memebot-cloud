@@ -874,10 +874,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 19:57:34 UTC",
+ "last_run": "2026-12-13 20:07:13 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -16440,12 +16440,10 @@
     "trough_mcap": 16891,
     "units": 0.00013912993588548314,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-13",
-  "positions": {
-   "775eb145": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797192349.793979,
     "created_ts": 1797191842.9941194,
     "entry_mcap": 229118,
     "entry_ts": 1797191842.9941194,
@@ -16482,23 +16480,30 @@
      "vol_m5": 18091.64
     },
     "id": "775eb145",
-    "last_mcap": 278783,
+    "last_mcap": 226638,
     "missing": 0,
-    "peak_mcap": 278783,
+    "peak_mcap": 301287,
+    "pnl": 1.4530401395787322,
+    "pnl_pct": 14.530401395787319,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 11.453040139578732,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ADAM",
     "tf": "hour",
     "token": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 207351,
     "units": 4.233626341012055e-05,
-    "units_left": 4.233626341012055e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-13",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -76372,5 +76377,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11925
+ "runs": 11927
 }
