@@ -892,10 +892,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 00:43:25 UTC",
+ "last_run": "2026-12-13 00:53:25 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -15965,7 +15965,7 @@
      "vol_m5": 43067.31
     },
     "id": "383facba",
-    "last_mcap": 97175,
+    "last_mcap": 94474,
     "missing": 0,
     "peak_mcap": 139097,
     "profile": "migrated",
@@ -16019,7 +16019,7 @@
      "vol_m5": 54254.86
     },
     "id": "d0efeb53",
-    "last_mcap": 654403,
+    "last_mcap": 586834,
     "missing": 0,
     "peak_mcap": 911415,
     "profile": "migrated",
@@ -75906,5 +75906,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11694
+ "runs": 11696
 }
