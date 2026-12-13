@@ -540,15 +540,6 @@
    "profile": "migrated",
    "symbol": "TRUMPMAS"
   },
-  "solana:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": {
-   "count": 1,
-   "first_mcap": 69771,
-   "first_ts": 1796595279.1522014,
-   "last_mcap": 69771,
-   "last_ts": 1796595279.1522014,
-   "profile": "migrated",
-   "symbol": "Singularity"
-  },
   "solana:CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump": {
    "count": 1,
    "first_mcap": 55051,
@@ -575,15 +566,6 @@
    "last_ts": 1797068347.1481419,
    "profile": "migrated",
    "symbol": "TRUMPMAS"
-  },
-  "solana:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": {
-   "count": 1,
-   "first_mcap": 505653,
-   "first_ts": 1796595272.8783634,
-   "last_mcap": 505653,
-   "last_ts": 1796595272.8783634,
-   "profile": "migrated",
-   "symbol": "WBTC"
   },
   "solana:DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump": {
    "count": 1,
@@ -874,7 +856,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 22:11:34 UTC",
+ "last_run": "2026-12-13 22:21:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -76378,5 +76360,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11952
+ "runs": 11954
 }
