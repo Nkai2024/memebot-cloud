@@ -865,7 +865,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 23:36:34 UTC",
+ "last_run": "2026-12-13 23:46:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -16491,12 +16491,10 @@
     "trough_mcap": 207351,
     "units": 4.233626341012055e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-13",
-  "positions": {
-   "b26a0530": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797205150.5211706,
     "created_ts": 1797203783.9525666,
     "entry_mcap": 82558,
     "entry_ts": 1797203783.9525666,
@@ -16533,23 +16531,28 @@
      "vol_m5": 39153.57
     },
     "id": "b26a0530",
-    "last_mcap": 84248,
+    "last_mcap": 1129,
     "missing": 0,
     "peak_mcap": 95985,
+    "pnl": -9.871329719712202,
+    "pnl_pct": -98.71329719712202,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.12867028028779764,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ASSet",
     "tf": "minute",
     "token": "318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump",
     "tp_done": [],
-    "trough_mcap": 74520,
+    "trough_mcap": 1129,
     "units": 0.00011749315632646139,
-    "units_left": 0.00011749315632646139
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-13",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -76426,5 +76429,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11969
+ "runs": 11971
 }
