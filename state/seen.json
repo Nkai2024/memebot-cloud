@@ -901,10 +901,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 02:03:25 UTC",
+ "last_run": "2026-12-13 02:13:25 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -15992,12 +15992,10 @@
     "trough_mcap": 426402,
     "units": 2.0672429372751605e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-12",
-  "positions": {
-   "383facba": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797127861.2478437,
     "created_ts": 1797120794.5082824,
     "entry_mcap": 120748,
     "entry_ts": 1797120794.5082824,
@@ -16034,22 +16032,28 @@
      "vol_m5": 43067.31
     },
     "id": "383facba",
-    "last_mcap": 86551,
+    "last_mcap": 1372,
     "missing": 0,
     "peak_mcap": 147234,
+    "pnl": -9.893090171265777,
+    "pnl_pct": -98.93090171265777,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.10690982873422333,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BEATMAS",
     "tf": "minute",
     "token": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
     "tp_done": [],
-    "trough_mcap": 74658,
+    "trough_mcap": 1372,
     "units": 8.033259350051345e-05,
-    "units_left": 8.033259350051345e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-12",
+  "positions": {
    "537b11a7": {
     "chain": "solana",
     "created_ts": 1797125594.8562443,
@@ -16088,9 +16092,9 @@
      "vol_m5": 57991.42
     },
     "id": "537b11a7",
-    "last_mcap": 372736,
+    "last_mcap": 337252,
     "missing": 0,
-    "peak_mcap": 428915,
+    "peak_mcap": 466286,
     "profile": "migrated",
     "realized": 8.778996032968678,
     "size": 10,
@@ -75977,5 +75981,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11710
+ "runs": 11712
 }
