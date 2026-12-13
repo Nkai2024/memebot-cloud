@@ -901,7 +901,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 13:22:24 UTC",
+ "last_run": "2026-12-13 13:32:24 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -16391,21 +16391,23 @@
      "vol_m5": 52015.76
     },
     "id": "3b5178ce",
-    "last_mcap": 54965,
+    "last_mcap": 84017,
     "missing": 0,
-    "peak_mcap": 69863,
+    "peak_mcap": 84017,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.955948129865504,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "FUCKOFF",
     "tf": "minute",
     "token": "6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo",
-    "tp_done": [],
-    "trough_mcap": 54417,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 42399,
     "units": 0.00015699095278942171,
-    "units_left": 0.00015699095278942171
+    "units_left": 4.7097285836826525e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -76282,5 +76284,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11846
+ "runs": 11848
 }
