@@ -414,6 +414,15 @@
    "profile": "migrated",
    "symbol": "PUNCH"
   },
+  "solana:8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump": {
+   "count": 1,
+   "first_mcap": 120748,
+   "first_ts": 1797120794.508265,
+   "last_mcap": 120748,
+   "last_ts": 1797120794.508265,
+   "profile": "migrated",
+   "symbol": "BEATMAS"
+  },
   "solana:9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat": {
    "count": 1,
    "first_mcap": 71919,
@@ -874,9 +883,9 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-12 23:58:57 UTC",
+ "last_run": "2026-12-13 00:13:31 UTC",
  "last_summary": {
-  "alerts": 0,
+  "alerts": 1,
   "checked": 1,
   "rejected_safety": 0
  },
@@ -15845,12 +15854,10 @@
     "trough_mcap": 62755,
     "units": 5.5505327366987486e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-12",
-  "positions": {
-   "9b983388": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797120241.2005553,
     "created_ts": 1797119327.0465016,
     "entry_mcap": 212210,
     "entry_ts": 1797119327.0465016,
@@ -15887,13 +15894,16 @@
      "vol_m5": 46094.55
     },
     "id": "9b983388",
-    "last_mcap": 272389,
+    "last_mcap": 207849,
     "missing": 0,
     "peak_mcap": 474085,
+    "pnl": 2.1526140318552365,
+    "pnl_pct": 21.526140318552358,
     "profile": "migrated",
-    "realized": 9.38792164082748,
+    "realized": 12.152614031855236,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BOOM",
     "tf": "minute",
@@ -15901,9 +15911,66 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 212210,
+    "trough_mcap": 207849,
     "units": 4.5709438763488994e-05,
-    "units_left": 1.37128316290467e-05
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-12",
+  "positions": {
+   "383facba": {
+    "chain": "solana",
+    "created_ts": 1797120794.5082824,
+    "entry_mcap": 120748,
+    "entry_ts": 1797120794.5082824,
+    "features": {
+     "age_min": 15.206395896275838,
+     "boosts": 0,
+     "buys_h1": 2276,
+     "buys_h24": 2276,
+     "buys_m5": 1267,
+     "change_h1": 315,
+     "change_h24": 315,
+     "change_h6": 315,
+     "change_m5": 4.29,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.8898709866429932,
+     "insiders": 0,
+     "liquidity": 21355.92,
+     "lp_locked_pct": 100,
+     "mcap": 120748,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.13917912564079837,
+     "score": 75,
+     "sells_h1": 563,
+     "sells_h24": 563,
+     "sells_m5": 241,
+     "top1": 3.01746940995194,
+     "top10": 22.102743846217486,
+     "top5": 14.194385607879145,
+     "txns_h24": 2839,
+     "vol_h1": 147634.48,
+     "vol_h24": 147634.48,
+     "vol_m5": 43067.31
+    },
+    "id": "383facba",
+    "last_mcap": 120748,
+    "missing": 0,
+    "peak_mcap": 120748,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "BEATMAS",
+    "tf": "minute",
+    "token": "8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump",
+    "tp_done": [],
+    "trough_mcap": 120748,
+    "units": 8.033259350051345e-05,
+    "units_left": 8.033259350051345e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -75774,5 +75841,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11685
+ "runs": 11688
 }
