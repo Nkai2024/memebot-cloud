@@ -883,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 17:22:13 UTC",
+ "last_run": "2026-12-13 17:32:13 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -76275,6 +76275,7 @@
   "solana:7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump": 1797151357.9476829,
   "solana:7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump": 1796773221.5583298,
   "solana:7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH": 1796864275.2227237,
+  "solana:7T9p9VZ6N7rnTNekjRL8s1PGypcc5okuQMEo7PT6pump": 1797182822.274843,
   "solana:7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP": 1796859984.5273747,
   "solana:7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump": 1797126493.8352478,
   "solana:8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM": 1797130093.8696284,
@@ -76327,5 +76328,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11894
+ "runs": 11896
 }
