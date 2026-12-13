@@ -901,10 +901,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 02:13:25 UTC",
+ "last_run": "2026-12-13 02:23:25 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -16050,12 +16050,10 @@
     "trough_mcap": 1372,
     "units": 8.033259350051345e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-12",
-  "positions": {
-   "537b11a7": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797128221.2504048,
     "created_ts": 1797125594.8562443,
     "entry_mcap": 166825,
     "entry_ts": 1797125594.8562443,
@@ -16092,13 +16090,16 @@
      "vol_m5": 57991.42
     },
     "id": "537b11a7",
-    "last_mcap": 337252,
+    "last_mcap": 135417,
     "missing": 0,
     "peak_mcap": 466286,
+    "pnl": 1.0702687193166476,
+    "pnl_pct": 10.702687193166472,
     "profile": "migrated",
-    "realized": 8.778996032968678,
+    "realized": 11.070268719316648,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "TRUMPMAS",
     "tf": "minute",
@@ -16108,9 +16109,11 @@
     ],
     "trough_mcap": 132090,
     "units": 5.814476247564813e-05,
-    "units_left": 1.744342874269444e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-12",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -75981,5 +75984,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11712
+ "runs": 11714
 }
