@@ -198,15 +198,6 @@
    "profile": "migrated",
    "symbol": "BITPE"
   },
-  "solana:4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair": {
-   "count": 1,
-   "first_mcap": 67223,
-   "first_ts": 1796571611.2652981,
-   "last_mcap": 67223,
-   "last_ts": 1796571611.2652981,
-   "profile": "migrated",
-   "symbol": "FAIR"
-  },
   "solana:59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump": {
    "count": 1,
    "first_mcap": 390259,
@@ -901,7 +892,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-13 15:32:54 UTC",
+ "last_run": "2026-12-13 15:42:24 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -76345,5 +76336,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11872
+ "runs": 11874
 }
