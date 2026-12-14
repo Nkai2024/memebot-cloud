@@ -63,15 +63,6 @@
    "profile": "migrated",
    "symbol": "TRUMP"
   },
-  "solana:3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump": {
-   "count": 1,
-   "first_mcap": 223932,
-   "first_ts": 1796681243.8486123,
-   "last_mcap": 223932,
-   "last_ts": 1796681243.8486123,
-   "profile": "migrated",
-   "symbol": "AMC"
-  },
   "solana:3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump": {
    "count": 1,
    "first_mcap": 120897,
@@ -883,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 21:59:10 UTC",
+ "last_run": "2026-12-14 22:09:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -77187,7 +77178,7 @@
   "bsc:0x3b1Db420666cF8E32694b620F6e2FFb8EcAD7777": 1797080673.3212237,
   "bsc:0x58A09f96F9F59B9a753B731165993F4C16e67777": 1797014955.1270177,
   "bsc:0x5Aa85056d1b0732B879eC549db676D9435c0ffff": 1796901447.8011367,
-  "bsc:0x69C98386f337109d5E3AfC734A8c07c4251F6666": 1797253813.272331,
+  "bsc:0x69C98386f337109d5E3AfC734A8c07c4251F6666": 1797285850.8327544,
   "bsc:0x71E6Dd8249b5eb61AbE103E35175924D21df7777": 1796889447.6765876,
   "bsc:0x7334CD1F7cac5d486c9FCad491B3fA183dcA7777": 1797134005.6789138,
   "bsc:0xCd823370D9f1C05D78fF2e68fde5404695417777": 1796792731.448401,
@@ -77270,5 +77261,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12238
+ "runs": 12240
 }
