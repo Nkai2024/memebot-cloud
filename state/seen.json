@@ -756,15 +756,6 @@
    "profile": "migrated",
    "symbol": "BINARY"
   },
-  "solana:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": {
-   "count": 1,
-   "first_mcap": 476513,
-   "first_ts": 1796643197.0704255,
-   "last_mcap": 476513,
-   "last_ts": 1796643197.0704255,
-   "profile": "survivor",
-   "symbol": "Suzy"
-  },
   "solana:HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
    "count": 1,
    "first_mcap": 401564,
@@ -856,7 +847,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 11:30:12 UTC",
+ "last_run": "2026-12-14 11:40:13 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -76597,5 +76588,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12112
+ "runs": 12114
 }
