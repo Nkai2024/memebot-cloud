@@ -837,15 +837,6 @@
    "profile": "migrated",
    "symbol": "doge64"
   },
-  "solana:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": {
-   "count": 1,
-   "first_mcap": 638233,
-   "first_ts": 1796619536.4125595,
-   "last_mcap": 638233,
-   "last_ts": 1796619536.4125595,
-   "profile": "migrated",
-   "symbol": "SATINU"
-  },
   "solana:xG664DgUrE1HKHmVD8pzaxZnfoWzDKsw98CMnw7pump": {
    "count": 1,
    "first_mcap": 49257,
@@ -865,10 +856,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 04:55:51 UTC",
+ "last_run": "2026-12-14 05:05:51 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -76543,5 +76534,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12033
+ "runs": 12035
 }
