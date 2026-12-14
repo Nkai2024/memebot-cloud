@@ -883,11 +883,11 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 23:49:10 UTC",
+ "last_run": "2026-12-14 23:59:10 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -17493,21 +17493,23 @@
      "vol_m5": 48134.38
     },
     "id": "8904844a",
-    "last_mcap": 138350,
+    "last_mcap": 143084,
     "missing": 0,
-    "peak_mcap": 172341,
+    "peak_mcap": 178559,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.726362455015618,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "Hamsey",
     "tf": "minute",
     "token": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 109763,
     "units": 7.197500908962744e-05,
-    "units_left": 7.197500908962744e-05
+    "units_left": 2.1592502726888235e-05
    },
    "ad436974": {
     "chain": "solana",
@@ -17547,21 +17549,23 @@
      "vol_m5": 57258.64
     },
     "id": "ad436974",
-    "last_mcap": 210670,
+    "last_mcap": 197335,
     "missing": 0,
-    "peak_mcap": 210670,
+    "peak_mcap": 236876,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.608646512423508,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "HAMX",
     "tf": "minute",
     "token": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 160260,
     "units": 5.352344271612159e-05,
-    "units_left": 5.352344271612159e-05
+    "units_left": 1.605703281483648e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -77440,5 +77444,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12260
+ "runs": 12262
 }
