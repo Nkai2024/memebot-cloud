@@ -865,10 +865,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 05:15:58 UTC",
+ "last_run": "2026-12-14 05:30:51 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -16665,12 +16665,10 @@
     "trough_mcap": 66732,
     "units": 5.772332081669572e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-13",
-  "positions": {
-   "ca0ffff7": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797225807.4424179,
     "created_ts": 1797225340.8084774,
     "entry_mcap": 108270,
     "entry_ts": 1797225340.8084774,
@@ -16707,23 +16705,28 @@
      "vol_m5": 39234.94
     },
     "id": "ca0ffff7",
-    "last_mcap": 75052,
+    "last_mcap": 49880,
     "missing": 0,
     "peak_mcap": 108270,
+    "pnl": -5.665272744065762,
+    "pnl_pct": -56.652727440657614,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.334727255934238,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ELON",
     "tf": "minute",
     "token": "AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7",
     "tp_done": [],
-    "trough_mcap": 62520,
+    "trough_mcap": 49880,
     "units": 8.959083772051352e-05,
-    "units_left": 8.959083772051352e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-13",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -76599,5 +76602,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12037
+ "runs": 12040
 }
