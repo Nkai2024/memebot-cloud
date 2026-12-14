@@ -874,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 22:19:10 UTC",
+ "last_run": "2026-12-14 22:29:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17424,21 +17424,23 @@
      "vol_m5": 161480.61
     },
     "id": "06a79cd7",
-    "last_mcap": 130160,
+    "last_mcap": 280711,
     "missing": 0,
-    "peak_mcap": 131778,
+    "peak_mcap": 364009,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 18.512729156628364,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "HAMX",
     "tf": "minute",
     "token": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 104612,
     "units": 7.490116135408944e-05,
-    "units_left": 7.490116135408944e-05
+    "units_left": 2.2470348406226836e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -77316,5 +77318,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12242
+ "runs": 12244
 }
