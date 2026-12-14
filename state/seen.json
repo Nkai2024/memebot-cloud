@@ -865,7 +865,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 04:35:51 UTC",
+ "last_run": "2026-12-14 04:45:51 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -76470,7 +76470,6 @@
   "bsc:0xd5a07faddbad6BE2D3e5aa26688368ce56e7c8eE": 1796785208.4149523,
   "bsc:0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935": 1796804973.9524856,
   "bsc:0xe540d14436B4E95e72EAbFe913c87e7a9f9818bc": 1796962517.4988685,
-  "bsc:0xeafEAA29B2d4ecbfAc69D9831419Bf34fa3fA5bc": 1796618647.665254,
   "solana:14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump": 1796699803.7683332,
   "solana:2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump": 1796925071.722638,
   "solana:2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump": 1797193322.381925,
@@ -76489,7 +76488,6 @@
   "solana:6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump": 1796954441.2614355,
   "solana:6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump": 1796748900.5761073,
   "solana:6sNQYZ5uRC6kf6vBwgH5aUadHL6NA4PYRNe46ftcpump": 1797002043.3683226,
-  "solana:6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump": 1796618635.456277,
   "solana:7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump": 1797151357.9476829,
   "solana:7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump": 1796773221.5583298,
   "solana:7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH": 1796864275.2227237,
@@ -76545,5 +76543,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12029
+ "runs": 12031
 }
