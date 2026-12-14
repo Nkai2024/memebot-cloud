@@ -252,15 +252,6 @@
    "profile": "survivor",
    "symbol": "LDR"
   },
-  "solana:6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump": {
-   "count": 1,
-   "first_mcap": 280184,
-   "first_ts": 1796669836.379956,
-   "last_mcap": 280184,
-   "last_ts": 1796669836.379956,
-   "profile": "migrated",
-   "symbol": "SOLCAT"
-  },
   "solana:6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump": {
    "count": 1,
    "first_mcap": 174758,
@@ -892,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 18:49:44 UTC",
+ "last_run": "2026-12-14 18:59:44 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17086,9 +17077,9 @@
      "vol_m5": 16823.99
     },
     "id": "4462da6c",
-    "last_mcap": 199740,
+    "last_mcap": 206113,
     "missing": 0,
-    "peak_mcap": 199740,
+    "peak_mcap": 206113,
     "profile": "migrated",
     "realized": 8.686894649714581,
     "size": 10,
@@ -17142,7 +17133,7 @@
      "vol_m5": 11026.3
     },
     "id": "9f727d9f",
-    "last_mcap": 145315,
+    "last_mcap": 111105,
     "missing": 0,
     "peak_mcap": 163277,
     "profile": "migrated",
@@ -17154,7 +17145,7 @@
     "tf": "minute",
     "token": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
     "tp_done": [],
-    "trough_mcap": 110086,
+    "trough_mcap": 105541,
     "units": 6.6946415261022e-05,
     "units_left": 6.6946415261022e-05
    },
@@ -17196,7 +17187,7 @@
      "vol_m5": 44737.87
     },
     "id": "c56d9a55",
-    "last_mcap": 116744,
+    "last_mcap": 109907,
     "missing": 0,
     "peak_mcap": 158188,
     "profile": "migrated",
@@ -17208,7 +17199,7 @@
     "tf": "minute",
     "token": "S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump",
     "tp_done": [],
-    "trough_mcap": 108133,
+    "trough_mcap": 93857,
     "units": 7.40028685648021e-05,
     "units_left": 7.40028685648021e-05
    }
@@ -77091,5 +77082,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12200
+ "runs": 12202
 }
