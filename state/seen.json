@@ -874,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 00:31:34 UTC",
+ "last_run": "2026-12-14 00:41:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -16558,12 +16558,10 @@
     "trough_mcap": 1129,
     "units": 0.00011749315632646139,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-13",
-  "positions": {
-   "14810335": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797208990.5475342,
     "created_ts": 1797207084.043772,
     "entry_mcap": 314421,
     "entry_ts": 1797207084.043772,
@@ -16600,23 +16598,28 @@
      "vol_m5": 73439.95
     },
     "id": "14810335",
-    "last_mcap": 347055,
+    "last_mcap": 125697,
     "missing": 0,
     "peak_mcap": 364880,
+    "pnl": -6.238536634003454,
+    "pnl_pct": -62.385366340034544,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.7614633659965455,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BitDog",
     "tf": "minute",
     "token": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
     "tp_done": [],
-    "trough_mcap": 165965,
+    "trough_mcap": 125697,
     "units": 3.085035668737139e-05,
-    "units_left": 3.085035668737139e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-13",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -76466,7 +76469,6 @@
   "solana:DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump": 1796671939.4799685,
   "solana:DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump": 1796956542.4903347,
   "solana:Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump": 1797145957.8961833,
-  "solana:DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump": 1796603971.8725538,
   "solana:DzwmSF4KrbPD22VFRFMpaqRMk4H3yBraN5AQMnaupump": 1797021000.9288814,
   "solana:E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump": 1796662666.8739076,
   "solana:ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump": 1796926872.9106667,
@@ -76493,5 +76495,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11980
+ "runs": 11982
 }
