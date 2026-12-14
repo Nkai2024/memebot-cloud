@@ -865,11 +865,11 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 02:51:34 UTC",
+ "last_run": "2026-12-14 03:06:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
-  "rejected_safety": 0
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -76479,6 +76479,7 @@
   "solana:3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump": 1797214584.274722,
   "solana:3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump": 1796671936.6887276,
   "solana:3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump": 1796777721.579311,
+  "solana:3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump": 1797217583.1036355,
   "solana:3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump": 1797118125.989299,
   "solana:3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump": 1796966705.417404,
   "solana:5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump": 1796692003.636348,
@@ -76544,5 +76545,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12008
+ "runs": 12011
 }
