@@ -883,10 +883,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 21:44:10 UTC",
+ "last_run": "2026-12-14 21:59:10 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -17331,12 +17331,10 @@
     "trough_mcap": 2920,
     "units": 0.0001684378690004862,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-14",
-  "positions": {
-   "694d160d": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797285106.4963846,
     "created_ts": 1797281340.4176946,
     "entry_mcap": 138344,
     "entry_ts": 1797281340.4176946,
@@ -17373,13 +17371,16 @@
      "vol_m5": 2341.35
     },
     "id": "694d160d",
-    "last_mcap": 148900,
+    "last_mcap": 138327,
     "missing": 0,
     "peak_mcap": 201452,
+    "pnl": 1.455993431590814,
+    "pnl_pct": 14.55993431590814,
     "profile": "survivor",
-    "realized": 8.633640290869135,
+    "realized": 11.455993431590814,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Vibed",
     "tf": "hour",
@@ -17387,11 +17388,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 138344,
+    "trough_mcap": 138327,
     "units": 7.01150754640606e-05,
-    "units_left": 2.103452263921818e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-14",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -77267,5 +77270,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12235
+ "runs": 12238
 }
