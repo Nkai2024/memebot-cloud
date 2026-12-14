@@ -874,10 +874,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 01:16:41 UTC",
+ "last_run": "2026-12-14 01:26:34 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -16616,12 +16616,10 @@
     "trough_mcap": 125697,
     "units": 3.085035668737139e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-13",
-  "positions": {
-   "0f989149": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797211390.5683436,
     "created_ts": 1797210984.1112325,
     "entry_mcap": 168043,
     "entry_ts": 1797210984.1112325,
@@ -16658,23 +16656,28 @@
      "vol_m5": 15670.82
     },
     "id": "0f989149",
-    "last_mcap": 168043,
+    "last_mcap": 66732,
     "missing": 0,
-    "peak_mcap": 168043,
+    "peak_mcap": 201248,
+    "pnl": -6.263567134602454,
+    "pnl_pct": -62.63567134602454,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.7364328653975467,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Snowloop",
     "tf": "minute",
     "token": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
     "tp_done": [],
-    "trough_mcap": 168043,
+    "trough_mcap": 66732,
     "units": 5.772332081669572e-05,
-    "units_left": 5.772332081669572e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-13",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -76550,5 +76553,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 11989
+ "runs": 11991
 }
