@@ -162,15 +162,6 @@
    "profile": "migrated",
    "symbol": "ABTC"
   },
-  "solana:4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump": {
-   "count": 1,
-   "first_mcap": 71116,
-   "first_ts": 1796674642.8539886,
-   "last_mcap": 71116,
-   "last_ts": 1796674642.8539886,
-   "profile": "migrated",
-   "symbol": "Pikku"
-  },
   "solana:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": {
    "count": 1,
    "first_mcap": 179931,
@@ -422,15 +413,6 @@
    "last_ts": 1797270574.3954015,
    "profile": "migrated",
    "symbol": "BitBalls"
-  },
-  "solana:8MLPKrzMWioowMy24b4LqUmDx1tSWiBv125fvCVMpump": {
-   "count": 1,
-   "first_mcap": 144769,
-   "first_ts": 1796674636.1447933,
-   "last_mcap": 144769,
-   "last_ts": 1796674636.1447933,
-   "profile": "migrated",
-   "symbol": "Capi"
   },
   "solana:8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": {
    "count": 1,
@@ -883,10 +865,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 20:09:10 UTC",
+ "last_run": "2026-12-14 20:19:10 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -17093,6 +17075,66 @@
     "trough_mcap": 1246,
     "units": 7.40028685648021e-05,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1797278986.458199,
+    "created_ts": 1797273579.9540088,
+    "entry_mcap": 144892,
+    "entry_ts": 1797273579.9540088,
+    "features": {
+     "age_min": 25.374587674935658,
+     "boosts": 0,
+     "buys_h1": 2526,
+     "buys_h24": 2526,
+     "buys_m5": 932,
+     "change_h1": 425,
+     "change_h24": 425,
+     "change_h6": 425,
+     "change_m5": 61.35,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.7722730191360794,
+     "insiders": 0,
+     "liquidity": 23503.52,
+     "lp_locked_pct": 100,
+     "mcap": 144892,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.08941330975184891,
+     "score": 76,
+     "sells_h1": 872,
+     "sells_h24": 872,
+     "sells_m5": 26,
+     "top1": 0.4349420720271534,
+     "top10": 4.201970687932054,
+     "top5": 2.1506000806291428,
+     "txns_h24": 3398,
+     "vol_h1": 142952.46,
+     "vol_h24": 142952.46,
+     "vol_m5": 11026.3
+    },
+    "id": "9f727d9f",
+    "last_mcap": 144149,
+    "missing": 0,
+    "peak_mcap": 248801,
+    "pnl": 1.7622695269580095,
+    "pnl_pct": 17.622695269580092,
+    "profile": "migrated",
+    "realized": 11.76226952695801,
+    "reason": "moon bag stopped at entry",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "Hamunigiri",
+    "tf": "minute",
+    "token": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 90664,
+    "units": 6.6946415261022e-05,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-14",
@@ -17135,7 +17177,7 @@
      "vol_m5": 16823.99
     },
     "id": "4462da6c",
-    "last_mcap": 212116,
+    "last_mcap": 143797,
     "missing": 0,
     "peak_mcap": 248642,
     "profile": "migrated",
@@ -17152,62 +17194,6 @@
     "trough_mcap": 112154,
     "units": 7.191044554822448e-05,
     "units_left": 2.1573133664467344e-05
-   },
-   "9f727d9f": {
-    "chain": "solana",
-    "created_ts": 1797273579.9540088,
-    "entry_mcap": 144892,
-    "entry_ts": 1797273579.9540088,
-    "features": {
-     "age_min": 25.374587674935658,
-     "boosts": 0,
-     "buys_h1": 2526,
-     "buys_h24": 2526,
-     "buys_m5": 932,
-     "change_h1": 425,
-     "change_h24": 425,
-     "change_h6": 425,
-     "change_m5": 61.35,
-     "creator_pct": 0.0,
-     "dex": "pumpswap",
-     "first_candle_share": 0.7722730191360794,
-     "insiders": 0,
-     "liquidity": 23503.52,
-     "lp_locked_pct": 100,
-     "mcap": 144892,
-     "n_socials": 3,
-     "n_warn": 0,
-     "retracement_now": 0.08941330975184891,
-     "score": 76,
-     "sells_h1": 872,
-     "sells_h24": 872,
-     "sells_m5": 26,
-     "top1": 0.4349420720271534,
-     "top10": 4.201970687932054,
-     "top5": 2.1506000806291428,
-     "txns_h24": 3398,
-     "vol_h1": 142952.46,
-     "vol_h24": 142952.46,
-     "vol_m5": 11026.3
-    },
-    "id": "9f727d9f",
-    "last_mcap": 178639,
-    "missing": 0,
-    "peak_mcap": 248801,
-    "profile": "migrated",
-    "realized": 8.954044212240841,
-    "size": 10,
-    "status": "open",
-    "strategy": "INSTANT",
-    "symbol": "Hamunigiri",
-    "tf": "minute",
-    "token": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
-    "tp_done": [
-     0
-    ],
-    "trough_mcap": 90664,
-    "units": 6.6946415261022e-05,
-    "units_left": 2.00839245783066e-05
    },
    "a5512151": {
     "chain": "solana",
@@ -17247,7 +17233,7 @@
      "vol_m5": 26624.37
     },
     "id": "a5512151",
-    "last_mcap": 162196,
+    "last_mcap": 140360,
     "missing": 0,
     "peak_mcap": 190218,
     "profile": "migrated",
@@ -77141,5 +77127,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12216
+ "runs": 12218
 }
