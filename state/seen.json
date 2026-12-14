@@ -874,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 23:24:10 UTC",
+ "last_run": "2026-12-14 23:34:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17382,12 +17382,10 @@
     "trough_mcap": 138327,
     "units": 7.01150754640606e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-14",
-  "positions": {
-   "06a79cd7": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797291166.53681,
     "created_ts": 1797286440.306832,
     "entry_mcap": 129504,
     "entry_ts": 1797286440.306832,
@@ -17424,13 +17422,16 @@
      "vol_m5": 161480.61
     },
     "id": "06a79cd7",
-    "last_mcap": 194951,
+    "last_mcap": 126726,
     "missing": 0,
     "peak_mcap": 426640,
+    "pnl": 11.27487920759204,
+    "pnl_pct": 112.74879207592039,
     "profile": "migrated",
-    "realized": 18.512729156628364,
+    "realized": 21.27487920759204,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "HAMX",
     "tf": "minute",
@@ -17440,8 +17441,11 @@
     ],
     "trough_mcap": 104612,
     "units": 7.490116135408944e-05,
-    "units_left": 2.2470348406226836e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-14",
+  "positions": {
    "8904844a": {
     "chain": "solana",
     "created_ts": 1797290040.1751766,
@@ -17480,7 +17484,7 @@
      "vol_m5": 48134.38
     },
     "id": "8904844a",
-    "last_mcap": 138692,
+    "last_mcap": 110680,
     "missing": 0,
     "peak_mcap": 172341,
     "profile": "migrated",
@@ -17492,7 +17496,7 @@
     "tf": "minute",
     "token": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
     "tp_done": [],
-    "trough_mcap": 126164,
+    "trough_mcap": 109763,
     "units": 7.197500908962744e-05,
     "units_left": 7.197500908962744e-05
    }
@@ -77372,5 +77376,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12255
+ "runs": 12257
 }
