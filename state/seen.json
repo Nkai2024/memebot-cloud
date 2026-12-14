@@ -865,9 +865,9 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 17:54:50 UTC",
+ "last_run": "2026-12-14 18:04:44 UTC",
  "last_summary": {
-  "alerts": 1,
+  "alerts": 0,
   "checked": 1,
   "rejected_safety": 0
  },
@@ -16959,12 +16959,10 @@
     "trough_mcap": 85297,
     "units": 5.1787192013026875e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-13",
-  "positions": {
-   "5896a6f6": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797271340.0263689,
     "created_ts": 1797270873.2875772,
     "entry_mcap": 76483,
     "entry_ts": 1797270873.2875772,
@@ -17001,23 +16999,28 @@
      "vol_m5": 23741.01
     },
     "id": "5896a6f6",
-    "last_mcap": 67655,
+    "last_mcap": 34534,
     "missing": 0,
     "peak_mcap": 76483,
+    "pnl": -5.751599623445734,
+    "pnl_pct": -57.51599623445733,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.248400376554266,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "LEECH",
     "tf": "minute",
     "token": "FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump",
     "tp_done": [],
-    "trough_mcap": 67655,
+    "trough_mcap": 34534,
     "units": 0.00012682556908071073,
-    "units_left": 0.00012682556908071073
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-13",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -76898,5 +76901,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12189
+ "runs": 12191
 }
