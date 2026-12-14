@@ -603,15 +603,6 @@
    "profile": "migrated",
    "symbol": "TRUMPMAS"
   },
-  "solana:DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump": {
-   "count": 1,
-   "first_mcap": 70140,
-   "first_ts": 1796671036.4952016,
-   "last_mcap": 70140,
-   "last_ts": 1796671036.4952016,
-   "profile": "migrated",
-   "symbol": "MIM"
-  },
   "solana:DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump": {
    "count": 1,
    "first_mcap": 71727,
@@ -883,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 19:09:44 UTC",
+ "last_run": "2026-12-14 19:19:44 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17135,9 +17126,9 @@
      "vol_m5": 16823.99
     },
     "id": "4462da6c",
-    "last_mcap": 153733,
+    "last_mcap": 232113,
     "missing": 0,
-    "peak_mcap": 209469,
+    "peak_mcap": 236268,
     "profile": "migrated",
     "realized": 8.686894649714581,
     "size": 10,
@@ -17191,7 +17182,7 @@
      "vol_m5": 11026.3
     },
     "id": "9f727d9f",
-    "last_mcap": 110319,
+    "last_mcap": 109657,
     "missing": 0,
     "peak_mcap": 163277,
     "profile": "migrated",
@@ -17203,7 +17194,7 @@
     "tf": "minute",
     "token": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
     "tp_done": [],
-    "trough_mcap": 105541,
+    "trough_mcap": 90664,
     "units": 6.6946415261022e-05,
     "units_left": 6.6946415261022e-05
    }
@@ -77086,5 +77077,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12204
+ "runs": 12206
 }
