@@ -486,15 +486,6 @@
    "profile": "migrated",
    "symbol": "TRUMPMAS"
   },
-  "solana:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": {
-   "count": 1,
-   "first_mcap": 569092,
-   "first_ts": 1796610236.4213305,
-   "last_mcap": 569092,
-   "last_ts": 1796610236.4213305,
-   "profile": "migrated",
-   "symbol": "PumpFrog"
-  },
   "solana:B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump": {
    "count": 1,
    "first_mcap": 209875,
@@ -874,10 +865,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 02:21:34 UTC",
+ "last_run": "2026-12-14 02:31:34 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -76520,7 +76511,6 @@
   "solana:BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump": 1796838826.4456322,
   "solana:BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH": 1797007443.1889155,
   "solana:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796766322.7342384,
-  "solana:BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump": 1796610236.6117187,
   "solana:CQn2xDp2LebjkEhfDgkhpSBXKPTeo3aeBdohQTynpump": 1796702506.8495383,
   "solana:CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump": 1796692303.4488556,
   "solana:CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump": 1797203784.2090714,
@@ -76554,5 +76544,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12002
+ "runs": 12004
 }
