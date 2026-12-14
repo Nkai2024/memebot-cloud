@@ -720,15 +720,6 @@
    "profile": "migrated",
    "symbol": "MOONDOG"
   },
-  "solana:GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump": {
-   "count": 1,
-   "first_mcap": 64090,
-   "first_ts": 1796634498.2524745,
-   "last_mcap": 64090,
-   "last_ts": 1796634498.2524745,
-   "profile": "migrated",
-   "symbol": "DOOM"
-  },
   "solana:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": {
    "count": 1,
    "first_mcap": 255480,
@@ -865,7 +856,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 08:55:51 UTC",
+ "last_run": "2026-12-14 09:10:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -76604,5 +76595,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12081
+ "runs": 12084
 }
