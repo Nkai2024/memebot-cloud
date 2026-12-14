@@ -747,15 +747,6 @@
    "profile": "migrated",
    "symbol": "URANUS"
   },
-  "solana:H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump": {
-   "count": 1,
-   "first_mcap": 91095,
-   "first_ts": 1796685404.4253607,
-   "last_mcap": 91095,
-   "last_ts": 1796685404.4253607,
-   "profile": "migrated",
-   "symbol": "PJ.2.1"
-  },
   "solana:H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump": {
    "count": 1,
    "first_mcap": 58188,
@@ -883,10 +874,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 23:14:17 UTC",
+ "last_run": "2026-12-14 23:24:10 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -17433,7 +17424,7 @@
      "vol_m5": 161480.61
     },
     "id": "06a79cd7",
-    "last_mcap": 257387,
+    "last_mcap": 194951,
     "missing": 0,
     "peak_mcap": 426640,
     "profile": "migrated",
@@ -17489,9 +17480,9 @@
      "vol_m5": 48134.38
     },
     "id": "8904844a",
-    "last_mcap": 140578,
+    "last_mcap": 138692,
     "missing": 0,
-    "peak_mcap": 140578,
+    "peak_mcap": 172341,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -17501,7 +17492,7 @@
     "tf": "minute",
     "token": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
     "tp_done": [],
-    "trough_mcap": 134769,
+    "trough_mcap": 126164,
     "units": 7.197500908962744e-05,
     "units_left": 7.197500908962744e-05
    }
@@ -77381,5 +77372,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12253
+ "runs": 12255
 }
