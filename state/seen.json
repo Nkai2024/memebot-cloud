@@ -9,15 +9,6 @@
    "profile": "migrated",
    "symbol": "\u30d1\u30f3\u30c1"
   },
-  "solana:26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump": {
-   "count": 1,
-   "first_mcap": 57193,
-   "first_ts": 1796739634.4965594,
-   "last_mcap": 57193,
-   "last_ts": 1796739634.4965594,
-   "profile": "migrated",
-   "symbol": "Shitcoin"
-  },
   "solana:2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump": {
    "count": 1,
    "first_mcap": 57200,
@@ -874,7 +865,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 14:12:35 UTC",
+ "last_run": "2026-12-15 14:27:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17778,7 +17769,7 @@
      "vol_m5": 35849.66
     },
     "id": "542f4258",
-    "last_mcap": 530709,
+    "last_mcap": 477678,
     "missing": 0,
     "peak_mcap": 618018,
     "profile": "migrated",
@@ -17834,9 +17825,9 @@
      "vol_m5": 7753.03
     },
     "id": "f24e0a92",
-    "last_mcap": 448726,
+    "last_mcap": 502210,
     "missing": 0,
-    "peak_mcap": 478272,
+    "peak_mcap": 505831,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -77723,5 +77714,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12433
+ "runs": 12436
 }
