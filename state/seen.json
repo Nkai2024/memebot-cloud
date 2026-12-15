@@ -819,15 +819,6 @@
    "profile": "survivor",
    "symbol": "FAKEBEAR"
   },
-  "solana:e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump": {
-   "count": 1,
-   "first_mcap": 65973,
-   "first_ts": 1796698604.2076674,
-   "last_mcap": 65973,
-   "last_ts": 1796698604.2076674,
-   "profile": "migrated",
-   "symbol": "MEMELESS"
-  },
   "solana:jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump": {
    "count": 1,
    "first_mcap": 71391,
@@ -874,7 +865,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 02:53:34 UTC",
+ "last_run": "2026-12-15 03:03:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -77557,5 +77548,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12297
+ "runs": 12299
 }
