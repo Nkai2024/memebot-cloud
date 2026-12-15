@@ -756,15 +756,6 @@
    "profile": "migrated",
    "symbol": "URANUS"
   },
-  "solana:H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump": {
-   "count": 1,
-   "first_mcap": 58188,
-   "first_ts": 1796720769.1139798,
-   "last_mcap": 58188,
-   "last_ts": 1796720769.1139798,
-   "profile": "migrated",
-   "symbol": "WAJ"
-  },
   "solana:HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump": {
    "count": 1,
    "first_mcap": 78855,
@@ -883,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 08:58:05 UTC",
+ "last_run": "2026-12-15 09:08:05 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17787,7 +17778,7 @@
      "vol_m5": 35849.66
     },
     "id": "542f4258",
-    "last_mcap": 535294,
+    "last_mcap": 549804,
     "missing": 0,
     "peak_mcap": 618018,
     "profile": "migrated",
@@ -77678,5 +77669,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12370
+ "runs": 12372
 }
