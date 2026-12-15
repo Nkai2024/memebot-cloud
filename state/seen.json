@@ -405,6 +405,15 @@
    "profile": "migrated",
    "symbol": "BitBalls"
   },
+  "solana:8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump": {
+   "count": 1,
+   "first_mcap": 193940,
+   "first_ts": 1797300203.5957108,
+   "last_mcap": 193940,
+   "last_ts": 1797300203.5957108,
+   "profile": "migrated",
+   "symbol": "XDOGE"
+  },
   "solana:8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": {
    "count": 1,
    "first_mcap": 176585,
@@ -874,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 01:58:34 UTC",
+ "last_run": "2026-12-15 02:08:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17564,6 +17573,60 @@
   ],
   "last_summary_day": "2026-12-14",
   "positions": {
+   "25bb83e1": {
+    "chain": "solana",
+    "created_ts": 1797300203.5957272,
+    "entry_mcap": 193940,
+    "entry_ts": 1797300203.5957272,
+    "features": {
+     "age_min": 12.304789733886718,
+     "boosts": 0,
+     "buys_h1": 2934,
+     "buys_h24": 2934,
+     "buys_m5": 1578,
+     "change_h1": 288,
+     "change_h24": 288,
+     "change_h6": 288,
+     "change_m5": 39.92,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.47572801890445676,
+     "insiders": 0,
+     "liquidity": 27333.12,
+     "lp_locked_pct": 100,
+     "mcap": 193940,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.02025075513955551,
+     "score": 80,
+     "sells_h1": 1159,
+     "sells_h24": 1159,
+     "sells_m5": 486,
+     "top1": 1.7071284076163176,
+     "top10": 16.39326646893003,
+     "top5": 8.30765190602228,
+     "txns_h24": 4093,
+     "vol_h1": 251677.03,
+     "vol_h24": 251677.03,
+     "vol_m5": 53833.54
+    },
+    "id": "25bb83e1",
+    "last_mcap": 158666,
+    "missing": 0,
+    "peak_mcap": 232551,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "XDOGE",
+    "tf": "minute",
+    "token": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
+    "tp_done": [],
+    "trough_mcap": 158666,
+    "units": 5.00154687016603e-05,
+    "units_left": 5.00154687016603e-05
+   },
    "ad436974": {
     "chain": "solana",
     "created_ts": 1797291539.900519,
@@ -17602,7 +17665,7 @@
      "vol_m5": 57258.64
     },
     "id": "ad436974",
-    "last_mcap": 229651,
+    "last_mcap": 216094,
     "missing": 0,
     "peak_mcap": 271952,
     "profile": "migrated",
@@ -77495,5 +77558,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12286
+ "runs": 12288
 }
