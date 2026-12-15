@@ -72,6 +72,15 @@
    "profile": "migrated",
    "symbol": "PULSE"
   },
+  "solana:3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S": {
+   "count": 1,
+   "first_mcap": 75611,
+   "first_ts": 1797296940.6430743,
+   "last_mcap": 75611,
+   "last_ts": 1797296940.6430743,
+   "profile": "migrated",
+   "symbol": "BERD"
+  },
   "solana:3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump": {
    "count": 1,
    "first_mcap": 301152,
@@ -874,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 01:04:10 UTC",
+ "last_run": "2026-12-15 01:14:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17506,6 +17515,60 @@
   ],
   "last_summary_day": "2026-12-14",
   "positions": {
+   "a9299649": {
+    "chain": "solana",
+    "created_ts": 1797296940.6430907,
+    "entry_mcap": 75611,
+    "entry_ts": 1797296940.6430907,
+    "features": {
+     "age_min": 12.640181132157643,
+     "boosts": 0,
+     "buys_h1": 2425,
+     "buys_h24": 2425,
+     "buys_m5": 790,
+     "change_h1": 242,
+     "change_h24": 242,
+     "change_h6": 242,
+     "change_m5": -3.63,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.1798243526289028,
+     "insiders": 0,
+     "liquidity": 17626.34,
+     "lp_locked_pct": 100,
+     "mcap": 75611,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2808934216311039,
+     "score": 84,
+     "sells_h1": 1534,
+     "sells_h24": 1534,
+     "sells_m5": 612,
+     "top1": 2.657594742093,
+     "top10": 20.1204730872242,
+     "top5": 11.6275550897733,
+     "txns_h24": 3959,
+     "vol_h1": 128150.28,
+     "vol_h24": 128150.28,
+     "vol_m5": 45012.55
+    },
+    "id": "a9299649",
+    "last_mcap": 72261,
+    "missing": 0,
+    "peak_mcap": 84399,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "BERD",
+    "tf": "minute",
+    "token": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+    "tp_done": [],
+    "trough_mcap": 53001,
+    "units": 0.00012828821203264074,
+    "units_left": 0.00012828821203264074
+   },
    "ad436974": {
     "chain": "solana",
     "created_ts": 1797291539.900519,
@@ -17544,9 +17607,9 @@
      "vol_m5": 57258.64
     },
     "id": "ad436974",
-    "last_mcap": 228910,
+    "last_mcap": 263698,
     "missing": 0,
-    "peak_mcap": 258692,
+    "peak_mcap": 263698,
     "profile": "migrated",
     "realized": 8.608646512423508,
     "size": 10,
@@ -77376,7 +77439,6 @@
   "solana:3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump": 1797118125.989299,
   "solana:3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump": 1796966705.417404,
   "solana:4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump": 1797225039.8180685,
-  "solana:5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump": 1796692003.636348,
   "solana:5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump": 1796943941.1895034,
   "solana:5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump": 1797023966.3928664,
   "solana:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797271772.5823128,
@@ -77408,7 +77470,6 @@
   "solana:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796766322.7342384,
   "solana:BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797232839.8674636,
   "solana:CQn2xDp2LebjkEhfDgkhpSBXKPTeo3aeBdohQTynpump": 1796702506.8495383,
-  "solana:CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump": 1796692303.4488556,
   "solana:CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump": 1797203784.2090714,
   "solana:DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump": 1796753701.8617914,
   "solana:DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump": 1796956542.4903347,
@@ -77439,5 +77500,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12275
+ "runs": 12277
 }
