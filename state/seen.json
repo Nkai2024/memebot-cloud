@@ -135,15 +135,6 @@
    "profile": "survivor",
    "symbol": "Vibed"
   },
-  "solana:3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump": {
-   "count": 1,
-   "first_mcap": 65888,
-   "first_ts": 1796691405.080538,
-   "last_mcap": 65888,
-   "last_ts": 1796691405.080538,
-   "profile": "migrated",
-   "symbol": "Solvex"
-  },
   "solana:3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump": {
    "count": 1,
    "first_mcap": 220962,
@@ -883,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 00:54:10 UTC",
+ "last_run": "2026-12-15 01:04:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17553,9 +17544,9 @@
      "vol_m5": 57258.64
     },
     "id": "ad436974",
-    "last_mcap": 222285,
+    "last_mcap": 228910,
     "missing": 0,
-    "peak_mcap": 245578,
+    "peak_mcap": 258692,
     "profile": "migrated",
     "realized": 8.608646512423508,
     "size": 10,
@@ -77448,5 +77439,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12273
+ "runs": 12275
 }
