@@ -874,10 +874,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 17:22:35 UTC",
+ "last_run": "2026-12-15 17:32:35 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -17898,7 +17898,7 @@
      "vol_m5": 80.16
     },
     "id": "a2a5a442",
-    "last_mcap": 285212,
+    "last_mcap": 329555,
     "missing": 0,
     "peak_mcap": 334761,
     "profile": "survivor",
@@ -77788,5 +77788,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12471
+ "runs": 12473
 }
