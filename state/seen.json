@@ -81,15 +81,6 @@
    "profile": "migrated",
    "symbol": "BERD"
   },
-  "solana:3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump": {
-   "count": 1,
-   "first_mcap": 301152,
-   "first_ts": 1796697104.6237829,
-   "last_mcap": 301152,
-   "last_ts": 1796697104.6237829,
-   "profile": "migrated",
-   "symbol": "GRINDOOR"
-  },
   "solana:3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump": {
    "count": 1,
    "first_mcap": 141929,
@@ -883,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 02:18:34 UTC",
+ "last_run": "2026-12-15 02:33:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17569,12 +17560,10 @@
     "trough_mcap": 29285,
     "units": 0.00012828821203264074,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-14",
-  "positions": {
-   "25bb83e1": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797301570.2037914,
     "created_ts": 1797300203.5957272,
     "entry_mcap": 193940,
     "entry_ts": 1797300203.5957272,
@@ -17611,22 +17600,28 @@
      "vol_m5": 53833.54
     },
     "id": "25bb83e1",
-    "last_mcap": 127651,
+    "last_mcap": 1217,
     "missing": 0,
     "peak_mcap": 232551,
+    "pnl": -9.940957239352377,
+    "pnl_pct": -99.40957239352377,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.05904276064762297,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "XDOGE",
     "tf": "minute",
     "token": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
     "tp_done": [],
-    "trough_mcap": 112059,
+    "trough_mcap": 1217,
     "units": 5.00154687016603e-05,
-    "units_left": 5.00154687016603e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-14",
+  "positions": {
    "ad436974": {
     "chain": "solana",
     "created_ts": 1797291539.900519,
@@ -17665,7 +17660,7 @@
      "vol_m5": 57258.64
     },
     "id": "ad436974",
-    "last_mcap": 205560,
+    "last_mcap": 216222,
     "missing": 0,
     "peak_mcap": 271952,
     "profile": "migrated",
@@ -77558,5 +77553,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12290
+ "runs": 12293
 }
