@@ -883,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 21:02:04 UTC",
+ "last_run": "2026-12-15 21:12:04 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18041,12 +18041,10 @@
     "trough_mcap": 227562,
     "units": 2.8975896236419412e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-15",
-  "positions": {
-   "37258664": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797368980.0313165,
     "created_ts": 1797366413.43105,
     "entry_mcap": 289215,
     "entry_ts": 1797366413.43105,
@@ -18083,22 +18081,28 @@
      "vol_m5": 46288.25
     },
     "id": "37258664",
-    "last_mcap": 153933,
+    "last_mcap": 85226,
     "missing": 0,
     "peak_mcap": 341415,
+    "pnl": -7.227351852428125,
+    "pnl_pct": -72.27351852428126,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 2.772648147571875,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "2CATS",
     "tf": "minute",
     "token": "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump",
     "tp_done": [],
-    "trough_mcap": 146211,
+    "trough_mcap": 85226,
     "units": 3.3539062635063875e-05,
-    "units_left": 3.3539062635063875e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-15",
+  "positions": {
    "588ba2d3": {
     "chain": "solana",
     "created_ts": 1797365813.797805,
@@ -18137,7 +18141,7 @@
      "vol_m5": 29552.65
     },
     "id": "588ba2d3",
-    "last_mcap": 509584,
+    "last_mcap": 480602,
     "missing": 0,
     "peak_mcap": 583753,
     "profile": "survivor",
@@ -78026,5 +78030,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12515
+ "runs": 12517
 }
