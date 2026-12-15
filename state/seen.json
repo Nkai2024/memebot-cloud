@@ -883,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 01:14:10 UTC",
+ "last_run": "2026-12-15 01:24:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17511,12 +17511,10 @@
     "trough_mcap": 109763,
     "units": 7.197500908962744e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-14",
-  "positions": {
-   "a9299649": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797297586.580887,
     "created_ts": 1797296940.6430907,
     "entry_mcap": 75611,
     "entry_ts": 1797296940.6430907,
@@ -17553,22 +17551,28 @@
      "vol_m5": 45012.55
     },
     "id": "a9299649",
-    "last_mcap": 72261,
+    "last_mcap": 29285,
     "missing": 0,
     "peak_mcap": 84399,
+    "pnl": -6.355787319305392,
+    "pnl_pct": -63.55787319305393,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.6442126806946074,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BERD",
     "tf": "minute",
     "token": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
     "tp_done": [],
-    "trough_mcap": 53001,
+    "trough_mcap": 29285,
     "units": 0.00012828821203264074,
-    "units_left": 0.00012828821203264074
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-14",
+  "positions": {
    "ad436974": {
     "chain": "solana",
     "created_ts": 1797291539.900519,
@@ -17607,9 +17611,9 @@
      "vol_m5": 57258.64
     },
     "id": "ad436974",
-    "last_mcap": 263698,
+    "last_mcap": 261536,
     "missing": 0,
-    "peak_mcap": 263698,
+    "peak_mcap": 271952,
     "profile": "migrated",
     "realized": 8.608646512423508,
     "size": 10,
@@ -77500,5 +77504,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12277
+ "runs": 12279
 }
