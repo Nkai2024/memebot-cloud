@@ -865,11 +865,11 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 16:02:35 UTC",
+ "last_run": "2026-12-15 16:17:35 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -17787,12 +17787,10 @@
     "trough_mcap": 355967,
     "units": 2.335936578117813e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-14",
-  "positions": {
-   "542f4258": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797350831.0577111,
     "created_ts": 1797307403.5246797,
     "entry_mcap": 282569,
     "entry_ts": 1797307403.5246797,
@@ -17829,13 +17827,16 @@
      "vol_m5": 35849.66
     },
     "id": "542f4258",
-    "last_mcap": 332572,
+    "last_mcap": 258097,
     "missing": 0,
     "peak_mcap": 618018,
+    "pnl": 1.9282447741967434,
+    "pnl_pct": 19.282447741967434,
     "profile": "migrated",
-    "realized": 9.35000582406421,
+    "realized": 11.928244774196743,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BASILISK",
     "tf": "minute",
@@ -17843,11 +17844,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 282569,
+    "trough_mcap": 258097,
     "units": 3.432789867253662e-05,
-    "units_left": 1.0298369601760986e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-14",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -77722,5 +77725,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12455
+ "runs": 12458
 }
