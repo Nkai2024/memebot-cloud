@@ -666,15 +666,6 @@
    "profile": "migrated",
    "symbol": "Jo\u00e3o"
   },
-  "solana:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": {
-   "count": 1,
-   "first_mcap": 247487,
-   "first_ts": 1796769922.7183328,
-   "last_mcap": 247487,
-   "last_ts": 1796769922.7183328,
-   "profile": "migrated",
-   "symbol": "BITCAT"
-  },
   "solana:EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump": {
    "count": 1,
    "first_mcap": 73267,
@@ -892,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 22:42:04 UTC",
+ "last_run": "2026-12-15 22:52:04 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18210,21 +18201,23 @@
      "vol_m5": 42467.08
     },
     "id": "06ebb2c3",
-    "last_mcap": 114532,
+    "last_mcap": 201035,
     "missing": 0,
-    "peak_mcap": 155291,
+    "peak_mcap": 201035,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.400816634362108,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "BitBalls",
     "tf": "minute",
     "token": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 114532,
     "units": 6.886905649392603e-05,
-    "units_left": 6.886905649392603e-05
+    "units_left": 2.066071694817781e-05
    },
    "588ba2d3": {
     "chain": "solana",
@@ -18264,7 +18257,7 @@
      "vol_m5": 29552.65
     },
     "id": "588ba2d3",
-    "last_mcap": 364640,
+    "last_mcap": 369559,
     "missing": 0,
     "peak_mcap": 583753,
     "profile": "survivor",
@@ -18276,7 +18269,7 @@
     "tf": "hour",
     "token": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
     "tp_done": [],
-    "trough_mcap": 364640,
+    "trough_mcap": 357159,
     "units": 1.9562959452237135e-05,
     "units_left": 1.9562959452237135e-05
    },
@@ -18318,7 +18311,7 @@
      "vol_m5": 9250.27
     },
     "id": "6c109ff5",
-    "last_mcap": 145205,
+    "last_mcap": 140530,
     "missing": 0,
     "peak_mcap": 145205,
     "profile": "migrated",
@@ -78208,5 +78201,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12535
+ "runs": 12537
 }
