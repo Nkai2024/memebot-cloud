@@ -783,6 +783,15 @@
    "profile": "migrated",
    "symbol": "BAGWORKER"
   },
+  "solana:KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump": {
+   "count": 1,
+   "first_mcap": 415251,
+   "first_ts": 1797343344.4468646,
+   "last_mcap": 415251,
+   "last_ts": 1797343344.4468646,
+   "profile": "survivor",
+   "symbol": "UEI"
+  },
   "solana:QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW": {
    "count": 1,
    "first_mcap": 64397,
@@ -865,10 +874,10 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 13:52:35 UTC",
+ "last_run": "2026-12-15 14:02:41 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -17769,7 +17778,7 @@
      "vol_m5": 35849.66
     },
     "id": "542f4258",
-    "last_mcap": 471650,
+    "last_mcap": 473533,
     "missing": 0,
     "peak_mcap": 618018,
     "profile": "migrated",
@@ -17786,6 +17795,60 @@
     "trough_mcap": 282569,
     "units": 3.432789867253662e-05,
     "units_left": 1.0298369601760986e-05
+   },
+   "f24e0a92": {
+    "chain": "solana",
+    "created_ts": 1797343344.4468856,
+    "entry_mcap": 415251,
+    "entry_ts": 1797343344.4468856,
+    "features": {
+     "age_min": 4061.1181329488754,
+     "boosts": 0,
+     "buys_h1": 212,
+     "buys_h24": 1352,
+     "buys_m5": 144,
+     "change_h1": 5.16,
+     "change_h24": 105,
+     "change_h6": 43.31,
+     "change_m5": 6.45,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.11879273863245585,
+     "insiders": 0,
+     "liquidity": 42008.79,
+     "lp_locked_pct": 100,
+     "mcap": 415251,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.051313196817600694,
+     "score": 83,
+     "sells_h1": 121,
+     "sells_h24": 2712,
+     "sells_m5": 80,
+     "top1": 1.03339176790999,
+     "top10": 7.311909291385888,
+     "top5": 4.166086598886878,
+     "txns_h24": 4064,
+     "vol_h1": 12249.89,
+     "vol_h24": 185234.56,
+     "vol_m5": 7753.03
+    },
+    "id": "f24e0a92",
+    "last_mcap": 424899,
+    "missing": 0,
+    "peak_mcap": 445482,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "UEI",
+    "tf": "hour",
+    "token": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+    "tp_done": [],
+    "trough_mcap": 415251,
+    "units": 2.335936578117813e-05,
+    "units_left": 2.335936578117813e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -77660,5 +77723,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12429
+ "runs": 12431
 }
