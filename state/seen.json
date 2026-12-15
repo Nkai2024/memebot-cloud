@@ -874,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 03:38:34 UTC",
+ "last_run": "2026-12-15 03:48:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17678,12 +17678,10 @@
     "trough_mcap": 160260,
     "units": 5.352344271612159e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-14",
-  "positions": {
-   "968f1aba": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797306550.2340019,
     "created_ts": 1797305003.7795215,
     "entry_mcap": 180869,
     "entry_ts": 1797305003.7795215,
@@ -17720,23 +17718,28 @@
      "vol_m5": 6555.45
     },
     "id": "968f1aba",
-    "last_mcap": 154914,
+    "last_mcap": 126239,
     "missing": 0,
     "peak_mcap": 181143,
+    "pnl": -3.4329113833769203,
+    "pnl_pct": -34.3291138337692,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 6.56708861662308,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "WEIGHTS",
     "tf": "hour",
     "token": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
     "tp_done": [],
-    "trough_mcap": 153527,
+    "trough_mcap": 126239,
     "units": 5.362997528598046e-05,
-    "units_left": 5.362997528598046e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-14",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -77611,5 +77614,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12306
+ "runs": 12308
 }
