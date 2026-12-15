@@ -883,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-14 23:59:10 UTC",
+ "last_run": "2026-12-15 00:09:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17451,12 +17451,10 @@
     "trough_mcap": 104612,
     "units": 7.490116135408944e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-14",
-  "positions": {
-   "8904844a": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797292906.5482352,
     "created_ts": 1797290040.1751766,
     "entry_mcap": 134769,
     "entry_ts": 1797290040.1751766,
@@ -17493,13 +17491,16 @@
      "vol_m5": 48134.38
     },
     "id": "8904844a",
-    "last_mcap": 143084,
+    "last_mcap": 133593,
     "missing": 0,
     "peak_mcap": 178559,
+    "pnl": 1.5244314553050025,
+    "pnl_pct": 15.244314553050021,
     "profile": "migrated",
-    "realized": 8.726362455015618,
+    "realized": 11.524431455305002,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Hamsey",
     "tf": "minute",
@@ -17509,8 +17510,11 @@
     ],
     "trough_mcap": 109763,
     "units": 7.197500908962744e-05,
-    "units_left": 2.1592502726888235e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-14",
+  "positions": {
    "ad436974": {
     "chain": "solana",
     "created_ts": 1797291539.900519,
@@ -17549,7 +17553,7 @@
      "vol_m5": 57258.64
     },
     "id": "ad436974",
-    "last_mcap": 197335,
+    "last_mcap": 216972,
     "missing": 0,
     "peak_mcap": 236876,
     "profile": "migrated",
@@ -77444,5 +77448,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12262
+ "runs": 12264
 }
