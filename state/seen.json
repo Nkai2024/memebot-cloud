@@ -117,15 +117,6 @@
    "profile": "migrated",
    "symbol": "PEQE"
   },
-  "solana:3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": {
-   "count": 1,
-   "first_mcap": 229338,
-   "first_ts": 1796694704.6574106,
-   "last_mcap": 229338,
-   "last_ts": 1796694704.6574106,
-   "profile": "migrated",
-   "symbol": "ballhog"
-  },
   "solana:3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump": {
    "count": 1,
    "first_mcap": 279551,
@@ -883,7 +874,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-15 01:48:34 UTC",
+ "last_run": "2026-12-15 01:58:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -17611,7 +17602,7 @@
      "vol_m5": 57258.64
     },
     "id": "ad436974",
-    "last_mcap": 213287,
+    "last_mcap": 229651,
     "missing": 0,
     "peak_mcap": 271952,
     "profile": "migrated",
@@ -77504,5 +77495,5 @@
   "solana:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796755801.914361,
   "solana:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796772021.5300975
  },
- "runs": 12284
+ "runs": 12286
 }
