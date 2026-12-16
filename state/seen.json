@@ -883,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-16 01:46:30 UTC",
+ "last_run": "2026-12-16 01:56:30 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18321,11 +18321,11 @@
      "vol_m5": 42467.08
     },
     "id": "06ebb2c3",
-    "last_mcap": 210701,
+    "last_mcap": 1111126,
     "missing": 0,
-    "peak_mcap": 516745,
+    "peak_mcap": 1111126,
     "profile": "migrated",
-    "realized": 9.400816634362108,
+    "realized": 16.51668727590932,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
@@ -18333,11 +18333,12 @@
     "tf": "minute",
     "token": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
     "tp_done": [
-     0
+     0,
+     1
     ],
     "trough_mcap": 114532,
     "units": 6.886905649392603e-05,
-    "units_left": 2.066071694817781e-05
+    "units_left": 1.0330358474088905e-05
    },
    "588ba2d3": {
     "chain": "solana",
@@ -18377,7 +18378,7 @@
      "vol_m5": 29552.65
     },
     "id": "588ba2d3",
-    "last_mcap": 476688,
+    "last_mcap": 442895,
     "missing": 0,
     "peak_mcap": 583753,
     "profile": "survivor",
@@ -78262,5 +78263,5 @@
   "solana:QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump": 1797203183.0094802,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12572
+ "runs": 12574
 }
