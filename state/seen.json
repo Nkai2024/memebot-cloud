@@ -899,18 +899,9 @@
    "last_ts": 1797359214.0284047,
    "profile": "migrated",
    "symbol": "TWOX"
-  },
-  "solana:yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": {
-   "count": 1,
-   "first_mcap": 343022,
-   "first_ts": 1796821163.2470162,
-   "last_mcap": 343022,
-   "last_ts": 1796821163.2470162,
-   "profile": "survivor",
-   "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-16 12:55:13 UTC",
+ "last_run": "2026-12-16 13:05:13 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18644,7 +18635,7 @@
      "vol_m5": 4572.05
     },
     "id": "68204147",
-    "last_mcap": 496144,
+    "last_mcap": 490093,
     "missing": 0,
     "peak_mcap": 553187,
     "profile": "survivor",
@@ -78530,5 +78521,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12706
+ "runs": 12708
 }
