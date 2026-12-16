@@ -9,15 +9,6 @@
    "profile": "migrated",
    "symbol": "\u30d1\u30f3\u30c1"
   },
-  "solana:2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump": {
-   "count": 1,
-   "first_mcap": 57200,
-   "first_ts": 1796835827.6319995,
-   "last_mcap": 57200,
-   "last_ts": 1796835827.6319995,
-   "profile": "migrated",
-   "symbol": "Patchup"
-  },
   "solana:318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump": {
    "count": 1,
    "first_mcap": 82558,
@@ -892,7 +883,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 16:59:40 UTC",
+ "last_run": "2026-12-16 17:09:40 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -78515,5 +78506,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12755
+ "runs": 12757
 }
