@@ -901,10 +901,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 20:14:40 UTC",
+ "last_run": "2026-12-16 20:24:40 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -18713,12 +18713,10 @@
     "trough_mcap": 163623,
     "units": 5.741819387223563e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-16",
-  "positions": {
-   "621fa575": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797452836.4230833,
     "created_ts": 1797451770.192708,
     "entry_mcap": 174851,
     "entry_ts": 1797451770.192708,
@@ -18755,13 +18753,16 @@
      "vol_m5": 48949.04
     },
     "id": "621fa575",
-    "last_mcap": 245156,
+    "last_mcap": 173350,
     "missing": 0,
     "peak_mcap": 245156,
+    "pnl": 1.5600621386208822,
+    "pnl_pct": 15.600621386208813,
     "profile": "migrated",
-    "realized": 8.761593471012462,
+    "realized": 11.560062138620882,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "PocketBrok",
     "tf": "minute",
@@ -18769,10 +18770,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 174851,
+    "trough_mcap": 173350,
     "units": 5.547580511406855e-05,
-    "units_left": 1.6642741534220564e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-16",
+  "positions": {
    "d91285fc": {
     "chain": "solana",
     "created_ts": 1797450870.139011,
@@ -18811,9 +18815,9 @@
      "vol_m5": 36025.55
     },
     "id": "d91285fc",
-    "last_mcap": 171261,
+    "last_mcap": 185090,
     "missing": 0,
-    "peak_mcap": 193159,
+    "peak_mcap": 211282,
     "profile": "migrated",
     "realized": 9.116799889505087,
     "size": 10,
@@ -78662,6 +78666,7 @@
   "solana:8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump": 1797025766.4112396,
   "solana:9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump": 1797379279.082977,
   "solana:9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump": 1797058175.4244764,
+  "solana:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797452368.9443583,
   "solana:9ZE8uWVPFPgSeVurGsp9HYUyQxBZn6FQc7Y3iXtNpump": 1797016743.23608,
   "solana:A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump": 1797448768.9448516,
   "solana:AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump": 1797131593.8228402,
@@ -78695,5 +78700,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12794
+ "runs": 12796
 }
