@@ -684,6 +684,15 @@
    "profile": "migrated",
    "symbol": "PocketBrok"
   },
+  "solana:Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump": {
+   "count": 1,
+   "first_mcap": 109794,
+   "first_ts": 1797462237.1123123,
+   "last_mcap": 109794,
+   "last_ts": 1797462237.1123123,
+   "profile": "migrated",
+   "symbol": "XingXing"
+  },
   "solana:EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump": {
    "count": 1,
    "first_mcap": 73267,
@@ -892,7 +901,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 22:59:07 UTC",
+ "last_run": "2026-12-16 23:09:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18943,6 +18952,64 @@
     ],
     "trough_mcap": 122707,
     "units": 6.303572240887439e-05,
+    "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1797462763.477747,
+    "created_ts": 1797462237.112331,
+    "entry_mcap": 109794,
+    "entry_ts": 1797462237.112331,
+    "features": {
+     "age_min": 10.959316579500834,
+     "boosts": 0,
+     "buys_h1": 5765,
+     "buys_h24": 5765,
+     "buys_m5": 1678,
+     "change_h1": 388,
+     "change_h24": 388,
+     "change_h6": 388,
+     "change_m5": 5.74,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.025675448920155417,
+     "insiders": 0,
+     "liquidity": 22540.95,
+     "lp_locked_pct": 100,
+     "mcap": 109794,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.23018451485479255,
+     "score": 80,
+     "sells_h1": 4947,
+     "sells_h24": 4947,
+     "sells_m5": 1294,
+     "top1": 2.6178998093944204,
+     "top10": 17.534375325196645,
+     "top5": 10.410310899672714,
+     "txns_h24": 10712,
+     "vol_h1": 372303.22,
+     "vol_h24": 372303.22,
+     "vol_m5": 86031.02
+    },
+    "id": "d66364c3",
+    "last_mcap": 16599,
+    "missing": 0,
+    "peak_mcap": 113574,
+    "pnl": -8.577517979124542,
+    "pnl_pct": -85.77517979124542,
+    "profile": "migrated",
+    "realized": 1.4224820208754576,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "XingXing",
+    "tf": "minute",
+    "token": "Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump",
+    "tp_done": [],
+    "trough_mcap": 16599,
+    "units": 8.834726852104851e-05,
     "units_left": 0.0
    }
   ],
@@ -78814,5 +78881,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12827
+ "runs": 12829
 }
