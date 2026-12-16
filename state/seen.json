@@ -720,6 +720,15 @@
    "profile": "migrated",
    "symbol": "FOOL"
   },
+  "solana:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": {
+   "count": 1,
+   "first_mcap": 511791,
+   "first_ts": 1797458337.131239,
+   "last_mcap": 511791,
+   "last_ts": 1797458337.131239,
+   "profile": "migrated",
+   "symbol": "BROKBTC"
+  },
   "solana:FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump": {
    "count": 1,
    "first_mcap": 260879,
@@ -892,7 +901,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 21:54:07 UTC",
+ "last_run": "2026-12-16 22:04:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18828,6 +18837,62 @@
   ],
   "last_summary_day": "2026-12-16",
   "positions": {
+   "808bb982": {
+    "chain": "solana",
+    "created_ts": 1797458337.1312575,
+    "entry_mcap": 511791,
+    "entry_ts": 1797458337.1312575,
+    "features": {
+     "age_min": 14.792385486761729,
+     "boosts": 100,
+     "buys_h1": 4378,
+     "buys_h24": 4378,
+     "buys_m5": 1417,
+     "change_h1": 584,
+     "change_h24": 584,
+     "change_h6": 584,
+     "change_m5": 24.74,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.4109585734751051,
+     "insiders": 0,
+     "liquidity": 44714.29,
+     "lp_locked_pct": 100,
+     "mcap": 511791,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.061741623297460656,
+     "score": 72,
+     "sells_h1": 1287,
+     "sells_h24": 1287,
+     "sells_m5": 608,
+     "top1": 2.244041913381204,
+     "top10": 22.02806185734581,
+     "top5": 11.101939364572083,
+     "txns_h24": 5665,
+     "vol_h1": 508582.87,
+     "vol_h24": 508582.87,
+     "vol_m5": 52353.88
+    },
+    "id": "808bb982",
+    "last_mcap": 513531,
+    "missing": 0,
+    "peak_mcap": 668751,
+    "profile": "migrated",
+    "realized": 8.606237138402197,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "BROKBTC",
+    "tf": "minute",
+    "token": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 278771,
+    "units": 1.895304919390923e-05,
+    "units_left": 5.68591475817277e-06
+   },
    "ce6285cc": {
     "chain": "solana",
     "created_ts": 1797457137.1987376,
@@ -18866,9 +18931,9 @@
      "vol_m5": 43857.64
     },
     "id": "ce6285cc",
-    "last_mcap": 124311,
+    "last_mcap": 159567,
     "missing": 0,
-    "peak_mcap": 163887,
+    "peak_mcap": 188018,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -78749,5 +78814,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12814
+ "runs": 12816
 }
