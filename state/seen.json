@@ -901,7 +901,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 20:34:40 UTC",
+ "last_run": "2026-12-16 20:49:40 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18773,12 +18773,10 @@
     "trough_mcap": 173350,
     "units": 5.547580511406855e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-16",
-  "positions": {
-   "d91285fc": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797453856.430624,
     "created_ts": 1797450870.139011,
     "entry_mcap": 95027,
     "entry_ts": 1797450870.139011,
@@ -18815,13 +18813,16 @@
      "vol_m5": 36025.55
     },
     "id": "d91285fc",
-    "last_mcap": 114693,
+    "last_mcap": 89761,
     "missing": 0,
     "peak_mcap": 211282,
+    "pnl": 1.783077628463488,
+    "pnl_pct": 17.830776284634876,
     "profile": "migrated",
-    "realized": 9.116799889505087,
+    "realized": 11.783077628463488,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BEANIE",
     "tf": "minute",
@@ -18829,11 +18830,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 95027,
+    "trough_mcap": 89761,
     "units": 0.00010207625201258589,
-    "units_left": 3.062287560377577e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-16",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -78700,5 +78703,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12798
+ "runs": 12801
 }
