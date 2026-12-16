@@ -910,7 +910,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-16 08:20:53 UTC",
+ "last_run": "2026-12-16 08:30:53 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 2,
@@ -18484,12 +18484,10 @@
     "trough_mcap": 42375,
     "units": 0.0001040437627373163,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-15",
-  "positions": {
-   "588ba2d3": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797409588.6650734,
     "created_ts": 1797365813.797805,
     "entry_mcap": 495835,
     "entry_ts": 1797365813.797805,
@@ -18526,22 +18524,28 @@
      "vol_m5": 29552.65
     },
     "id": "588ba2d3",
-    "last_mcap": 367641,
+    "last_mcap": 345061,
     "missing": 0,
     "peak_mcap": 583753,
+    "pnl": -3.4520980789980547,
+    "pnl_pct": -34.52098078998055,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 6.547901921001945,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "NOVA",
     "tf": "hour",
     "token": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
     "tp_done": [],
-    "trough_mcap": 357159,
+    "trough_mcap": 345061,
     "units": 1.9562959452237135e-05,
-    "units_left": 1.9562959452237135e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-15",
+  "positions": {
    "c7c8388b": {
     "chain": "solana",
     "created_ts": 1797403542.3118117,
@@ -18580,7 +18584,7 @@
      "vol_m5": 35882.92
     },
     "id": "c7c8388b",
-    "last_mcap": 131085,
+    "last_mcap": 115462,
     "missing": 0,
     "peak_mcap": 279772,
     "profile": "migrated",
@@ -78395,12 +78399,11 @@
   "bsc:0x7334CD1F7cac5d486c9FCad491B3fA183dcA7777": 1797134005.6789138,
   "bsc:0xD4DF8a0Ef60772d15e3277d2a9E8eB93320FaFa3": 1797127105.93033,
   "bsc:0xEb07E5468B38fBa7f59eD714378D51c0f5077777": 1796832838.42114,
-  "bsc:0xdCCb9b4BF0e847b36Dc3c082E6CfaF0e05999935": 1796804973.9524856,
   "bsc:0xe540d14436B4E95e72EAbFe913c87e7a9f9818bc": 1796962517.4988685,
   "solana:2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump": 1797241202.522476,
   "solana:2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump": 1796925071.722638,
   "solana:2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump": 1797354443.48647,
-  "solana:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797384979.063953,
+  "solana:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797409841.1464586,
   "solana:2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump": 1797193322.381925,
   "solana:2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump": 1797206483.0142627,
   "solana:3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump": 1797214584.274722,
@@ -78466,5 +78469,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12651
+ "runs": 12653
 }
