@@ -657,15 +657,6 @@
    "profile": "migrated",
    "symbol": "QWOJAK"
   },
-  "solana:DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump": {
-   "count": 1,
-   "first_mcap": 111567,
-   "first_ts": 1796845695.4200842,
-   "last_mcap": 111567,
-   "last_ts": 1796845695.4200842,
-   "profile": "migrated",
-   "symbol": "smol"
-  },
   "solana:DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump": {
    "count": 1,
    "first_mcap": 58773,
@@ -846,6 +837,15 @@
    "profile": "survivor",
    "symbol": "UNCLEMILO"
   },
+  "solana:jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": {
+   "count": 1,
+   "first_mcap": 95027,
+   "first_ts": 1797450870.1389928,
+   "last_mcap": 95027,
+   "last_ts": 1797450870.1389928,
+   "profile": "migrated",
+   "symbol": "BEANIE"
+  },
   "solana:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": {
    "count": 1,
    "first_mcap": 334761,
@@ -892,10 +892,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 19:44:40 UTC",
+ "last_run": "2026-12-16 19:54:47 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -18707,7 +18707,62 @@
    }
   ],
   "last_summary_day": "2026-12-16",
-  "positions": {},
+  "positions": {
+   "d91285fc": {
+    "chain": "solana",
+    "created_ts": 1797450870.139011,
+    "entry_mcap": 95027,
+    "entry_ts": 1797450870.139011,
+    "features": {
+     "age_min": 15.326237825552623,
+     "boosts": 0,
+     "buys_h1": 3564,
+     "buys_h24": 3564,
+     "buys_m5": 605,
+     "change_h1": 108,
+     "change_h24": 108,
+     "change_h6": 108,
+     "change_m5": 11.01,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.20704433324544833,
+     "insiders": 0,
+     "liquidity": 26193.78,
+     "lp_locked_pct": 100,
+     "mcap": 95027,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.27570997723231333,
+     "score": 79,
+     "sells_h1": 2639,
+     "sells_h24": 2639,
+     "sells_m5": 456,
+     "top1": 2.79004954666563,
+     "top10": 19.24260367194284,
+     "top5": 11.68774245615565,
+     "txns_h24": 6203,
+     "vol_h1": 230960.25,
+     "vol_h24": 230960.25,
+     "vol_m5": 36025.55
+    },
+    "id": "d91285fc",
+    "last_mcap": 95027,
+    "missing": 0,
+    "peak_mcap": 95027,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "BEANIE",
+    "tf": "minute",
+    "token": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
+    "tp_done": [],
+    "trough_mcap": 95027,
+    "units": 0.00010207625201258589,
+    "units_left": 0.00010207625201258589
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -78573,5 +78628,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12788
+ "runs": 12790
 }
