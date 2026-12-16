@@ -892,10 +892,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 19:54:47 UTC",
+ "last_run": "2026-12-16 20:04:40 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -18746,21 +18746,23 @@
      "vol_m5": 36025.55
     },
     "id": "d91285fc",
-    "last_mcap": 95027,
+    "last_mcap": 134613,
     "missing": 0,
-    "peak_mcap": 95027,
+    "peak_mcap": 134613,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.116799889505087,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "BEANIE",
     "tf": "minute",
     "token": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 95027,
     "units": 0.00010207625201258589,
-    "units_left": 0.00010207625201258589
+    "units_left": 3.062287560377577e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -78628,5 +78630,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12790
+ "runs": 12792
 }
