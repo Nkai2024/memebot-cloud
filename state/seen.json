@@ -883,7 +883,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-16 01:56:30 UTC",
+ "last_run": "2026-12-16 02:06:30 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18279,12 +18279,10 @@
     "trough_mcap": 121038,
     "units": 6.106389675794775e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-15",
-  "positions": {
-   "06ebb2c3": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797386466.5855236,
     "created_ts": 1797373613.8431988,
     "entry_mcap": 140847,
     "entry_ts": 1797373613.8431988,
@@ -18321,25 +18319,32 @@
      "vol_m5": 42467.08
     },
     "id": "06ebb2c3",
-    "last_mcap": 1111126,
+    "last_mcap": 1511116,
     "missing": 0,
-    "peak_mcap": 1111126,
+    "peak_mcap": 1511116,
+    "pnl": 21.658746152562706,
+    "pnl_pct": 216.58746152562705,
     "profile": "migrated",
-    "realized": 16.51668727590932,
+    "realized": 31.658746152562706,
+    "reason": "all take-profits hit",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BitBalls",
     "tf": "minute",
     "token": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
     "tp_done": [
      0,
-     1
+     1,
+     2
     ],
     "trough_mcap": 114532,
     "units": 6.886905649392603e-05,
-    "units_left": 1.0330358474088905e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-15",
+  "positions": {
    "588ba2d3": {
     "chain": "solana",
     "created_ts": 1797365813.797805,
@@ -18378,7 +18383,7 @@
      "vol_m5": 29552.65
     },
     "id": "588ba2d3",
-    "last_mcap": 442895,
+    "last_mcap": 433882,
     "missing": 0,
     "peak_mcap": 583753,
     "profile": "survivor",
@@ -78263,5 +78268,5 @@
   "solana:QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump": 1797203183.0094802,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12574
+ "runs": 12576
 }
