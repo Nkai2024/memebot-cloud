@@ -901,7 +901,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 22:29:07 UTC",
+ "last_run": "2026-12-16 22:39:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18893,12 +18893,10 @@
     "trough_mcap": 278771,
     "units": 1.895304919390923e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-16",
-  "positions": {
-   "ce6285cc": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797460243.4621172,
     "created_ts": 1797457137.1987376,
     "entry_mcap": 153881,
     "entry_ts": 1797457137.1987376,
@@ -18935,13 +18933,16 @@
      "vol_m5": 43857.64
     },
     "id": "ce6285cc",
-    "last_mcap": 176090,
+    "last_mcap": 142028,
     "missing": 0,
     "peak_mcap": 201459,
+    "pnl": 1.2279738713681354,
+    "pnl_pct": 12.279738713681354,
     "profile": "migrated",
-    "realized": 8.62269813492244,
+    "realized": 11.227973871368135,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BrokAgenC",
     "tf": "minute",
@@ -18951,9 +18952,11 @@
     ],
     "trough_mcap": 122707,
     "units": 6.303572240887439e-05,
-    "units_left": 1.891071672266232e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-16",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -78820,5 +78823,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12821
+ "runs": 12823
 }
