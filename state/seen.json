@@ -919,7 +919,7 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-16 09:05:52 UTC",
+ "last_run": "2026-12-16 09:15:52 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18653,9 +18653,9 @@
      "vol_m5": 4572.05
     },
     "id": "68204147",
-    "last_mcap": 395079,
+    "last_mcap": 393265,
     "missing": 0,
-    "peak_mcap": 407154,
+    "peak_mcap": 414992,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -78536,5 +78536,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12660
+ "runs": 12662
 }
