@@ -901,7 +901,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 22:14:07 UTC",
+ "last_run": "2026-12-16 22:29:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18935,21 +18935,23 @@
      "vol_m5": 43857.64
     },
     "id": "ce6285cc",
-    "last_mcap": 160212,
+    "last_mcap": 176090,
     "missing": 0,
-    "peak_mcap": 188018,
+    "peak_mcap": 201459,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.62269813492244,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "BrokAgenC",
     "tf": "minute",
     "token": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 122707,
     "units": 6.303572240887439e-05,
-    "units_left": 6.303572240887439e-05
+    "units_left": 1.891071672266232e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -78818,5 +78820,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12818
+ "runs": 12821
 }
