@@ -901,7 +901,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 13:50:13 UTC",
+ "last_run": "2026-12-16 14:00:15 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18593,12 +18593,10 @@
     "trough_mcap": 103348,
     "units": 9.352642844746128e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-15",
-  "positions": {
-   "68204147": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797429349.626352,
     "created_ts": 1797411341.97145,
     "entry_mcap": 388866,
     "entry_ts": 1797411341.97145,
@@ -18635,13 +18633,16 @@
      "vol_m5": 4572.05
     },
     "id": "68204147",
-    "last_mcap": 434169,
+    "last_mcap": 387784,
     "missing": 0,
     "peak_mcap": 553187,
+    "pnl": 1.524867221613615,
+    "pnl_pct": 15.24867221613615,
     "profile": "survivor",
-    "realized": 8.710021241764514,
+    "realized": 11.524867221613615,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "UNCLEMILO",
     "tf": "hour",
@@ -18651,9 +18652,11 @@
     ],
     "trough_mcap": 383135,
     "units": 2.494432529457448e-05,
-    "units_left": 7.4832975883723465e-06
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-15",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -78521,5 +78524,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12717
+ "runs": 12719
 }
