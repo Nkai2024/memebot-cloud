@@ -855,6 +855,15 @@
    "profile": "survivor",
    "symbol": "FAKEBEAR"
   },
+  "solana:jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": {
+   "count": 1,
+   "first_mcap": 388866,
+   "first_ts": 1797411341.9714396,
+   "last_mcap": 388866,
+   "last_ts": 1797411341.9714396,
+   "profile": "survivor",
+   "symbol": "UNCLEMILO"
+  },
   "solana:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": {
    "count": 1,
    "first_mcap": 334761,
@@ -910,9 +919,9 @@
    "symbol": "LILBOO"
   }
  },
- "last_run": "2026-12-16 08:45:52 UTC",
+ "last_run": "2026-12-16 08:55:59 UTC",
  "last_summary": {
-  "alerts": 0,
+  "alerts": 1,
   "checked": 1,
   "rejected_safety": 0
  },
@@ -18542,12 +18551,10 @@
     "trough_mcap": 345061,
     "units": 1.9562959452237135e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-15",
-  "positions": {
-   "c7c8388b": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797411208.674236,
     "created_ts": 1797403542.3118117,
     "entry_mcap": 103714,
     "entry_ts": 1797403542.3118117,
@@ -18584,13 +18591,16 @@
      "vol_m5": 35882.92
     },
     "id": "c7c8388b",
-    "last_mcap": 124388,
+    "last_mcap": 103348,
     "missing": 0,
     "peak_mcap": 279772,
+    "pnl": 3.9886321171683665,
+    "pnl_pct": 39.88632117168367,
     "profile": "migrated",
-    "realized": 11.175893242956592,
+    "realized": 13.988632117168367,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "SONNY",
     "tf": "minute",
@@ -18598,9 +18608,66 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 103714,
+    "trough_mcap": 103348,
     "units": 9.352642844746128e-05,
-    "units_left": 2.8057928534238382e-05
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-15",
+  "positions": {
+   "68204147": {
+    "chain": "solana",
+    "created_ts": 1797411341.97145,
+    "entry_mcap": 388866,
+    "entry_ts": 1797411341.97145,
+    "features": {
+     "age_min": 5369.712948290507,
+     "boosts": 0,
+     "buys_h1": 611,
+     "buys_h24": 4226,
+     "buys_m5": 42,
+     "change_h1": 1.11,
+     "change_h24": 88.22,
+     "change_h6": 4.66,
+     "change_m5": -8.05,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.2840283290836661,
+     "insiders": 0,
+     "liquidity": 42032.96,
+     "lp_locked_pct": 100,
+     "mcap": 388866,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2641130832264506,
+     "score": 70,
+     "sells_h1": 437,
+     "sells_h24": 3317,
+     "sells_m5": 42,
+     "top1": 0.9483036123608124,
+     "top10": 4.241999607441823,
+     "top5": 2.791239289112347,
+     "txns_h24": 7543,
+     "vol_h1": 53950.98,
+     "vol_h24": 361643.1,
+     "vol_m5": 4572.05
+    },
+    "id": "68204147",
+    "last_mcap": 388866,
+    "missing": 0,
+    "peak_mcap": 388866,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "UNCLEMILO",
+    "tf": "hour",
+    "token": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+    "tp_done": [],
+    "trough_mcap": 388866,
+    "units": 2.494432529457448e-05,
+    "units_left": 2.494432529457448e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -78469,5 +78536,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12656
+ "runs": 12658
 }
