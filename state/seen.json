@@ -675,6 +675,15 @@
    "profile": "migrated",
    "symbol": "AI"
   },
+  "solana:EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump": {
+   "count": 1,
+   "first_mcap": 174851,
+   "first_ts": 1797451770.192691,
+   "last_mcap": 174851,
+   "last_ts": 1797451770.192691,
+   "profile": "migrated",
+   "symbol": "PocketBrok"
+  },
   "solana:EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump": {
    "count": 1,
    "first_mcap": 73267,
@@ -892,7 +901,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 20:04:40 UTC",
+ "last_run": "2026-12-16 20:14:40 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18708,6 +18717,62 @@
   ],
   "last_summary_day": "2026-12-16",
   "positions": {
+   "621fa575": {
+    "chain": "solana",
+    "created_ts": 1797451770.192708,
+    "entry_mcap": 174851,
+    "entry_ts": 1797451770.192708,
+    "features": {
+     "age_min": 12.277847981452942,
+     "boosts": 0,
+     "buys_h1": 2185,
+     "buys_h24": 2185,
+     "buys_m5": 1273,
+     "change_h1": 253,
+     "change_h24": 253,
+     "change_h6": 253,
+     "change_m5": 18.34,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.4048205740141001,
+     "insiders": 0,
+     "liquidity": 25388.16,
+     "lp_locked_pct": 100,
+     "mcap": 174851,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.3248727406508929,
+     "score": 75,
+     "sells_h1": 658,
+     "sells_h24": 658,
+     "sells_m5": 399,
+     "top1": 2.249128064081467,
+     "top10": 22.135856685412172,
+     "top5": 11.195444623442558,
+     "txns_h24": 2843,
+     "vol_h1": 234850.64,
+     "vol_h24": 234850.64,
+     "vol_m5": 48949.04
+    },
+    "id": "621fa575",
+    "last_mcap": 245156,
+    "missing": 0,
+    "peak_mcap": 245156,
+    "profile": "migrated",
+    "realized": 8.761593471012462,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "PocketBrok",
+    "tf": "minute",
+    "token": "EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 174851,
+    "units": 5.547580511406855e-05,
+    "units_left": 1.6642741534220564e-05
+   },
    "d91285fc": {
     "chain": "solana",
     "created_ts": 1797450870.139011,
@@ -18746,9 +18811,9 @@
      "vol_m5": 36025.55
     },
     "id": "d91285fc",
-    "last_mcap": 134613,
+    "last_mcap": 171261,
     "missing": 0,
-    "peak_mcap": 134613,
+    "peak_mcap": 193159,
     "profile": "migrated",
     "realized": 9.116799889505087,
     "size": 10,
@@ -78630,5 +78695,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12792
+ "runs": 12794
 }
