@@ -774,15 +774,6 @@
    "profile": "migrated",
    "symbol": "BINARY"
   },
-  "solana:HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": {
-   "count": 1,
-   "first_mcap": 401564,
-   "first_ts": 1796852776.3762026,
-   "last_mcap": 401564,
-   "last_ts": 1796852776.3762026,
-   "profile": "migrated",
-   "symbol": "CLAWDE"
-  },
   "solana:HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump": {
    "count": 1,
    "first_mcap": 181229,
@@ -809,15 +800,6 @@
    "last_ts": 1797343344.4468646,
    "profile": "survivor",
    "symbol": "UEI"
-  },
-  "solana:QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW": {
-   "count": 1,
-   "first_mcap": 64397,
-   "first_ts": 1796852782.7103262,
-   "last_mcap": 64397,
-   "last_ts": 1796852782.7103262,
-   "profile": "migrated",
-   "symbol": "QWALLET"
   },
   "solana:Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": {
    "count": 1,
@@ -910,7 +892,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-16 21:44:07 UTC",
+ "last_run": "2026-12-16 21:54:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -18884,7 +18866,7 @@
      "vol_m5": 43857.64
     },
     "id": "ce6285cc",
-    "last_mcap": 138220,
+    "last_mcap": 124311,
     "missing": 0,
     "peak_mcap": 163887,
     "profile": "migrated",
@@ -78767,5 +78749,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12812
+ "runs": 12814
 }
