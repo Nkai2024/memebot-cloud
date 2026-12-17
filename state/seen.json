@@ -910,7 +910,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 02:29:07 UTC",
+ "last_run": "2026-12-17 02:39:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19078,12 +19078,10 @@
     "trough_mcap": 143379,
     "units": 3.176037614763009e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-16",
-  "positions": {
-   "5e23d2d6": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797474943.5614665,
     "created_ts": 1797470637.1844401,
     "entry_mcap": 172228,
     "entry_ts": 1797470637.1844401,
@@ -19120,23 +19118,28 @@
      "vol_m5": 60774.56
     },
     "id": "5e23d2d6",
-    "last_mcap": 126781,
+    "last_mcap": 1407,
     "missing": 0,
     "peak_mcap": 220910,
+    "pnl": -9.9231340838888,
+    "pnl_pct": -99.23134083888799,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.07686591611120142,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Anthropug",
     "tf": "minute",
     "token": "6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump",
     "tp_done": [],
-    "trough_mcap": 104280,
+    "trough_mcap": 1407,
     "units": 5.632069117681213e-05,
-    "units_left": 5.632069117681213e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-16",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79003,5 +79006,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12869
+ "runs": 12871
 }
