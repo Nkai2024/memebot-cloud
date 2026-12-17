@@ -459,15 +459,6 @@
    "profile": "migrated",
    "symbol": "entropy"
   },
-  "solana:A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": {
-   "count": 1,
-   "first_mcap": 71743,
-   "first_ts": 1796921205.2559392,
-   "last_mcap": 71743,
-   "last_ts": 1796921205.2559392,
-   "profile": "migrated",
-   "symbol": "bob"
-  },
   "solana:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
    "count": 3,
    "first_mcap": 340941,
@@ -883,7 +874,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 16:32:35 UTC",
+ "last_run": "2026-12-17 16:47:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19209,7 +19200,7 @@
      "vol_m5": 2410.13
     },
     "id": "7d0ecd09",
-    "last_mcap": 777643,
+    "last_mcap": 753842,
     "missing": 0,
     "peak_mcap": 1222805,
     "profile": "survivor",
@@ -79093,5 +79084,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13038
+ "runs": 13041
 }
