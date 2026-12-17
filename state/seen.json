@@ -279,15 +279,6 @@
    "profile": "migrated",
    "symbol": "GULP"
   },
-  "solana:6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump": {
-   "count": 1,
-   "first_mcap": 76290,
-   "first_ts": 1796910405.0999444,
-   "last_mcap": 76290,
-   "last_ts": 1796910405.0999444,
-   "profile": "migrated",
-   "symbol": "Calypso"
-  },
   "solana:6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump": {
    "count": 1,
    "first_mcap": 224415,
@@ -901,7 +892,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 13:38:04 UTC",
+ "last_run": "2026-12-17 13:48:04 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19227,7 +19218,7 @@
      "vol_m5": 2410.13
     },
     "id": "7d0ecd09",
-    "last_mcap": 1017718,
+    "last_mcap": 1024945,
     "missing": 0,
     "peak_mcap": 1222805,
     "profile": "survivor",
@@ -79110,5 +79101,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13003
+ "runs": 13005
 }
