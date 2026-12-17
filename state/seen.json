@@ -126,15 +126,6 @@
    "profile": "migrated",
    "symbol": "BITPE"
   },
-  "solana:5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump": {
-   "count": 1,
-   "first_mcap": 306753,
-   "first_ts": 1796924772.3819923,
-   "last_mcap": 306753,
-   "last_ts": 1796924772.3819923,
-   "profile": "migrated",
-   "symbol": "QLAUDIA"
-  },
   "solana:5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump": {
    "count": 1,
    "first_mcap": 103714,
@@ -865,7 +856,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 17:42:35 UTC",
+ "last_run": "2026-12-17 17:52:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79007,7 +78998,6 @@
   "bsc:0xD4DF8a0Ef60772d15e3277d2a9E8eB93320FaFa3": 1797127105.93033,
   "bsc:0xe540d14436B4E95e72EAbFe913c87e7a9f9818bc": 1796962517.4988685,
   "solana:2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump": 1797241202.522476,
-  "solana:2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump": 1796925071.722638,
   "solana:2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump": 1797354443.48647,
   "solana:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797409841.1464586,
   "solana:2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump": 1797193322.381925,
@@ -79078,5 +79068,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13052
+ "runs": 13054
 }
