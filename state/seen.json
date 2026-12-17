@@ -549,15 +549,6 @@
    "profile": "migrated",
    "symbol": "TRUMPMAS"
   },
-  "solana:CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump": {
-   "count": 1,
-   "first_mcap": 55051,
-   "first_ts": 1796933772.7987669,
-   "last_mcap": 55051,
-   "last_ts": 1796933772.7987669,
-   "profile": "migrated",
-   "symbol": "NOVA"
-  },
   "solana:CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump": {
    "count": 1,
    "first_mcap": 150379,
@@ -838,11 +829,11 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 20:12:03 UTC",
+ "last_run": "2026-12-17 20:27:03 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -19222,9 +19213,9 @@
      "vol_m5": 1123.56
     },
     "id": "02c65b19",
-    "last_mcap": 2273707,
+    "last_mcap": 2293422,
     "missing": 0,
-    "peak_mcap": 2276541,
+    "peak_mcap": 2357865,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -79107,5 +79098,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13082
+ "runs": 13085
 }
