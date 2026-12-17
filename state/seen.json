@@ -72,15 +72,6 @@
    "profile": "migrated",
    "symbol": "Zach"
   },
-  "solana:3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump": {
-   "count": 1,
-   "first_mcap": 143563,
-   "first_ts": 1796924472.7090387,
-   "last_mcap": 143563,
-   "last_ts": 1796924472.7090387,
-   "profile": "migrated",
-   "symbol": "QOGE"
-  },
   "solana:3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump": {
    "count": 1,
    "first_mcap": 279551,
@@ -874,7 +865,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 17:27:35 UTC",
+ "last_run": "2026-12-17 17:42:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79087,5 +79078,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13049
+ "runs": 13052
 }
