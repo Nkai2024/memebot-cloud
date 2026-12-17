@@ -90,15 +90,6 @@
    "profile": "migrated",
    "symbol": "QOGE"
   },
-  "solana:3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump": {
-   "count": 1,
-   "first_mcap": 279988,
-   "first_ts": 1796879276.2061133,
-   "last_mcap": 279988,
-   "last_ts": 1796879276.2061133,
-   "profile": "migrated",
-   "symbol": "PEQE"
-  },
   "solana:3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump": {
    "count": 1,
    "first_mcap": 279551,
@@ -919,7 +910,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 05:03:37 UTC",
+ "last_run": "2026-12-17 05:13:37 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79073,5 +79064,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12900
+ "runs": 12902
 }
