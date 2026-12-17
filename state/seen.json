@@ -874,7 +874,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 16:47:35 UTC",
+ "last_run": "2026-12-17 16:57:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19158,12 +19158,10 @@
     "trough_mcap": 92166,
     "units": 2.842057767021582e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-16",
-  "positions": {
-   "7d0ecd09": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797526271.0985448,
     "created_ts": 1797512273.7974372,
     "entry_mcap": 1042135,
     "entry_ts": 1797512273.7974372,
@@ -19200,23 +19198,28 @@
      "vol_m5": 2410.13
     },
     "id": "7d0ecd09",
-    "last_mcap": 753842,
+    "last_mcap": 722833,
     "missing": 0,
     "peak_mcap": 1222805,
+    "pnl": -3.473843890666757,
+    "pnl_pct": -34.73843890666757,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 6.526156109333243,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "BROK",
     "tf": "hour",
     "token": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
     "tp_done": [],
-    "trough_mcap": 743797,
+    "trough_mcap": 722833,
     "units": 9.307815206283255e-06,
-    "units_left": 9.307815206283255e-06
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-16",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79084,5 +79087,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13041
+ "runs": 13043
 }
