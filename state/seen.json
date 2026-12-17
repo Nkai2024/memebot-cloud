@@ -567,15 +567,6 @@
    "profile": "migrated",
    "symbol": "UPDUCK"
   },
-  "solana:BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3": {
-   "count": 1,
-   "first_mcap": 40304,
-   "first_ts": 1796865176.1840105,
-   "last_mcap": 40304,
-   "last_ts": 1796865176.1840105,
-   "profile": "migrated",
-   "symbol": "earth"
-  },
   "solana:C1HUv14xJRzUzwZvQmMPE1dpjpkN8911xwzW5PobnSGm": {
    "count": 1,
    "first_mcap": 99919,
@@ -910,7 +901,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 00:59:07 UTC",
+ "last_run": "2026-12-17 01:14:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -78947,5 +78938,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12851
+ "runs": 12854
 }
