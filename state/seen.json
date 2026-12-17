@@ -919,10 +919,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-17 04:53:37 UTC",
+ "last_run": "2026-12-17 05:03:37 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -19145,12 +19145,10 @@
     "trough_mcap": 1407,
     "units": 5.632069117681213e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-16",
-  "positions": {
-   "a1a52937": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797483553.1249208,
     "created_ts": 1797480806.6932187,
     "entry_mcap": 341302,
     "entry_ts": 1797480806.6932187,
@@ -19187,23 +19185,28 @@
      "vol_m5": 85136.66
     },
     "id": "a1a52937",
-    "last_mcap": 381026,
+    "last_mcap": 92166,
     "missing": 0,
     "peak_mcap": 443168,
+    "pnl": -7.459171367293482,
+    "pnl_pct": -74.59171367293482,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 2.5408286327065177,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Achimas",
     "tf": "minute",
     "token": "95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump",
     "tp_done": [],
-    "trough_mcap": 270838,
+    "trough_mcap": 92166,
     "units": 2.842057767021582e-05,
-    "units_left": 2.842057767021582e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-16",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79070,5 +79073,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 12898
+ "runs": 12900
 }
