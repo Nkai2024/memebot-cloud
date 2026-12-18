@@ -730,7 +730,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 21:31:43 UTC",
+ "last_run": "2026-12-18 21:41:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79526,7 +79526,6 @@
   "solana:F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump": 1797130993.8544679,
   "solana:F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump": 1797270572.5441847,
   "solana:FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump": 1797409241.2436361,
-  "solana:FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump": 1797024866.385387,
   "solana:FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump": 1797349643.5014877,
   "solana:FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump": 1797439768.8850718,
   "solana:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797627391.922304,
@@ -79546,5 +79545,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13386
+ "runs": 13388
 }
