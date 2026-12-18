@@ -729,15 +729,6 @@
    "profile": "migrated",
    "symbol": "Shitcoiners"
   },
-  "solana:UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump": {
-   "count": 1,
-   "first_mcap": 594777,
-   "first_ts": 1796952942.5399868,
-   "last_mcap": 594777,
-   "last_ts": 1796952942.5399868,
-   "profile": "survivor",
-   "symbol": "FAKEBEAR"
-  },
   "solana:jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": {
    "count": 1,
    "first_mcap": 388866,
@@ -793,7 +784,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 01:31:35 UTC",
+ "last_run": "2026-12-18 01:41:35 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19177,7 +19168,7 @@
      "vol_m5": 1123.56
     },
     "id": "02c65b19",
-    "last_mcap": 2142943,
+    "last_mcap": 2060622,
     "missing": 0,
     "peak_mcap": 2600786,
     "profile": "survivor",
@@ -79069,5 +79060,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13146
+ "runs": 13148
 }
