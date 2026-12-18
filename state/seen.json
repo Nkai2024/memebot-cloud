@@ -730,11 +730,11 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 20:56:43 UTC",
+ "last_run": "2026-12-18 21:06:43 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -19604,12 +19604,10 @@
     "trough_mcap": 353857,
     "units": 2.5116194767027872e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-18",
-  "positions": {
-   "6c26efed": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797627559.3796637,
     "created_ts": 1797613153.8502572,
     "entry_mcap": 1415208,
     "entry_ts": 1797613153.8502572,
@@ -19646,23 +19644,28 @@
      "vol_m5": 2828.1
     },
     "id": "6c26efed",
-    "last_mcap": 1034034,
+    "last_mcap": 952962,
     "missing": 0,
     "peak_mcap": 1523671,
+    "pnl": -3.6642391379924373,
+    "pnl_pct": -36.642391379924376,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 6.335760862007563,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "NOAH",
     "tf": "hour",
     "token": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
     "tp_done": [],
-    "trough_mcap": 1027061,
+    "trough_mcap": 952962,
     "units": 6.8541161440579754e-06,
-    "units_left": 6.8541161440579754e-06
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-18",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79544,5 +79547,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13379
+ "runs": 13381
 }
