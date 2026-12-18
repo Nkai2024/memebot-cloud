@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "solana:23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump": {
-   "count": 1,
-   "first_mcap": 58756,
-   "first_ts": 1796979906.696788,
-   "last_mcap": 58756,
-   "last_ts": 1796979906.696788,
-   "profile": "migrated",
-   "symbol": "\u30d1\u30f3\u30c1"
-  },
   "solana:318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump": {
    "count": 1,
    "first_mcap": 82558,
@@ -766,7 +757,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 09:01:14 UTC",
+ "last_run": "2026-12-18 09:16:14 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19208,7 +19199,7 @@
      "vol_m5": 4596.23
     },
     "id": "c55e5da4",
-    "last_mcap": 161924,
+    "last_mcap": 147591,
     "missing": 0,
     "peak_mcap": 170974,
     "profile": "survivor",
@@ -19220,7 +19211,7 @@
     "tf": "hour",
     "token": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
     "tp_done": [],
-    "trough_mcap": 153924,
+    "trough_mcap": 146013,
     "units": 6.007121845486917e-05,
     "units_left": 6.007121845486917e-05
    }
@@ -79105,5 +79096,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13236
+ "runs": 13239
 }
