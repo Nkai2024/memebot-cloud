@@ -766,10 +766,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 15:13:26 UTC",
+ "last_run": "2026-12-18 15:22:56 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -19284,12 +19284,10 @@
     "trough_mcap": 64711,
     "units": 0.00013191176870563275,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-17",
-  "positions": {
-   "78bf16af": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797607232.3545213,
     "created_ts": 1797605295.1109056,
     "entry_mcap": 56660,
     "entry_ts": 1797605295.1109056,
@@ -19326,13 +19324,16 @@
      "vol_m5": 28967.26
     },
     "id": "78bf16af",
-    "last_mcap": 74679,
+    "last_mcap": 53694,
     "missing": 0,
     "peak_mcap": 92420,
+    "pnl": 1.3183826844334625,
+    "pnl_pct": 13.183826844334634,
     "profile": "migrated",
-    "realized": 8.643443506883163,
+    "realized": 11.318382684433463,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "LIPREADER",
     "tf": "minute",
@@ -19342,9 +19343,11 @@
     ],
     "trough_mcap": 45155,
     "units": 0.00017119661136604306,
-    "units_left": 5.1358983409812925e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-17",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79163,7 +79166,6 @@
   "solana:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797271772.5823128,
   "solana:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797308602.6431806,
   "solana:6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump": 1797533843.485213,
-  "solana:6sNQYZ5uRC6kf6vBwgH5aUadHL6NA4PYRNe46ftcpump": 1797002043.3683226,
   "solana:74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump": 1797372712.7512398,
   "solana:7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump": 1797151357.9476829,
   "solana:7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC": 1797361612.536395,
@@ -79225,5 +79227,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13310
+ "runs": 13312
 }
