@@ -234,15 +234,6 @@
    "profile": "migrated",
    "symbol": "GULP"
   },
-  "solana:6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump": {
-   "count": 1,
-   "first_mcap": 224415,
-   "first_ts": 1796949941.9317477,
-   "last_mcap": 224415,
-   "last_ts": 1796949941.9317477,
-   "profile": "migrated",
-   "symbol": "QWOJAK"
-  },
   "solana:79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump": {
    "count": 1,
    "first_mcap": 73182,
@@ -802,11 +793,11 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 00:37:03 UTC",
+ "last_run": "2026-12-18 00:47:03 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -19186,7 +19177,7 @@
      "vol_m5": 1123.56
     },
     "id": "02c65b19",
-    "last_mcap": 2061214,
+    "last_mcap": 2052562,
     "missing": 0,
     "peak_mcap": 2600786,
     "profile": "survivor",
@@ -79075,5 +79066,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13135
+ "runs": 13137
 }
