@@ -549,6 +549,15 @@
    "profile": "migrated",
    "symbol": "Jo\u00e3o"
   },
+  "solana:Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump": {
+   "count": 1,
+   "first_mcap": 56660,
+   "first_ts": 1797605295.1108856,
+   "last_mcap": 56660,
+   "last_ts": 1797605295.1108856,
+   "profile": "migrated",
+   "symbol": "LIPREADER"
+  },
   "solana:EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump": {
    "count": 1,
    "first_mcap": 168936,
@@ -738,15 +747,6 @@
    "profile": "survivor",
    "symbol": "CLANKER"
   },
-  "solana:q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup": {
-   "count": 1,
-   "first_mcap": 175421,
-   "first_ts": 1797000600.490235,
-   "last_mcap": 175421,
-   "last_ts": 1797000600.490235,
-   "profile": "migrated",
-   "symbol": "PERPUP"
-  },
   "solana:rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump": {
    "count": 1,
    "first_mcap": 86637,
@@ -766,7 +766,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 14:42:55 UTC",
+ "last_run": "2026-12-18 14:52:56 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19224,12 +19224,10 @@
     "trough_mcap": 112505,
     "units": 6.007121845486917e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-17",
-  "positions": {
-   "9361215b": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797605612.3423982,
     "created_ts": 1797602522.8737066,
     "entry_mcap": 73534,
     "entry_ts": 1797602522.8737066,
@@ -19266,13 +19264,16 @@
      "vol_m5": 35472.11
     },
     "id": "9361215b",
-    "last_mcap": 128942,
+    "last_mcap": 66831,
     "missing": 0,
     "peak_mcap": 145043,
+    "pnl": 1.2568153072048283,
+    "pnl_pct": 12.568153072048283,
     "profile": "migrated",
-    "realized": 8.69141884162428,
+    "realized": 11.256815307204828,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "gitworth",
     "tf": "minute",
@@ -19282,7 +19283,64 @@
     ],
     "trough_mcap": 64711,
     "units": 0.00013191176870563275,
-    "units_left": 3.9573530611689835e-05
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-17",
+  "positions": {
+   "78bf16af": {
+    "chain": "solana",
+    "created_ts": 1797605295.1109056,
+    "entry_mcap": 56660,
+    "entry_ts": 1797605295.1109056,
+    "features": {
+     "age_min": 20.678440276781718,
+     "boosts": 0,
+     "buys_h1": 3316,
+     "buys_h24": 3316,
+     "buys_m5": 747,
+     "change_h1": 149,
+     "change_h24": 149,
+     "change_h6": 149,
+     "change_m5": 4.28,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.14131956715685953,
+     "insiders": 0,
+     "liquidity": 15066.69,
+     "lp_locked_pct": 100,
+     "mcap": 56660,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.25585450663534115,
+     "score": 83,
+     "sells_h1": 1749,
+     "sells_h24": 1749,
+     "sells_m5": 400,
+     "top1": 1.1307238645666322,
+     "top10": 7.1178747115171666,
+     "top5": 3.9549717881278306,
+     "txns_h24": 5065,
+     "vol_h1": 130759.86,
+     "vol_h24": 130759.86,
+     "vol_m5": 28967.26
+    },
+    "id": "78bf16af",
+    "last_mcap": 71829,
+    "missing": 0,
+    "peak_mcap": 71829,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "LIPREADER",
+    "tf": "minute",
+    "token": "Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump",
+    "tp_done": [],
+    "trough_mcap": 45155,
+    "units": 0.00017119661136604306,
+    "units_left": 0.00017119661136604306
    }
   },
   "started_ts": 1795504739.2823005,
@@ -79165,5 +79223,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13304
+ "runs": 13306
 }
