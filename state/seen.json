@@ -739,7 +739,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 22:01:43 UTC",
+ "last_run": "2026-12-18 22:11:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19713,21 +19713,23 @@
      "vol_m5": 21770.33
     },
     "id": "00a3b6f1",
-    "last_mcap": 53975,
+    "last_mcap": 79387,
     "missing": 0,
-    "peak_mcap": 63274,
+    "peak_mcap": 83179,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.658245846635268,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "TRD",
     "tf": "minute",
     "token": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 33514,
     "units": 0.00015330151405000474,
-    "units_left": 0.00015330151405000474
+    "units_left": 4.5990454215001425e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -79608,5 +79610,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13392
+ "runs": 13394
 }
