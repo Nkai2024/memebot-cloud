@@ -666,15 +666,6 @@
    "profile": "migrated",
    "symbol": "HAMX"
   },
-  "solana:J82agapD9Wk6LTX4U9S38WkAHK1D1hjgDN49i8dNpump": {
-   "count": 1,
-   "first_mcap": 78333,
-   "first_ts": 1797010744.190904,
-   "last_mcap": 78333,
-   "last_ts": 1797010744.190904,
-   "profile": "migrated",
-   "symbol": "BAGWORKER"
-  },
   "solana:KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump": {
    "count": 1,
    "first_mcap": 415251,
@@ -748,7 +739,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 17:31:34 UTC",
+ "last_run": "2026-12-18 17:41:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -19368,7 +19359,7 @@
      "vol_m5": 2828.1
     },
     "id": "6c26efed",
-    "last_mcap": 1231301,
+    "last_mcap": 1348308,
     "missing": 0,
     "peak_mcap": 1523671,
     "profile": "survivor",
@@ -19422,7 +19413,7 @@
      "vol_m5": 43300.44
     },
     "id": "d8f3a8e5",
-    "last_mcap": 59632,
+    "last_mcap": 52789,
     "missing": 0,
     "peak_mcap": 90585,
     "profile": "migrated",
@@ -79317,5 +79308,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13338
+ "runs": 13340
 }
