@@ -567,6 +567,15 @@
    "profile": "migrated",
    "symbol": "PocketBrok"
   },
+  "solana:Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump": {
+   "count": 1,
+   "first_mcap": 89861,
+   "first_ts": 1797634258.928308,
+   "last_mcap": 89861,
+   "last_ts": 1797634258.928308,
+   "profile": "migrated",
+   "symbol": "AGI"
+  },
   "solana:Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump": {
    "count": 1,
    "first_mcap": 109794,
@@ -730,7 +739,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 22:46:43 UTC",
+ "last_run": "2026-12-18 23:01:09 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19721,6 +19730,66 @@
     ],
     "trough_mcap": 33514,
     "units": 0.00015330151405000474,
+    "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1797634725.3911204,
+    "created_ts": 1797634258.928325,
+    "entry_mcap": 89861,
+    "entry_ts": 1797634258.928325,
+    "features": {
+     "age_min": 24.940802645683288,
+     "boosts": 0,
+     "buys_h1": 2883,
+     "buys_h24": 2883,
+     "buys_m5": 304,
+     "change_h1": 274,
+     "change_h24": 274,
+     "change_h6": 274,
+     "change_m5": 26.77,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.04137966033110251,
+     "insiders": 0,
+     "liquidity": 18518.1,
+     "lp_locked_pct": 100,
+     "mcap": 89861,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.20177904606499894,
+     "score": 79,
+     "sells_h1": 1617,
+     "sells_h24": 1617,
+     "sells_m5": 221,
+     "top1": 2.682472556248563,
+     "top10": 8.051063743331671,
+     "top5": 5.1156997681367855,
+     "txns_h24": 4500,
+     "vol_h1": 113013.49,
+     "vol_h24": 113013.49,
+     "vol_m5": 16668.21
+    },
+    "id": "74097b13",
+    "last_mcap": 83180,
+    "missing": 0,
+    "peak_mcap": 126708,
+    "pnl": 1.899812893246235,
+    "pnl_pct": 18.998128932462354,
+    "profile": "migrated",
+    "realized": 11.899812893246235,
+    "reason": "moon bag stopped at entry",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "AGI",
+    "tf": "minute",
+    "token": "Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 83180,
+    "units": 0.00010794449204883097,
     "units_left": 0.0
    }
   ],
@@ -79604,5 +79673,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13401
+ "runs": 13404
 }
