@@ -99,15 +99,6 @@
    "profile": "migrated",
    "symbol": "MoonPepe"
   },
-  "solana:5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump": {
-   "count": 1,
-   "first_mcap": 94819,
-   "first_ts": 1797028167.4962742,
-   "last_mcap": 94819,
-   "last_ts": 1797028167.4962742,
-   "profile": "migrated",
-   "symbol": "Ape"
-  },
   "solana:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
    "count": 2,
    "first_mcap": 2067164,
@@ -739,7 +730,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 22:26:43 UTC",
+ "last_run": "2026-12-18 22:36:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19671,12 +19662,10 @@
     "trough_mcap": 952962,
     "units": 6.8541161440579754e-06,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-18",
-  "positions": {
-   "00a3b6f1": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797633139.4128387,
     "created_ts": 1797630692.893227,
     "entry_mcap": 63274,
     "entry_ts": 1797630692.893227,
@@ -19713,13 +19702,16 @@
      "vol_m5": 21770.33
     },
     "id": "00a3b6f1",
-    "last_mcap": 101716,
+    "last_mcap": 61207,
     "missing": 0,
     "peak_mcap": 117433,
+    "pnl": 1.3887354458387318,
+    "pnl_pct": 13.887354458387314,
     "profile": "migrated",
-    "realized": 8.658245846635268,
+    "realized": 11.388735445838732,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "TRD",
     "tf": "minute",
@@ -19729,9 +19721,11 @@
     ],
     "trough_mcap": 33514,
     "units": 0.00015330151405000474,
-    "units_left": 4.5990454215001425e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-18",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79610,5 +79604,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13397
+ "runs": 13399
 }
