@@ -694,7 +694,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 08:50:39 UTC",
+ "last_run": "2026-12-19 09:05:39 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19864,12 +19864,10 @@
     "trough_mcap": 146888,
     "units": 3.4920474918458886e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-18",
-  "positions": {
-   "694a1855": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797670635.1815562,
     "created_ts": 1797669929.7148204,
     "entry_mcap": 58604,
     "entry_ts": 1797669929.7148204,
@@ -19906,23 +19904,28 @@
      "vol_m5": 24349.73
     },
     "id": "694a1855",
-    "last_mcap": 35357,
+    "last_mcap": 28562,
     "missing": 0,
     "peak_mcap": 60852,
+    "pnl": -5.414308613746503,
+    "pnl_pct": -54.143086137465026,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.585691386253497,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "coal",
     "tf": "minute",
     "token": "CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump",
     "tp_done": [],
-    "trough_mcap": 35357,
+    "trough_mcap": 28562,
     "units": 0.00016551771210156303,
-    "units_left": 0.00016551771210156303
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-18",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79807,5 +79810,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13522
+ "runs": 13525
 }
