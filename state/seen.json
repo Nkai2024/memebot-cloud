@@ -702,15 +702,6 @@
    "profile": "survivor",
    "symbol": "CLANKER"
   },
-  "solana:rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump": {
-   "count": 1,
-   "first_mcap": 86637,
-   "first_ts": 1797046164.9979405,
-   "last_mcap": 86637,
-   "last_ts": 1797046164.9979405,
-   "profile": "migrated",
-   "symbol": "doge64"
-  },
   "solana:y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump": {
    "count": 1,
    "first_mcap": 85711,
@@ -721,7 +712,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 03:21:09 UTC",
+ "last_run": "2026-12-19 03:36:09 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79777,5 +79768,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13456
+ "runs": 13459
 }
