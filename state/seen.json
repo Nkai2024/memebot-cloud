@@ -189,15 +189,6 @@
    "profile": "migrated",
    "symbol": "Uni"
   },
-  "solana:7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump": {
-   "count": 1,
-   "first_mcap": 344425,
-   "first_ts": 1797033867.418853,
-   "last_mcap": 344425,
-   "last_ts": 1797033867.418853,
-   "profile": "migrated",
-   "symbol": "SATCAT"
-  },
   "solana:7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump": {
    "count": 1,
    "first_mcap": 142169,
@@ -739,7 +730,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-18 23:56:09 UTC",
+ "last_run": "2026-12-19 00:06:09 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79673,5 +79664,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
  },
- "runs": 13415
+ "runs": 13417
 }
