@@ -81,15 +81,6 @@
    "profile": "migrated",
    "symbol": "MM"
   },
-  "solana:5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump": {
-   "count": 1,
-   "first_mcap": 672598,
-   "first_ts": 1797047064.9841099,
-   "last_mcap": 672598,
-   "last_ts": 1797047064.9841099,
-   "profile": "migrated",
-   "symbol": "MoonPepe"
-  },
   "solana:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
    "count": 2,
    "first_mcap": 2067164,
@@ -712,7 +703,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 03:36:09 UTC",
+ "last_run": "2026-12-19 03:46:09 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79768,5 +79759,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13459
+ "runs": 13461
 }
