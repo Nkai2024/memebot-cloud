@@ -342,15 +342,6 @@
    "profile": "survivor",
    "symbol": "QEPE"
   },
-  "solana:A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump": {
-   "count": 1,
-   "first_mcap": 261408,
-   "first_ts": 1797047645.1477742,
-   "last_mcap": 261408,
-   "last_ts": 1797047645.1477742,
-   "profile": "migrated",
-   "symbol": "TRUMPMAS"
-  },
   "solana:AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump": {
    "count": 1,
    "first_mcap": 289215,
@@ -703,7 +694,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 03:46:09 UTC",
+ "last_run": "2026-12-19 03:56:09 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79759,5 +79750,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13461
+ "runs": 13463
 }
