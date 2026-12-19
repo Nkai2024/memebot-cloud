@@ -324,15 +324,6 @@
    "profile": "migrated",
    "symbol": "entropy"
   },
-  "solana:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
-   "count": 3,
-   "first_mcap": 340941,
-   "first_ts": 1796949642.2874174,
-   "last_mcap": 223478,
-   "last_ts": 1797066847.2895029,
-   "profile": "survivor",
-   "symbol": "QEPE"
-  },
   "solana:AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump": {
    "count": 1,
    "first_mcap": 289215,
@@ -694,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 09:05:39 UTC",
+ "last_run": "2026-12-19 09:15:39 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79810,5 +79801,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13525
+ "runs": 13527
 }
