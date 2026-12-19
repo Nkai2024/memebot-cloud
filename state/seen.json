@@ -261,6 +261,15 @@
    "profile": "migrated",
    "symbol": "nobody"
   },
+  "solana:8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump": {
+   "count": 1,
+   "first_mcap": 88020,
+   "first_ts": 1797675900.1311247,
+   "last_mcap": 88020,
+   "last_ts": 1797675900.1311247,
+   "profile": "migrated",
+   "symbol": "SANTARALLY"
+  },
   "solana:8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump": {
    "count": 1,
    "first_mcap": 120748,
@@ -676,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 10:20:10 UTC",
+ "last_run": "2026-12-19 10:30:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -19903,6 +19912,64 @@
     "tp_done": [],
     "trough_mcap": 28562,
     "units": 0.00016551771210156303,
+    "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1797676066.644208,
+    "created_ts": 1797675900.1311445,
+    "entry_mcap": 88020,
+    "entry_ts": 1797675900.1311445,
+    "features": {
+     "age_min": 21.72816758553187,
+     "boosts": 30,
+     "buys_h1": 5123,
+     "buys_h24": 5123,
+     "buys_m5": 1872,
+     "change_h1": 256,
+     "change_h24": 256,
+     "change_h6": 256,
+     "change_m5": 3.43,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.029565077525458124,
+     "insiders": 0,
+     "liquidity": 18655.55,
+     "lp_locked_pct": 100,
+     "mcap": 88020,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.12700452375045165,
+     "score": 87,
+     "sells_h1": 2352,
+     "sells_h24": 2352,
+     "sells_m5": 1003,
+     "top1": 3.715875695622757,
+     "top10": 21.651174837260324,
+     "top5": 13.28351786055237,
+     "txns_h24": 7475,
+     "vol_h1": 175412.18,
+     "vol_h24": 175412.18,
+     "vol_m5": 119777.72
+    },
+    "id": "6ef5e997",
+    "last_mcap": 1344,
+    "missing": 0,
+    "peak_mcap": 88020,
+    "pnl": -9.856331561008862,
+    "pnl_pct": -98.56331561008862,
+    "profile": "migrated",
+    "realized": 0.14366843899113838,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "SANTARALLY",
+    "tf": "minute",
+    "token": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
+    "tp_done": [],
+    "trough_mcap": 1344,
+    "units": 0.00011020222676664394,
     "units_left": 0.0
    }
   ],
@@ -79793,5 +79860,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13540
+ "runs": 13542
 }
