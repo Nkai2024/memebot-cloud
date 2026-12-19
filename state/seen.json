@@ -162,15 +162,6 @@
    "profile": "migrated",
    "symbol": "Anthropug"
   },
-  "solana:6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP": {
-   "count": 1,
-   "first_mcap": 69058,
-   "first_ts": 1797101327.002383,
-   "last_mcap": 69058,
-   "last_ts": 1797101327.002383,
-   "profile": "migrated",
-   "symbol": "GULP"
-  },
   "solana:79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump": {
    "count": 1,
    "first_mcap": 73182,
@@ -694,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 18:45:07 UTC",
+ "last_run": "2026-12-19 18:55:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79831,6 +79822,7 @@
   }
  },
  "rejected": {
+  "bsc:0x0d3A335aE5257B57511Dc2F7a05712f6D75e7777": 1797706208.0464382,
   "bsc:0x69C98386f337109d5E3AfC734A8c07c4251F6666": 1797285850.8327544,
   "bsc:0x7334CD1F7cac5d486c9FCad491B3fA183dcA7777": 1797134005.6789138,
   "bsc:0x8544D20d4a4Eda43Aa1302e2cFC5d6870F487777": 1797422713.9337256,
@@ -79931,5 +79923,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13641
+ "runs": 13643
 }
