@@ -108,15 +108,6 @@
    "profile": "migrated",
    "symbol": "Jesus"
   },
-  "solana:6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump": {
-   "count": 1,
-   "first_mcap": 174758,
-   "first_ts": 1797111226.9604025,
-   "last_mcap": 174758,
-   "last_ts": 1797111226.9604025,
-   "profile": "migrated",
-   "symbol": "GAS"
-  },
   "solana:6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump": {
    "count": 1,
    "first_mcap": 144892,
@@ -676,7 +667,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 21:29:40 UTC",
+ "last_run": "2026-12-19 21:39:40 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79914,5 +79905,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13674
+ "runs": 13676
 }
