@@ -207,15 +207,6 @@
    "profile": "migrated",
    "symbol": "BrokAgenC"
   },
-  "solana:7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump": {
-   "count": 1,
-   "first_mcap": 228912,
-   "first_ts": 1797048245.310068,
-   "last_mcap": 228912,
-   "last_ts": 1797048245.310068,
-   "profile": "migrated",
-   "symbol": "HORSE"
-  },
   "solana:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": {
    "count": 1,
    "first_mcap": 161475,
@@ -694,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 03:56:09 UTC",
+ "last_run": "2026-12-19 04:06:09 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -79750,5 +79741,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13463
+ "runs": 13465
 }
