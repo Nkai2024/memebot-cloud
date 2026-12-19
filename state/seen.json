@@ -369,6 +369,15 @@
    "profile": "migrated",
    "symbol": "Hamsey"
   },
+  "solana:BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump": {
+   "count": 1,
+   "first_mcap": 101168,
+   "first_ts": 1797717569.5984921,
+   "last_mcap": 101168,
+   "last_ts": 1797717569.5984921,
+   "profile": "migrated",
+   "symbol": "CATILITY"
+  },
   "solana:Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump": {
    "count": 1,
    "first_mcap": 134890,
@@ -676,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 21:54:40 UTC",
+ "last_run": "2026-12-19 22:05:10 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20022,12 +20031,10 @@
     "trough_mcap": 115079,
     "units": 8.188418031403004e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-19",
-  "positions": {
-   "879ae76c": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797717436.3086467,
     "created_ts": 1797716669.9038475,
     "entry_mcap": 135919,
     "entry_ts": 1797716669.9038475,
@@ -20064,23 +20071,86 @@
      "vol_m5": 53074.31
     },
     "id": "879ae76c",
-    "last_mcap": 95526,
+    "last_mcap": 1376,
     "missing": 0,
     "peak_mcap": 139582,
+    "pnl": -9.904746326856436,
+    "pnl_pct": -99.04746326856436,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.09525367314356345,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "SANTAPEPE",
     "tf": "minute",
     "token": "CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump",
     "tp_done": [],
-    "trough_mcap": 95526,
+    "trough_mcap": 1376,
     "units": 7.136603418212318e-05,
-    "units_left": 7.136603418212318e-05
+    "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1797717856.3119907,
+    "created_ts": 1797717569.5985131,
+    "entry_mcap": 101168,
+    "entry_ts": 1797717569.5985131,
+    "features": {
+     "age_min": 14.390602958202361,
+     "boosts": 0,
+     "buys_h1": 3078,
+     "buys_h24": 3078,
+     "buys_m5": 1858,
+     "change_h1": 138,
+     "change_h24": 138,
+     "change_h6": 138,
+     "change_m5": 16.6,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.5284421441918163,
+     "insiders": 0,
+     "liquidity": 20104.24,
+     "lp_locked_pct": 100,
+     "mcap": 101168,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.002658341986172886,
+     "score": 79,
+     "sells_h1": 576,
+     "sells_h24": 576,
+     "sells_m5": 304,
+     "top1": 2.4240098396200067,
+     "top10": 23.249242771323637,
+     "top5": 12.015994819646878,
+     "txns_h24": 3654,
+     "vol_h1": 161228.96,
+     "vol_h24": 161228.96,
+     "vol_m5": 69363.63
+    },
+    "id": "386ab81a",
+    "last_mcap": 44253,
+    "missing": 0,
+    "peak_mcap": 104731,
+    "pnl": -5.884306529732722,
+    "pnl_pct": -58.84306529732722,
+    "profile": "migrated",
+    "realized": 4.115693470267278,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "CATILITY",
+    "tf": "minute",
+    "token": "BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump",
+    "tp_done": [],
+    "trough_mcap": 44253,
+    "units": 9.588012019610944e-05,
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-19",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79969,5 +80039,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13679
+ "runs": 13681
 }
