@@ -603,6 +603,15 @@
    "profile": "migrated",
    "symbol": "CTO"
   },
+  "solana:GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
+   "count": 1,
+   "first_mcap": 154807,
+   "first_ts": 1797723569.6626358,
+   "last_mcap": 154807,
+   "last_ts": 1797723569.6626358,
+   "profile": "migrated",
+   "symbol": "SANTABALLS"
+  },
   "solana:H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": {
    "count": 1,
    "first_mcap": 60596,
@@ -703,9 +712,9 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 23:29:40 UTC",
+ "last_run": "2026-12-19 23:39:47 UTC",
  "last_summary": {
-  "alerts": 0,
+  "alerts": 1,
   "checked": 1,
   "rejected_safety": 0
  },
@@ -20283,12 +20292,10 @@
     "trough_mcap": 1158,
     "units": 0.00010480707934003954,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-19",
-  "positions": {
-   "b3f8e86c": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797723796.3503933,
     "created_ts": 1797720269.902341,
     "entry_mcap": 114032,
     "entry_ts": 1797720269.902341,
@@ -20325,13 +20332,16 @@
      "vol_m5": 21966.81
     },
     "id": "b3f8e86c",
-    "last_mcap": 160312,
+    "last_mcap": 110102,
     "missing": 0,
-    "peak_mcap": 160312,
+    "peak_mcap": 165305,
+    "pnl": 1.6874925889224066,
+    "pnl_pct": 16.87492588922406,
     "profile": "migrated",
-    "realized": 8.962074150238529,
+    "realized": 11.687492588922407,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "CA",
     "tf": "minute",
@@ -20341,7 +20351,64 @@
     ],
     "trough_mcap": 71890,
     "units": 8.506384172863756e-05,
-    "units_left": 2.5519152518591273e-05
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-19",
+  "positions": {
+   "451493cd": {
+    "chain": "solana",
+    "created_ts": 1797723569.662654,
+    "entry_mcap": 154807,
+    "entry_ts": 1797723569.662654,
+    "features": {
+     "age_min": 12.391233317057292,
+     "boosts": 0,
+     "buys_h1": 2501,
+     "buys_h24": 2501,
+     "buys_m5": 1467,
+     "change_h1": 278,
+     "change_h24": 278,
+     "change_h6": 278,
+     "change_m5": 50.21,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.34144741718089067,
+     "insiders": 0,
+     "liquidity": 25163.05,
+     "lp_locked_pct": 100,
+     "mcap": 154807,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.002077288579037967,
+     "score": 85,
+     "sells_h1": 668,
+     "sells_h24": 668,
+     "sells_m5": 434,
+     "top1": 1.5861806617099108,
+     "top10": 15.560501433901003,
+     "top5": 7.890898765807001,
+     "txns_h24": 3169,
+     "vol_h1": 193081.79,
+     "vol_h24": 193081.79,
+     "vol_m5": 62338.7
+    },
+    "id": "451493cd",
+    "last_mcap": 175301,
+    "missing": 0,
+    "peak_mcap": 175301,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "SANTABALLS",
+    "tf": "minute",
+    "token": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
+    "tp_done": [],
+    "trough_mcap": 142570,
+    "units": 6.265866530583242e-05,
+    "units_left": 6.265866530583242e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -80232,5 +80299,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13698
+ "runs": 13700
 }
