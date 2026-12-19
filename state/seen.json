@@ -739,11 +739,11 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 01:56:09 UTC",
+ "last_run": "2026-12-19 02:06:09 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -19849,12 +19849,10 @@
     "trough_mcap": 1438,
     "units": 3.7543494331706445e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-18",
-  "positions": {
-   "ddf0d58c": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797645885.4578712,
     "created_ts": 1797639359.0375354,
     "entry_mcap": 277774,
     "entry_ts": 1797639359.0375354,
@@ -19891,23 +19889,30 @@
      "vol_m5": 56280.63
     },
     "id": "ddf0d58c",
-    "last_mcap": 225754,
+    "last_mcap": 273986,
     "missing": 0,
-    "peak_mcap": 304814,
+    "peak_mcap": 399633,
+    "pnl": 2.2599059310806613,
+    "pnl_pct": 22.599059310806613,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 12.259905931080661,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ANGELS",
     "tf": "minute",
     "token": "DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 146888,
     "units": 3.4920474918458886e-05,
-    "units_left": 3.4920474918458886e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-18",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -79785,7 +79790,8 @@
   "solana:QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump": 1797203183.0094802,
   "solana:iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump": 1797623491.908926,
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
-  "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898
+  "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
+  "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13439
+ "runs": 13441
 }
