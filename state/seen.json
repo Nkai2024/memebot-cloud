@@ -648,6 +648,15 @@
    "profile": "survivor",
    "symbol": "CLANKER"
   },
+  "solana:r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink": {
+   "count": 1,
+   "first_mcap": 110531,
+   "first_ts": 1797806564.9026144,
+   "last_mcap": 110531,
+   "last_ts": 1797806564.9026144,
+   "profile": "migrated",
+   "symbol": "InkLaunch"
+  },
   "solana:y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump": {
    "count": 1,
    "first_mcap": 85711,
@@ -658,7 +667,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 22:37:55 UTC",
+ "last_run": "2026-12-20 22:47:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20661,7 +20670,62 @@
    }
   ],
   "last_summary_day": "2026-12-20",
-  "positions": {},
+  "positions": {
+   "1dee0183": {
+    "chain": "solana",
+    "created_ts": 1797806564.90263,
+    "entry_mcap": 110531,
+    "entry_ts": 1797806564.90263,
+    "features": {
+     "age_min": 23.558834838867188,
+     "boosts": 0,
+     "buys_h1": 1356,
+     "buys_h24": 1356,
+     "buys_m5": 565,
+     "change_h1": 352,
+     "change_h24": 352,
+     "change_h6": 352,
+     "change_m5": 67.07,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.11233256736043859,
+     "insiders": 0,
+     "liquidity": 22447.18,
+     "lp_locked_pct": 100,
+     "mcap": 110531,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.0,
+     "score": 77,
+     "sells_h1": 843,
+     "sells_h24": 843,
+     "sells_m5": 415,
+     "top1": 3.6838364378604003,
+     "top10": 19.3705288261056,
+     "top5": 12.3659561487835,
+     "txns_h24": 2199,
+     "vol_h1": 92188.06,
+     "vol_h24": 92188.06,
+     "vol_m5": 44060.99
+    },
+    "id": "1dee0183",
+    "last_mcap": 128638,
+    "missing": 0,
+    "peak_mcap": 140396,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "InkLaunch",
+    "tf": "minute",
+    "token": "r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink",
+    "tp_done": [],
+    "trough_mcap": 102106,
+    "units": 8.775818548642462e-05,
+    "units_left": 8.775818548642462e-05
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80546,5 +80610,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13976
+ "runs": 13978
 }
