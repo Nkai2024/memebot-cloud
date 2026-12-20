@@ -459,15 +459,6 @@
    "profile": "migrated",
    "symbol": "ANGELS"
   },
-  "solana:DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump": {
-   "count": 1,
-   "first_mcap": 58773,
-   "first_ts": 1797133394.6691751,
-   "last_mcap": 58773,
-   "last_ts": 1797133394.6691751,
-   "profile": "migrated",
-   "symbol": "Jo\u00e3o"
-  },
   "solana:Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump": {
    "count": 1,
    "first_mcap": 56660,
@@ -676,7 +667,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 03:34:21 UTC",
+ "last_run": "2026-12-20 03:44:21 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -80326,5 +80317,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13747
+ "runs": 13749
 }
