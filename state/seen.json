@@ -658,10 +658,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 21:42:55 UTC",
+ "last_run": "2026-12-20 21:52:55 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -20538,12 +20538,10 @@
     "trough_mcap": 74919,
     "units": 8.424307165872001e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-20",
-  "positions": {
-   "5c92df02": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797803011.4696755,
     "created_ts": 1797802064.6312814,
     "entry_mcap": 157612,
     "entry_ts": 1797802064.6312814,
@@ -20580,13 +20578,16 @@
      "vol_m5": 86035.5
     },
     "id": "5c92df02",
-    "last_mcap": 202042,
+    "last_mcap": 137297,
     "missing": 0,
     "peak_mcap": 210386,
+    "pnl": 1.2504983992335603,
+    "pnl_pct": 12.504983992335594,
     "profile": "migrated",
-    "realized": 8.791623174631372,
+    "realized": 11.25049839923356,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "AUTISM",
     "tf": "minute",
@@ -20596,10 +20597,11 @@
     ],
     "trough_mcap": 111637,
     "units": 6.154353729411465e-05,
-    "units_left": 1.84630611882344e-05
+    "units_left": 0.0
    },
-   "5d487030": {
+   {
     "chain": "solana",
+    "close_ts": 1797803131.4703455,
     "created_ts": 1797800864.8520892,
     "entry_mcap": 119519,
     "entry_ts": 1797800864.8520892,
@@ -20636,13 +20638,16 @@
      "vol_m5": 41710.93
     },
     "id": "5d487030",
-    "last_mcap": 125615,
+    "last_mcap": 117968,
     "missing": 0,
     "peak_mcap": 169893,
+    "pnl": 2.148315661108274,
+    "pnl_pct": 21.483156611082734,
     "profile": "migrated",
-    "realized": 9.362245884754723,
+    "realized": 12.148315661108274,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ETHCH",
     "tf": "minute",
@@ -20652,9 +20657,11 @@
     ],
     "trough_mcap": 88510,
     "units": 8.115864423229778e-05,
-    "units_left": 2.434759326968934e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-20",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80539,5 +80546,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13965
+ "runs": 13967
 }
