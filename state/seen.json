@@ -252,15 +252,6 @@
    "profile": "migrated",
    "symbol": "SANTARALLY"
   },
-  "solana:8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump": {
-   "count": 1,
-   "first_mcap": 120748,
-   "first_ts": 1797120794.508265,
-   "last_mcap": 120748,
-   "last_ts": 1797120794.508265,
-   "profile": "migrated",
-   "symbol": "BEATMAS"
-  },
   "solana:95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump": {
    "count": 1,
    "first_mcap": 341302,
@@ -712,7 +703,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 00:04:40 UTC",
+ "last_run": "2026-12-20 00:14:40 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20394,21 +20385,23 @@
      "vol_m5": 62338.7
     },
     "id": "451493cd",
-    "last_mcap": 164708,
+    "last_mcap": 234090,
     "missing": 0,
-    "peak_mcap": 195439,
+    "peak_mcap": 253607,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.695097055688695,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "SANTABALLS",
     "tf": "minute",
     "token": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 142123,
     "units": 6.265866530583242e-05,
-    "units_left": 6.265866530583242e-05
+    "units_left": 1.8797599591749728e-05
    },
    "547d019e": {
     "chain": "solana",
@@ -20448,9 +20441,9 @@
      "vol_m5": 40591.67
     },
     "id": "547d019e",
-    "last_mcap": 159692,
+    "last_mcap": 118350,
     "missing": 0,
-    "peak_mcap": 159692,
+    "peak_mcap": 165110,
     "profile": "migrated",
     "realized": 8.78017317827373,
     "size": 10,
@@ -80356,5 +80349,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13705
+ "runs": 13707
 }
