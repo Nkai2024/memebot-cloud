@@ -649,10 +649,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 17:38:26 UTC",
+ "last_run": "2026-12-20 17:48:26 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -20469,12 +20469,10 @@
     "trough_mcap": 149593,
     "units": 5.0322426682299475e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-19",
-  "positions": {
-   "5f65053b": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797789062.5163198,
     "created_ts": 1797775696.060632,
     "entry_mcap": 115143,
     "entry_ts": 1797775696.060632,
@@ -20511,13 +20509,16 @@
      "vol_m5": 43151.82
     },
     "id": "5f65053b",
-    "last_mcap": 134447,
+    "last_mcap": 114182,
     "missing": 0,
     "peak_mcap": 290928,
+    "pnl": 1.7590559313201837,
+    "pnl_pct": 17.590559313201837,
     "profile": "migrated",
-    "realized": 8.959914590552616,
+    "realized": 11.759055931320184,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "KIN3TIQ",
     "tf": "minute",
@@ -20527,9 +20528,11 @@
     ],
     "trough_mcap": 74919,
     "units": 8.424307165872001e-05,
-    "units_left": 2.527292149761601e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-19",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80415,5 +80418,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13916
+ "runs": 13918
 }
