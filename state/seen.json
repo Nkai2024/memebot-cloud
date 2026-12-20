@@ -315,6 +315,15 @@
    "profile": "migrated",
    "symbol": "SANTADOGE"
   },
+  "solana:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": {
+   "count": 1,
+   "first_mcap": 192757,
+   "first_ts": 1797746351.2216702,
+   "last_mcap": 192757,
+   "last_ts": 1797746351.2216702,
+   "profile": "survivor",
+   "symbol": "RATTLE"
+  },
   "solana:AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump": {
    "count": 1,
    "first_mcap": 289215,
@@ -667,11 +676,11 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 05:54:21 UTC",
+ "last_run": "2026-12-20 06:09:21 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -20430,7 +20439,62 @@
    }
   ],
   "last_summary_day": "2026-12-19",
-  "positions": {},
+  "positions": {
+   "9fa65a62": {
+    "chain": "solana",
+    "created_ts": 1797746351.2216878,
+    "entry_mcap": 192757,
+    "entry_ts": 1797746351.2216878,
+    "features": {
+     "age_min": 1701.5948484698931,
+     "boosts": 0,
+     "buys_h1": 378,
+     "buys_h24": 13122,
+     "buys_m5": 135,
+     "change_h1": -3.82,
+     "change_h24": 142,
+     "change_h6": -17.19,
+     "change_m5": -20.49,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.0710929261736264,
+     "insiders": 0,
+     "liquidity": 30774.22,
+     "lp_locked_pct": 100,
+     "mcap": 192757,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.5663875787453968,
+     "score": 82,
+     "sells_h1": 304,
+     "sells_h24": 11255,
+     "sells_m5": 72,
+     "top1": 2.221578607397566,
+     "top10": 15.390130226354604,
+     "top5": 8.951906715499426,
+     "txns_h24": 24377,
+     "vol_h1": 32156.83,
+     "vol_h24": 1167205.89,
+     "vol_m5": 11447.16
+    },
+    "id": "9fa65a62",
+    "last_mcap": 192985,
+    "missing": 0,
+    "peak_mcap": 199384,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "RATTLE",
+    "tf": "hour",
+    "token": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+    "tp_done": [],
+    "trough_mcap": 179510,
+    "units": 5.0322426682299475e-05,
+    "units_left": 5.0322426682299475e-05
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80317,5 +80381,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13775
+ "runs": 13778
 }
