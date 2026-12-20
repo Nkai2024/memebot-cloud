@@ -658,9 +658,9 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 21:28:02 UTC",
+ "last_run": "2026-12-20 21:42:55 UTC",
  "last_summary": {
-  "alerts": 1,
+  "alerts": 0,
   "checked": 1,
   "rejected_safety": 0
  },
@@ -20580,21 +20580,23 @@
      "vol_m5": 86035.5
     },
     "id": "5c92df02",
-    "last_mcap": 172585,
+    "last_mcap": 202042,
     "missing": 0,
-    "peak_mcap": 172585,
+    "peak_mcap": 210386,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.791623174631372,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "AUTISM",
     "tf": "minute",
     "token": "J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump",
-    "tp_done": [],
-    "trough_mcap": 141721,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 111637,
     "units": 6.154353729411465e-05,
-    "units_left": 6.154353729411465e-05
+    "units_left": 1.84630611882344e-05
    },
    "5d487030": {
     "chain": "solana",
@@ -20634,7 +20636,7 @@
      "vol_m5": 41710.93
     },
     "id": "5d487030",
-    "last_mcap": 124727,
+    "last_mcap": 125615,
     "missing": 0,
     "peak_mcap": 169893,
     "profile": "migrated",
@@ -80537,5 +80539,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13962
+ "runs": 13965
 }
