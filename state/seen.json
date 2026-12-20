@@ -117,15 +117,6 @@
    "profile": "migrated",
    "symbol": "SI"
   },
-  "solana:6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo": {
-   "count": 1,
-   "first_mcap": 61787,
-   "first_ts": 1797167853.1994221,
-   "last_mcap": 61787,
-   "last_ts": 1797167853.1994221,
-   "profile": "migrated",
-   "symbol": "FUCKOFF"
-  },
   "solana:6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump": {
    "count": 1,
    "first_mcap": 168043,
@@ -658,7 +649,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 13:13:55 UTC",
+ "last_run": "2026-12-20 13:28:26 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -80368,5 +80359,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13863
+ "runs": 13866
 }
