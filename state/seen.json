@@ -567,15 +567,6 @@
    "profile": "migrated",
    "symbol": "BROKBTC"
   },
-  "solana:Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump": {
-   "count": 1,
-   "first_mcap": 83743,
-   "first_ts": 1797131894.987538,
-   "last_mcap": 83743,
-   "last_ts": 1797131894.987538,
-   "profile": "migrated",
-   "symbol": "CTO"
-  },
   "solana:GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
    "count": 1,
    "first_mcap": 154807,
@@ -685,7 +676,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 03:09:21 UTC",
+ "last_run": "2026-12-20 03:24:21 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -80292,7 +80283,6 @@
   "solana:A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump": 1797622891.8311555,
   "solana:A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump": 1797448768.9448516,
   "solana:AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump": 1797573984.4187915,
-  "solana:AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump": 1797131593.8228402,
   "solana:AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump": 1797537411.9916413,
   "solana:AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump": 1797358613.7619846,
   "solana:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797553912.0856392,
@@ -80336,5 +80326,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13742
+ "runs": 13745
 }
