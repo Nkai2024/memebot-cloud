@@ -558,6 +558,15 @@
    "profile": "migrated",
    "symbol": "DMR"
   },
+  "solana:HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": {
+   "count": 1,
+   "first_mcap": 298582,
+   "first_ts": 1797809564.970978,
+   "last_mcap": 298582,
+   "last_ts": 1797809564.970978,
+   "profile": "survivor",
+   "symbol": "SixM"
+  },
   "solana:HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump": {
    "count": 1,
    "first_mcap": 181229,
@@ -658,10 +667,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 23:17:55 UTC",
+ "last_run": "2026-12-20 23:33:02 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -20721,7 +20730,62 @@
    }
   ],
   "last_summary_day": "2026-12-20",
-  "positions": {},
+  "positions": {
+   "c3ef8fa0": {
+    "chain": "solana",
+    "created_ts": 1797809564.9709964,
+    "entry_mcap": 298582,
+    "entry_ts": 1797809564.9709964,
+    "features": {
+     "age_min": 1731.625866595904,
+     "boosts": 0,
+     "buys_h1": 2969,
+     "buys_h24": 11902,
+     "buys_m5": 1044,
+     "change_h1": 45.63,
+     "change_h24": 9.1,
+     "change_h6": 30.3,
+     "change_m5": -12.49,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.33753843355717883,
+     "insiders": 0,
+     "liquidity": 42506.19,
+     "lp_locked_pct": 100,
+     "mcap": 298582,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.34595323444548914,
+     "score": 81,
+     "sells_h1": 2715,
+     "sells_h24": 10148,
+     "sells_m5": 692,
+     "top1": 3.0049350683086806,
+     "top10": 20.399133528064695,
+     "top5": 11.630380144594788,
+     "txns_h24": 22050,
+     "vol_h1": 314931.43,
+     "vol_h24": 1025104.51,
+     "vol_m5": 84039.6
+    },
+    "id": "c3ef8fa0",
+    "last_mcap": 298582,
+    "missing": 0,
+    "peak_mcap": 298582,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "SixM",
+    "tf": "hour",
+    "token": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+    "tp_done": [],
+    "trough_mcap": 298582,
+    "units": 3.248688802406039e-05,
+    "units_left": 3.248688802406039e-05
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80604,5 +80668,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13984
+ "runs": 13987
 }
