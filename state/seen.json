@@ -658,7 +658,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 22:12:55 UTC",
+ "last_run": "2026-12-20 22:22:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -80546,5 +80546,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13971
+ "runs": 13973
 }
