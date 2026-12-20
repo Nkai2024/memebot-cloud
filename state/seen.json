@@ -405,15 +405,6 @@
    "profile": "migrated",
    "symbol": "BIRD"
   },
-  "solana:C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump": {
-   "count": 1,
-   "first_mcap": 166825,
-   "first_ts": 1797125594.8562293,
-   "last_mcap": 166825,
-   "last_ts": 1797125594.8562293,
-   "profile": "migrated",
-   "symbol": "TRUMPMAS"
-  },
   "solana:CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump": {
    "count": 1,
    "first_mcap": 135919,
@@ -694,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 01:29:40 UTC",
+ "last_run": "2026-12-20 01:44:40 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20436,7 +20427,7 @@
      "vol_m5": 62338.7
     },
     "id": "451493cd",
-    "last_mcap": 202767,
+    "last_mcap": 224660,
     "missing": 0,
     "peak_mcap": 273699,
     "profile": "migrated",
@@ -80345,5 +80336,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13722
+ "runs": 13725
 }
