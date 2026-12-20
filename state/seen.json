@@ -649,10 +649,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 21:08:02 UTC",
+ "last_run": "2026-12-20 21:17:55 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -20571,21 +20571,23 @@
      "vol_m5": 41710.93
     },
     "id": "5d487030",
-    "last_mcap": 127646,
+    "last_mcap": 154938,
     "missing": 0,
-    "peak_mcap": 128407,
+    "peak_mcap": 169893,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.362245884754723,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "ETHCH",
     "tf": "minute",
     "token": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
-    "tp_done": [],
-    "trough_mcap": 119519,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 88510,
     "units": 8.115864423229778e-05,
-    "units_left": 8.115864423229778e-05
+    "units_left": 2.434759326968934e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -80472,5 +80474,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13958
+ "runs": 13960
 }
