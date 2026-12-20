@@ -685,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 02:29:21 UTC",
+ "last_run": "2026-12-20 02:39:21 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20385,12 +20385,10 @@
     "trough_mcap": 52443,
     "units": 9.315100065301732e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-19",
-  "positions": {
-   "451493cd": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797734037.4997578,
     "created_ts": 1797723569.662654,
     "entry_mcap": 154807,
     "entry_ts": 1797723569.662654,
@@ -20427,13 +20425,16 @@
      "vol_m5": 62338.7
     },
     "id": "451493cd",
-    "last_mcap": 228398,
+    "last_mcap": 150086,
     "missing": 0,
     "peak_mcap": 370817,
+    "pnl": 1.431715892046224,
+    "pnl_pct": 14.317158920462237,
     "profile": "migrated",
-    "realized": 8.695097055688695,
+    "realized": 11.431715892046224,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "SANTABALLS",
     "tf": "minute",
@@ -20443,9 +20444,11 @@
     ],
     "trough_mcap": 142123,
     "units": 6.265866530583242e-05,
-    "units_left": 1.8797599591749728e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-19",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80335,5 +80338,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13734
+ "runs": 13736
 }
