@@ -676,10 +676,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 23:42:55 UTC",
+ "last_run": "2026-12-20 23:52:56 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 2,
   "rejected_safety": 1
  },
  "paper": {
@@ -20778,21 +20778,23 @@
      "vol_m5": 130608.36
     },
     "id": "5f92b039",
-    "last_mcap": 490153,
+    "last_mcap": 806613,
     "missing": 0,
-    "peak_mcap": 572445,
+    "peak_mcap": 806613,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.636170645815735,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "MISANTHROPIC",
     "tf": "minute",
     "token": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 457325,
     "units": 1.9143175162026254e-05,
-    "units_left": 1.9143175162026254e-05
+    "units_left": 5.7429525486078776e-06
    },
    "c3ef8fa0": {
     "chain": "solana",
@@ -20832,7 +20834,7 @@
      "vol_m5": 84039.6
     },
     "id": "c3ef8fa0",
-    "last_mcap": 275601,
+    "last_mcap": 241911,
     "missing": 0,
     "peak_mcap": 298582,
     "profile": "survivor",
@@ -20844,7 +20846,7 @@
     "tf": "hour",
     "token": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
     "tp_done": [],
-    "trough_mcap": 272081,
+    "trough_mcap": 233507,
     "units": 3.248688802406039e-05,
     "units_left": 3.248688802406039e-05
    }
@@ -80721,6 +80723,7 @@
   "solana:GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump": 1797672027.7642367,
   "solana:GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump": 1797556584.2906165,
   "solana:Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M": 1797487705.9059494,
+  "solana:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797810765.2316399,
   "solana:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797609817.0687377,
   "solana:HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump": 1797269672.6172934,
   "solana:HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump": 1797532343.4420178,
@@ -80732,5 +80735,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13989
+ "runs": 13991
 }
