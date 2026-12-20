@@ -387,15 +387,6 @@
    "profile": "migrated",
    "symbol": "UPDUCK"
   },
-  "solana:C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump": {
-   "count": 1,
-   "first_mcap": 69719,
-   "first_ts": 1797172053.153278,
-   "last_mcap": 69719,
-   "last_ts": 1797172053.153278,
-   "profile": "migrated",
-   "symbol": "BIRD"
-  },
   "solana:CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump": {
    "count": 1,
    "first_mcap": 135919,
@@ -658,7 +649,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 14:23:26 UTC",
+ "last_run": "2026-12-20 14:33:26 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20520,7 +20511,7 @@
      "vol_m5": 43151.82
     },
     "id": "5f65053b",
-    "last_mcap": 140603,
+    "last_mcap": 130086,
     "missing": 0,
     "peak_mcap": 147808,
     "profile": "migrated",
@@ -80423,5 +80414,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13877
+ "runs": 13879
 }
