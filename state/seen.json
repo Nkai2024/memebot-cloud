@@ -649,7 +649,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 17:08:26 UTC",
+ "last_run": "2026-12-20 17:18:26 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20511,7 +20511,7 @@
      "vol_m5": 43151.82
     },
     "id": "5f65053b",
-    "last_mcap": 152996,
+    "last_mcap": 137095,
     "missing": 0,
     "peak_mcap": 290928,
     "profile": "migrated",
@@ -80416,5 +80416,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13910
+ "runs": 13912
 }
