@@ -658,7 +658,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 12:43:55 UTC",
+ "last_run": "2026-12-20 12:53:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20418,12 +20418,10 @@
     "trough_mcap": 142123,
     "units": 6.265866530583242e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-19",
-  "positions": {
-   "9fa65a62": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797771151.4527583,
     "created_ts": 1797746351.2216878,
     "entry_mcap": 192757,
     "entry_ts": 1797746351.2216878,
@@ -20460,13 +20458,16 @@
      "vol_m5": 11447.16
     },
     "id": "9fa65a62",
-    "last_mcap": 202710,
+    "last_mcap": 149593,
     "missing": 0,
     "peak_mcap": 295143,
+    "pnl": 0.7561148565292051,
+    "pnl_pct": 7.561148565292042,
     "profile": "survivor",
-    "realized": 8.565500969095805,
+    "realized": 10.756114856529205,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "RATTLE",
     "tf": "hour",
@@ -20474,11 +20475,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 179510,
+    "trough_mcap": 149593,
     "units": 5.0322426682299475e-05,
-    "units_left": 1.5096728004689842e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-19",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80365,5 +80368,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13857
+ "runs": 13859
 }
