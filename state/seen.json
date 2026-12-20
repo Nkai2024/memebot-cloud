@@ -18,15 +18,6 @@
    "profile": "migrated",
    "symbol": "BitDog"
   },
-  "solana:3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump": {
-   "count": 1,
-   "first_mcap": 120897,
-   "first_ts": 1797151058.9754016,
-   "last_mcap": 120897,
-   "last_ts": 1797151058.9754016,
-   "profile": "migrated",
-   "symbol": "PULSE"
-  },
   "solana:3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S": {
    "count": 1,
    "first_mcap": 75611,
@@ -676,7 +667,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 08:28:55 UTC",
+ "last_run": "2026-12-20 08:38:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20478,7 +20469,7 @@
      "vol_m5": 11447.16
     },
     "id": "9fa65a62",
-    "last_mcap": 209298,
+    "last_mcap": 213861,
     "missing": 0,
     "peak_mcap": 255968,
     "profile": "survivor",
@@ -80383,5 +80374,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13806
+ "runs": 13808
 }
