@@ -712,7 +712,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-19 23:54:40 UTC",
+ "last_run": "2026-12-20 00:04:40 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20394,7 +20394,7 @@
      "vol_m5": 62338.7
     },
     "id": "451493cd",
-    "last_mcap": 179425,
+    "last_mcap": 164708,
     "missing": 0,
     "peak_mcap": 195439,
     "profile": "migrated",
@@ -20448,21 +20448,23 @@
      "vol_m5": 40591.67
     },
     "id": "547d019e",
-    "last_mcap": 124399,
+    "last_mcap": 159692,
     "missing": 0,
-    "peak_mcap": 127659,
+    "peak_mcap": 159692,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.78017317827373,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "SANTANA",
     "tf": "minute",
     "token": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 104132,
     "units": 9.315100065301732e-05,
-    "units_left": 9.315100065301732e-05
+    "units_left": 2.7945300195905194e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -80354,5 +80356,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13703
+ "runs": 13705
 }
