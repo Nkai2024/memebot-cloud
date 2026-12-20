@@ -667,7 +667,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 22:57:55 UTC",
+ "last_run": "2026-12-20 23:07:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20667,12 +20667,10 @@
     "trough_mcap": 88510,
     "units": 8.115864423229778e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-20",
-  "positions": {
-   "1dee0183": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797807811.50059,
     "created_ts": 1797806564.90263,
     "entry_mcap": 110531,
     "entry_ts": 1797806564.90263,
@@ -20709,13 +20707,16 @@
      "vol_m5": 44060.99
     },
     "id": "1dee0183",
-    "last_mcap": 126186,
+    "last_mcap": 100185,
     "missing": 0,
     "peak_mcap": 143705,
+    "pnl": 1.1215536003474131,
+    "pnl_pct": 11.215536003474135,
     "profile": "migrated",
-    "realized": 8.563065940776795,
+    "realized": 11.121553600347413,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "InkLaunch",
     "tf": "minute",
@@ -20725,9 +20726,11 @@
     ],
     "trough_mcap": 84611,
     "units": 8.775818548642462e-05,
-    "units_left": 2.6327455645927395e-05
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-20",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80605,12 +80608,11 @@
   "solana:HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump": 1797532343.4420178,
   "solana:JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump": 1797539511.9536653,
   "solana:JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": 1797497872.4890864,
-  "solana:QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump": 1797203183.0094802,
   "solana:g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump": 1797669927.7073932,
   "solana:iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump": 1797623491.908926,
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13980
+ "runs": 13982
 }
