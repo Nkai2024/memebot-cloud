@@ -667,7 +667,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-20 22:47:55 UTC",
+ "last_run": "2026-12-20 22:57:55 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -20709,21 +20709,23 @@
      "vol_m5": 44060.99
     },
     "id": "1dee0183",
-    "last_mcap": 128638,
+    "last_mcap": 126186,
     "missing": 0,
-    "peak_mcap": 140396,
+    "peak_mcap": 143705,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.563065940776795,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "InkLaunch",
     "tf": "minute",
     "token": "r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink",
-    "tp_done": [],
-    "trough_mcap": 102106,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 84611,
     "units": 8.775818548642462e-05,
-    "units_left": 8.775818548642462e-05
+    "units_left": 2.6327455645927395e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -80610,5 +80612,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 13978
+ "runs": 13980
 }
