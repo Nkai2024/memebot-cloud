@@ -694,7 +694,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 16:57:07 UTC",
+ "last_run": "2026-12-21 17:07:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -21226,12 +21226,10 @@
     "trough_mcap": 21766,
     "units": 0.0001327603197196978,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-20",
-  "positions": {
-   "468563a3": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797872743.1157558,
     "created_ts": 1797870142.38731,
     "entry_mcap": 66052,
     "entry_ts": 1797870142.38731,
@@ -21268,23 +21266,28 @@
      "vol_m5": 67366.87
     },
     "id": "468563a3",
-    "last_mcap": 42401,
+    "last_mcap": 32125,
     "missing": 0,
     "peak_mcap": 83288,
+    "pnl": -5.42384598498153,
+    "pnl_pct": -54.2384598498153,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.57615401501847,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "Library",
     "tf": "minute",
     "token": "2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump",
     "tp_done": [],
-    "trough_mcap": 35551,
+    "trough_mcap": 32125,
     "units": 0.0001468539938230485,
-    "units_left": 0.0001468539938230485
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-20",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -81162,5 +81165,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14196
+ "runs": 14198
 }
