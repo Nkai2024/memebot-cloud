@@ -306,15 +306,6 @@
    "profile": "migrated",
    "symbol": "MIMI"
   },
-  "solana:AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7": {
-   "count": 1,
-   "first_mcap": 108270,
-   "first_ts": 1797225340.8084602,
-   "last_mcap": 108270,
-   "last_ts": 1797225340.8084602,
-   "profile": "migrated",
-   "symbol": "ELON"
-  },
   "solana:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
    "count": 1,
    "first_mcap": 1042135,
@@ -685,7 +676,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 05:12:58 UTC",
+ "last_run": "2026-12-21 05:22:58 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -21023,7 +21014,7 @@
      "vol_m5": 25995.9
     },
     "id": "98fc8b83",
-    "last_mcap": 822563,
+    "last_mcap": 827838,
     "missing": 0,
     "peak_mcap": 1061880,
     "profile": "survivor",
@@ -80921,5 +80912,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14055
+ "runs": 14057
 }
