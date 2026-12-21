@@ -108,15 +108,6 @@
    "profile": "migrated",
    "symbol": "Jesus"
   },
-  "solana:6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump": {
-   "count": 1,
-   "first_mcap": 144892,
-   "first_ts": 1797273579.95399,
-   "last_mcap": 144892,
-   "last_ts": 1797273579.95399,
-   "profile": "migrated",
-   "symbol": "Hamunigiri"
-  },
   "solana:6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump": {
    "count": 1,
    "first_mcap": 132752,
@@ -594,15 +585,6 @@
    "profile": "migrated",
    "symbol": "HAMX"
   },
-  "solana:S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump": {
-   "count": 1,
-   "first_mcap": 131076,
-   "first_ts": 1797273573.4750562,
-   "last_mcap": 131076,
-   "last_ts": 1797273573.4750562,
-   "profile": "migrated",
-   "symbol": "Shitcoiners"
-  },
   "solana:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": {
    "count": 1,
    "first_mcap": 94273,
@@ -658,7 +640,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 18:32:07 UTC",
+ "last_run": "2026-12-21 18:47:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -81127,5 +81109,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14215
+ "runs": 14218
 }
