@@ -43,7 +43,12 @@
         "min_change_m5": -10,
         "min_change_h1": 0,
         "min_buy_sell_ratio_m5": 1.0,
-        "min_buy_sell_ratio_h1": 1.1
+        "min_buy_sell_ratio_h1": 1.1,
+        "max_buy_sell_ratio_h1": 1.8
+      },
+      "anti_rug": {
+        "_note": "v5 (2026-12-21): from 559 v3+v4 trades, these cut rugs from ~16% to ~5% in both periods",
+        "min_top1_pct": 1.6
       }
     },
     "survivor": {
@@ -140,7 +145,7 @@
     "fail_on_rugcheck_danger": true
   },
   "paper": {
-    "version": "v4",
+    "version": "v5",
     "stop_loss_pct": {
       "minute": 50,
       "hour": 30
@@ -160,7 +165,7 @@
         100
       ]
     ],
-    "_note": "v4: INSTANT only (ZONE off); TP1 at 1.3x sells 70%, rest rides with stop at entry",
+    "_note": "v5: anti-rug filters on migrated; INSTANT only (ZONE off); TP1 at 1.3x sells 70%, rest rides with stop at entry",
     "zone_enabled": false
   }
 }
