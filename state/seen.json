@@ -676,7 +676,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 01:42:41 UTC",
+ "last_run": "2026-12-21 01:52:41 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -20954,21 +20954,23 @@
      "vol_m5": 12455.16
     },
     "id": "eeccba27",
-    "last_mcap": 156088,
+    "last_mcap": 155645,
     "missing": 0,
-    "peak_mcap": 156199,
+    "peak_mcap": 170410,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.887395342391992,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "XEXE",
     "tf": "minute",
     "token": "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 112367,
     "units": 7.680856455086785e-05,
-    "units_left": 7.680856455086785e-05
+    "units_left": 2.3042569365260357e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -80856,5 +80858,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14013
+ "runs": 14015
 }
