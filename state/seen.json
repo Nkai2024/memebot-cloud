@@ -153,15 +153,6 @@
    "profile": "survivor",
    "symbol": "Achi"
   },
-  "solana:7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump": {
-   "count": 1,
-   "first_mcap": 153157,
-   "first_ts": 1797251402.433685,
-   "last_mcap": 153157,
-   "last_ts": 1797251402.433685,
-   "profile": "migrated",
-   "symbol": "Inscribe"
-  },
   "solana:7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump": {
    "count": 1,
    "first_mcap": 187305,
@@ -685,7 +676,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 12:22:32 UTC",
+ "last_run": "2026-12-21 12:32:32 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -80981,5 +80972,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14141
+ "runs": 14143
 }
