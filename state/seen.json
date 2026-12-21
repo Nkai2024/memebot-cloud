@@ -676,10 +676,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 02:02:41 UTC",
+ "last_run": "2026-12-21 02:17:41 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -80774,7 +80774,6 @@
   "solana:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797409841.1464586,
   "solana:2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump": 1797625892.031468,
   "solana:35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump": 1797541012.9630876,
-  "solana:3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump": 1797214584.274722,
   "solana:3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump": 1797550912.027276,
   "solana:3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump": 1797626791.8967335,
   "solana:3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump": 1797217583.1036355,
@@ -80861,5 +80860,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14017
+ "runs": 14020
 }
