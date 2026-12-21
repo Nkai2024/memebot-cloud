@@ -180,15 +180,6 @@
    "profile": "migrated",
    "symbol": "XDOGE"
   },
-  "solana:8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": {
-   "count": 1,
-   "first_mcap": 176585,
-   "first_ts": 1797268173.720149,
-   "last_mcap": 176585,
-   "last_ts": 1797268173.720149,
-   "profile": "migrated",
-   "symbol": "BEIGHTS"
-  },
   "solana:8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump": {
    "count": 1,
    "first_mcap": 93230,
@@ -694,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 17:07:07 UTC",
+ "last_run": "2026-12-21 17:17:07 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -81165,5 +81156,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14198
+ "runs": 14200
 }
