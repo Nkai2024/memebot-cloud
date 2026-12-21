@@ -135,15 +135,6 @@
    "profile": "migrated",
    "symbol": "Anthropug"
   },
-  "solana:7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump": {
-   "count": 1,
-   "first_mcap": 142169,
-   "first_ts": 1797266373.7173715,
-   "last_mcap": 142169,
-   "last_ts": 1797266373.7173715,
-   "profile": "migrated",
-   "symbol": "2FRENS"
-  },
   "solana:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": {
    "count": 1,
    "first_mcap": 69820,
@@ -703,7 +694,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 16:32:32 UTC",
+ "last_run": "2026-12-21 16:42:32 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -21277,7 +21268,7 @@
      "vol_m5": 67366.87
     },
     "id": "468563a3",
-    "last_mcap": 53551,
+    "last_mcap": 59516,
     "missing": 0,
     "peak_mcap": 83288,
     "profile": "migrated",
@@ -81171,5 +81162,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14191
+ "runs": 14193
 }
