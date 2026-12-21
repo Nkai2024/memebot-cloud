@@ -1,5 +1,14 @@
 {
  "alerts": {
+  "bsc:0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777": {
+   "count": 1,
+   "first_mcap": 150142,
+   "first_ts": 1797857855.2480798,
+   "last_mcap": 150142,
+   "last_ts": 1797857855.2480798,
+   "profile": "survivor",
+   "symbol": "GOAT"
+  },
   "solana:3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S": {
    "count": 1,
    "first_mcap": 75611,
@@ -676,7 +685,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 12:52:33 UTC",
+ "last_run": "2026-12-21 13:02:32 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -21093,7 +21102,62 @@
    }
   ],
   "last_summary_day": "2026-12-20",
-  "positions": {},
+  "positions": {
+   "06661c45": {
+    "chain": "bsc",
+    "created_ts": 1797857855.2480996,
+    "entry_mcap": 150142,
+    "entry_ts": 1797857855.2480996,
+    "features": {
+     "age_min": 8623.895026671886,
+     "boosts": 10,
+     "buys_h1": 35,
+     "buys_h24": 844,
+     "buys_m5": 5,
+     "change_h1": 11.61,
+     "change_h24": 29.39,
+     "change_h6": 48.97,
+     "change_m5": 3.6,
+     "creator_pct": 0.0,
+     "dex": "pancakeswap",
+     "first_candle_share": 0.4358288058967126,
+     "insiders": null,
+     "liquidity": 31400.08,
+     "lp_locked_pct": 100.0,
+     "mcap": 150142,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2056281862252936,
+     "score": 72,
+     "sells_h1": 22,
+     "sells_h24": 588,
+     "sells_m5": 1,
+     "top1": 2.21308289186122,
+     "top10": 14.957275447713906,
+     "top5": 9.37166822876889,
+     "txns_h24": 1432,
+     "vol_h1": 4062.71,
+     "vol_h24": 113805.25,
+     "vol_m5": 603.84
+    },
+    "id": "06661c45",
+    "last_mcap": 150557,
+    "missing": 0,
+    "peak_mcap": 150557,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "GOAT",
+    "tf": "hour",
+    "token": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
+    "tp_done": [],
+    "trough_mcap": 150140,
+    "units": 6.460550678690839e-05,
+    "units_left": 6.460550678690839e-05
+   }
+  },
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80972,5 +81036,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14147
+ "runs": 14149
 }
