@@ -676,11 +676,11 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 00:47:43 UTC",
+ "last_run": "2026-12-21 00:57:41 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 3,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -20794,12 +20794,10 @@
     "trough_mcap": 205299,
     "units": 3.248688802406039e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-20",
-  "positions": {
-   "1b897a82": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797814337.4161074,
     "created_ts": 1797812251.0888698,
     "entry_mcap": 132191,
     "entry_ts": 1797812251.0888698,
@@ -20836,24 +20834,28 @@
      "vol_m5": 9006.44
     },
     "id": "1b897a82",
-    "last_mcap": 85987,
+    "last_mcap": 11865,
     "missing": 0,
     "peak_mcap": 161258,
+    "pnl": -9.15548119766096,
+    "pnl_pct": -91.55481197660961,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 0.8445188023390398,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "PUMPMAS",
     "tf": "minute",
     "token": "5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump",
     "tp_done": [],
-    "trough_mcap": 85987,
+    "trough_mcap": 11865,
     "units": 7.337867177039284e-05,
-    "units_left": 7.337867177039284e-05
+    "units_left": 0.0
    },
-   "5f92b039": {
+   {
     "chain": "solana",
+    "close_ts": 1797814577.4156423,
     "created_ts": 1797809864.7051823,
     "entry_mcap": 506708,
     "entry_ts": 1797809864.7051823,
@@ -20890,13 +20892,16 @@
      "vol_m5": 130608.36
     },
     "id": "5f92b039",
-    "last_mcap": 578925,
+    "last_mcap": 501889,
     "missing": 0,
     "peak_mcap": 906728,
+    "pnl": 1.4320256161339469,
+    "pnl_pct": 14.320256161339472,
     "profile": "migrated",
-    "realized": 8.636170645815735,
+    "realized": 11.432025616133947,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "MISANTHROPIC",
     "tf": "minute",
@@ -20906,9 +20911,11 @@
     ],
     "trough_mcap": 457325,
     "units": 1.9143175162026254e-05,
-    "units_left": 5.7429525486078776e-06
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-20",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -80793,5 +80800,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14002
+ "runs": 14004
 }
