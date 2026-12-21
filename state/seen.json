@@ -18,6 +18,15 @@
    "profile": "migrated",
    "symbol": "Library"
   },
+  "solana:2z4xS54SusXQ6rC1uQoXeWMFEivKG93DC6oBUH9fpump": {
+   "count": 1,
+   "first_mcap": 107653,
+   "first_ts": 1797889316.6777828,
+   "last_mcap": 107653,
+   "last_ts": 1797889316.6777828,
+   "profile": "migrated",
+   "symbol": "PEPEC"
+  },
   "solana:3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S": {
    "count": 1,
    "first_mcap": 75611,
@@ -233,15 +242,6 @@
    "last_ts": 1797373613.8431778,
    "profile": "migrated",
    "symbol": "BitBalls"
-  },
-  "solana:9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump": {
-   "count": 1,
-   "first_mcap": 57588,
-   "first_ts": 1797283740.042607,
-   "last_mcap": 57588,
-   "last_ts": 1797283740.042607,
-   "profile": "migrated",
-   "symbol": "entropy"
   },
   "solana:A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump": {
    "count": 1,
@@ -658,10 +658,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 21:27:07 UTC",
+ "last_run": "2026-12-21 21:42:13 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -21348,7 +21348,7 @@
      "vol_m5": 91480.84
     },
     "id": "0b085c76",
-    "last_mcap": 515117,
+    "last_mcap": 467096,
     "missing": 0,
     "peak_mcap": 550243,
     "profile": "migrated",
@@ -21404,7 +21404,7 @@
      "vol_m5": 631
     },
     "id": "17fc9655",
-    "last_mcap": 74106,
+    "last_mcap": 69353,
     "missing": 0,
     "peak_mcap": 84852,
     "profile": "migrated",
@@ -21458,7 +21458,7 @@
      "vol_m5": 13182.05
     },
     "id": "262be6b5",
-    "last_mcap": 114006,
+    "last_mcap": 81597,
     "missing": 0,
     "peak_mcap": 137137,
     "profile": "migrated",
@@ -21470,9 +21470,63 @@
     "tf": "minute",
     "token": "FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump",
     "tp_done": [],
-    "trough_mcap": 78164,
+    "trough_mcap": 67499,
     "units": 7.957603202730195e-05,
     "units_left": 7.957603202730195e-05
+   },
+   "885caf09": {
+    "chain": "solana",
+    "created_ts": 1797889316.6778028,
+    "entry_mcap": 107653,
+    "entry_ts": 1797889316.6778028,
+    "features": {
+     "age_min": 34.48949445883433,
+     "boosts": 0,
+     "buys_h1": 9164,
+     "buys_h24": 9164,
+     "buys_m5": 1284,
+     "change_h1": 135,
+     "change_h24": 135,
+     "change_h6": 135,
+     "change_m5": -5.37,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.4626938799657744,
+     "insiders": 0,
+     "liquidity": 20346.04,
+     "lp_locked_pct": 100,
+     "mcap": 107653,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.4715288258966516,
+     "score": 72,
+     "sells_h1": 1964,
+     "sells_h24": 1964,
+     "sells_m5": 255,
+     "top1": 1.4890297750237649,
+     "top10": 14.135827393025451,
+     "top5": 7.244148201478555,
+     "txns_h24": 11128,
+     "vol_h1": 251963.03,
+     "vol_h24": 251963.03,
+     "vol_m5": 5569.87
+    },
+    "id": "885caf09",
+    "last_mcap": 107653,
+    "missing": 0,
+    "peak_mcap": 107653,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "PEPEC",
+    "tf": "minute",
+    "token": "2z4xS54SusXQ6rC1uQoXeWMFEivKG93DC6oBUH9fpump",
+    "tp_done": [],
+    "trough_mcap": 107653,
+    "units": 9.010431664700472e-05,
+    "units_left": 9.010431664700472e-05
    }
   },
   "started_ts": 1795504739.2823005,
@@ -81358,5 +81412,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14250
+ "runs": 14253
 }
