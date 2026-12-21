@@ -694,7 +694,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 16:02:32 UTC",
+ "last_run": "2026-12-21 16:12:32 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -21168,12 +21168,10 @@
     "trough_mcap": 126820,
     "units": 6.460550678690839e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-20",
-  "positions": {
-   "fcd5fc21": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1797868988.7802153,
     "created_ts": 1797868642.2500925,
     "entry_mcap": 73064,
     "entry_ts": 1797868642.2500925,
@@ -21210,23 +21208,28 @@
      "vol_m5": 29718.33
     },
     "id": "fcd5fc21",
-    "last_mcap": 37823,
+    "last_mcap": 21766,
     "missing": 0,
     "peak_mcap": 75215,
+    "pnl": -7.197028714551626,
+    "pnl_pct": -71.97028714551627,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 2.8029712854483737,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "QBIT",
     "tf": "minute",
     "token": "Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump",
     "tp_done": [],
-    "trough_mcap": 37823,
+    "trough_mcap": 21766,
     "units": 0.0001327603197196978,
-    "units_left": 0.0001327603197196978
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-20",
+  "positions": {},
   "started_ts": 1795504739.2823005,
   "version": "v4"
  },
@@ -81104,5 +81107,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14185
+ "runs": 14187
 }
