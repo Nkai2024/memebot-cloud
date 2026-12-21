@@ -290,7 +290,7 @@ def test_recovery_skipped_on_version_switch(tmp_path, monkeypatch):
 
 def test_v4_zone_off_and_survivor_profile():
     cfg = M.load_config()
-    assert cfg["paper"]["version"] == "v4" and cfg["paper"]["zone_enabled"] is False
+    assert cfg["paper"]["zone_enabled"] is False
     surv = cfg["profiles"]["survivor"]
     assert surv["enabled"] and surv["chart_timeframe"] == "hour"
     # zone off: an alert opens only the INSTANT position, even when a zone exists
@@ -313,6 +313,22 @@ def test_v4_zone_off_and_survivor_profile():
     s = sources.snapshot_from_pair("solana", pair("solana", SOL_TOKEN, "NEW", 30, 600_000, 90_000,
                                                   5_000, 40_000, 400_000, "raydium"))
     assert "age" in scorer.market_gate(s, surv, {"raydium"})
+
+
+def test_v5_anti_rug_filters():
+    cfg = M.load_config()
+    assert cfg["paper"]["version"] == "v5"
+    mig = cfg["profiles"]["migrated"]
+    # one-sided buying in the last hour (2.5x more buys than sells) is skipped
+    p = pair("solana", SOL_TOKEN, "HYPE", 30, 150_000, 40_000, 25_000, 60_000, 200_000, "pumpswap")
+    p["txns"]["h1"] = {"buys": 250, "sells": 100}
+    fails = scorer.market_gate(sources.snapshot_from_pair("solana", p), mig, {"pumpswap"})
+    assert any("one-sided" in f for f in fails), fails
+    # holders 'too evenly spread' (largest wallet under 1.6%) is skipped; 2.4% passes
+    assert scorer.anti_rug_gate({"top1": 1.2, "top10": 9}, mig["anti_rug"])
+    assert scorer.anti_rug_gate({"top1": 2.4, "top10": 15}, mig["anti_rug"]) == []
+    assert scorer.anti_rug_gate({"top1": None}, mig["anti_rug"])          # unknown fails
+    assert scorer.anti_rug_gate({"top1": 0.5}, None) == []                # profile without rules
 
 
 if __name__ == "__main__":
