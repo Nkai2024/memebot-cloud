@@ -639,6 +639,15 @@
    "profile": "migrated",
    "symbol": "InkLaunch"
   },
+  "solana:s24NkrzaWRSLv1QS3er7PSvK6VpshgTpmUbTbAUpump": {
+   "count": 1,
+   "first_mcap": 78233,
+   "first_ts": 1797886017.1996803,
+   "last_mcap": 78233,
+   "last_ts": 1797886017.1996803,
+   "profile": "migrated",
+   "symbol": "DEGENSANTA"
+  },
   "solana:y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump": {
    "count": 1,
    "first_mcap": 85711,
@@ -649,11 +658,11 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-21 20:37:07 UTC",
+ "last_run": "2026-12-21 20:47:14 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "alerts": 1,
+  "checked": 2,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -21339,9 +21348,9 @@
      "vol_m5": 91480.84
     },
     "id": "0b085c76",
-    "last_mcap": 377975,
+    "last_mcap": 429275,
     "missing": 0,
-    "peak_mcap": 537932,
+    "peak_mcap": 550243,
     "profile": "migrated",
     "realized": 8.78538739363791,
     "size": 10,
@@ -21356,6 +21365,60 @@
     "trough_mcap": 213892,
     "units": 4.534998971443532e-05,
     "units_left": 1.3604996914330601e-05
+   },
+   "17fc9655": {
+    "chain": "solana",
+    "created_ts": 1797886017.1996984,
+    "entry_mcap": 78233,
+    "entry_ts": 1797886017.1996984,
+    "features": {
+     "age_min": 46.459033425649004,
+     "boosts": 0,
+     "buys_h1": 587,
+     "buys_h24": 587,
+     "buys_m5": 46,
+     "change_h1": 173,
+     "change_h24": 173,
+     "change_h6": 173,
+     "change_m5": 2.36,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.7290459932564877,
+     "insiders": 0,
+     "liquidity": 16952.38,
+     "lp_locked_pct": 100,
+     "mcap": 78233,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.08519978343067836,
+     "score": 70,
+     "sells_h1": 530,
+     "sells_h24": 530,
+     "sells_m5": 24,
+     "top1": 1.1131672096355005,
+     "top10": 10.053887409676657,
+     "top5": 5.177519441719575,
+     "txns_h24": 1117,
+     "vol_h1": 110748.76,
+     "vol_h24": 110748.76,
+     "vol_m5": 631
+    },
+    "id": "17fc9655",
+    "last_mcap": 78233,
+    "missing": 0,
+    "peak_mcap": 78233,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "DEGENSANTA",
+    "tf": "minute",
+    "token": "s24NkrzaWRSLv1QS3er7PSvK6VpshgTpmUbTbAUpump",
+    "tp_done": [],
+    "trough_mcap": 78233,
+    "units": 0.00012398859816190099,
+    "units_left": 0.00012398859816190099
    }
   },
   "started_ts": 1795504739.2823005,
@@ -81229,6 +81292,7 @@
   "solana:GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump": 1797556584.2906165,
   "solana:Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M": 1797487705.9059494,
   "solana:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797810765.2316399,
+  "solana:HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump": 1797886015.5416715,
   "solana:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797609817.0687377,
   "solana:HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump": 1797532343.4420178,
   "solana:JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump": 1797539511.9536653,
@@ -81239,5 +81303,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14240
+ "runs": 14242
 }
