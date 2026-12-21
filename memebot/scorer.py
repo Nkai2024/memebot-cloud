@@ -57,6 +57,27 @@ def momentum_gate(s, m):
             r = _ratio(s.get(f"buys_{win}", 0), s.get(f"sells_{win}", 0))
             if r is None or r < m[key]:
                 fails.append(f"buy/sell {win} {r if r is None else round(r, 2)} < {m[key]}")
+        key = f"max_buy_sell_ratio_{win}"
+        if m.get(key) is not None:
+            r = _ratio(s.get(f"buys_{win}", 0), s.get(f"sells_{win}", 0))
+            if r is None or r > m[key]:
+                fails.append(f"buy/sell {win} {r if r is None else round(r, 2)} > {m[key]} (one-sided buying)")
+    return fails
+
+
+def anti_rug_gate(sf, rules):
+    """v5: rug warning signs found in 559 v3+v4 paper trades (profile setting "anti_rug").
+    Coins where no wallet held at least ~1.6% rugged about 3x as often: the supply looked
+    'too evenly spread', which is typical of a dev splitting tokens over many wallets."""
+    fails = []
+    if not rules:
+        return fails
+    lo = rules.get("min_top1_pct")
+    if lo is not None and (sf.get("top1") is None or sf["top1"] < lo):
+        fails.append(f"largest holder {sf.get('top1')}% < {lo}% (supply looks split over many wallets)")
+    lo = rules.get("min_top10_pct")
+    if lo is not None and (sf.get("top10") is None or sf["top10"] < lo):
+        fails.append(f"top10 {sf.get('top10')}% < {lo}%")
     return fails
 
 
