@@ -81,6 +81,15 @@ def run(cfg, dry_run=False):
                     rejected[key] = time.time()
                 print(f"  ✗ {s['symbol']} ({chain}) safety: {'; '.join(fails)}")
                 continue
+            # 2b) v5 rug warning signs, per profile
+            for name, prof in list(matched):
+                why = scorer.anti_rug_gate(sf, prof.get("anti_rug"))
+                if why:
+                    matched.remove((name, prof))
+                    print(f"  ✗ {s['symbol']} ({chain}) {name} rug signs: {'; '.join(why)}")
+            if not matched:
+                rejected_safety += 1
+                continue
             # 3) score and pick best matching profile
             best = max(((scorer.score(s, sf, prof), name, prof) for name, prof in matched),
                        key=lambda t: t[0])
