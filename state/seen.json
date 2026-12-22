@@ -658,10 +658,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-22 17:16:19 UTC",
+ "last_run": "2026-12-22 17:26:19 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -1061,7 +1061,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2269638,
+    "last_mcap": 2253639,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -1117,7 +1117,7 @@
      "vol_m5": 3677.33
     },
     "id": "24cabd4e",
-    "last_mcap": 983811,
+    "last_mcap": 968720,
     "missing": 0,
     "peak_mcap": 1256041,
     "profile": "survivor",
@@ -1129,7 +1129,7 @@
     "tf": "hour",
     "token": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
     "tp_done": [],
-    "trough_mcap": 927309,
+    "trough_mcap": 923115,
     "units": 8.267280320463648e-06,
     "units_left": 8.267280320463648e-06
    },
@@ -1171,7 +1171,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 404029,
+    "last_mcap": 409766,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -81959,5 +81959,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14488
+ "runs": 14490
 }
