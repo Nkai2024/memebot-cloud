@@ -640,7 +640,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-22 08:31:13 UTC",
+ "last_run": "2026-12-22 08:41:13 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -865,9 +865,9 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1250762,
+    "last_mcap": 1367279,
     "missing": 0,
-    "peak_mcap": 1250762,
+    "peak_mcap": 1367279,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -919,7 +919,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 931981,
+    "last_mcap": 911346,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -81707,5 +81707,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14383
+ "runs": 14385
 }
