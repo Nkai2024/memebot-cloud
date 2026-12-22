@@ -658,7 +658,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-22 10:41:43 UTC",
+ "last_run": "2026-12-22 10:51:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -941,9 +941,9 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1664822,
+    "last_mcap": 1751063,
     "missing": 0,
-    "peak_mcap": 1670792,
+    "peak_mcap": 1811384,
     "profile": "survivor",
     "realized": 8.660768335111479,
     "size": 10,
@@ -997,7 +997,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 778695,
+    "last_mcap": 790037,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -1054,21 +1054,23 @@
      "vol_m5": 9008.06
     },
     "id": "9f00b85c",
-    "last_mcap": 801211,
+    "last_mcap": 787176,
     "missing": 0,
-    "peak_mcap": 813924,
+    "peak_mcap": 857095,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 8.663593703471586,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "Cheese",
     "tf": "hour",
     "token": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 624827,
     "units": 1.5351210371720853e-05,
-    "units_left": 1.5351210371720853e-05
+    "units_left": 4.605363111516257e-06
    }
   },
   "started_ts": 1797891370.8394597,
@@ -81840,5 +81842,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14409
+ "runs": 14411
 }
