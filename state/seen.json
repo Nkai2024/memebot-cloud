@@ -27,6 +27,15 @@
    "profile": "migrated",
    "symbol": "PEPEC"
   },
+  "solana:31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": {
+   "count": 1,
+   "first_mcap": 94209,
+   "first_ts": 1797916282.627167,
+   "last_mcap": 94209,
+   "last_ts": 1797916282.627167,
+   "profile": "migrated",
+   "symbol": "Loom"
+  },
   "solana:3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump": {
    "count": 1,
    "first_mcap": 158850,
@@ -622,10 +631,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-22 05:01:13 UTC",
+ "last_run": "2026-12-22 05:11:34 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -789,7 +798,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 1279398,
+    "last_mcap": 1153566,
     "missing": 0,
     "peak_mcap": 1279398,
     "profile": "migrated",
@@ -806,6 +815,60 @@
     "trough_mcap": 266436,
     "units": 3.6406491615247185e-05,
     "units_left": 1.0921947484574156e-05
+   },
+   "e8e68688": {
+    "chain": "solana",
+    "created_ts": 1797916282.6271963,
+    "entry_mcap": 94209,
+    "entry_ts": 1797916282.6271963,
+    "features": {
+     "age_min": 26.21223938067754,
+     "boosts": 0,
+     "buys_h1": 3477,
+     "buys_h24": 3477,
+     "buys_m5": 651,
+     "change_h1": 280,
+     "change_h24": 280,
+     "change_h6": 280,
+     "change_m5": 4.84,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.06635143918354482,
+     "insiders": 0,
+     "liquidity": 19397.71,
+     "lp_locked_pct": 100,
+     "mcap": 94209,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2030343259014554,
+     "score": 73,
+     "sells_h1": 2644,
+     "sells_h24": 2644,
+     "sells_m5": 437,
+     "top1": 3.6064622489663285,
+     "top10": 21.27339470657717,
+     "top5": 12.491049833322375,
+     "txns_h24": 6121,
+     "vol_h1": 195038.96,
+     "vol_h24": 195038.96,
+     "vol_m5": 38157.4
+    },
+    "id": "e8e68688",
+    "last_mcap": 81325,
+    "missing": 0,
+    "peak_mcap": 94209,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "Loom",
+    "tf": "minute",
+    "token": "31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT",
+    "tp_done": [],
+    "trough_mcap": 79396,
+    "units": 0.00010296256196329437,
+    "units_left": 0.00010296256196329437
    }
   },
   "started_ts": 1797891370.8394597,
@@ -81575,5 +81638,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14341
+ "runs": 14343
 }
