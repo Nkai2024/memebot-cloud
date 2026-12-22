@@ -585,15 +585,6 @@
    "profile": "migrated",
    "symbol": "AUTISM"
   },
-  "solana:KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump": {
-   "count": 1,
-   "first_mcap": 415251,
-   "first_ts": 1797343344.4468646,
-   "last_mcap": 415251,
-   "last_ts": 1797343344.4468646,
-   "profile": "survivor",
-   "symbol": "UEI"
-  },
   "solana:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": {
    "count": 1,
    "first_mcap": 94273,
@@ -658,7 +649,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-22 14:01:43 UTC",
+ "last_run": "2026-12-22 14:11:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -941,7 +932,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2280883,
+    "last_mcap": 2187199,
     "missing": 0,
     "peak_mcap": 2857501,
     "profile": "survivor",
@@ -997,7 +988,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 826526,
+    "last_mcap": 756016,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -1054,7 +1045,7 @@
      "vol_m5": 9008.06
     },
     "id": "9f00b85c",
-    "last_mcap": 698734,
+    "last_mcap": 695609,
     "missing": 0,
     "peak_mcap": 857095,
     "profile": "survivor",
@@ -81845,5 +81836,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14449
+ "runs": 14451
 }
