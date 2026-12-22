@@ -658,7 +658,7 @@
    "symbol": "DEGENSANTA"
   }
  },
- "last_run": "2026-12-22 19:06:19 UTC",
+ "last_run": "2026-12-22 19:16:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1179,7 +1179,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2806343,
+    "last_mcap": 2607879,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -1235,7 +1235,7 @@
      "vol_m5": 3677.33
     },
     "id": "24cabd4e",
-    "last_mcap": 887011,
+    "last_mcap": 857560,
     "missing": 0,
     "peak_mcap": 1256041,
     "profile": "survivor",
@@ -1247,7 +1247,7 @@
     "tf": "hour",
     "token": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
     "tp_done": [],
-    "trough_mcap": 866637,
+    "trough_mcap": 850093,
     "units": 8.267280320463648e-06,
     "units_left": 8.267280320463648e-06
    },
@@ -1289,7 +1289,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 418932,
+    "last_mcap": 394206,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -82017,7 +82017,6 @@
   "solana:6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump": 1797661227.695585,
   "solana:74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump": 1797372712.7512398,
   "solana:7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump": 1797746050.1318376,
-  "solana:7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC": 1797361612.536395,
   "solana:7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx": 1797521243.3997447,
   "solana:7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump": 1797444268.9308887,
   "solana:7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": 1797467037.1701765,
@@ -82076,5 +82075,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14510
+ "runs": 14512
 }
