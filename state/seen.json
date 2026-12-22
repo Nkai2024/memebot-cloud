@@ -324,15 +324,6 @@
    "profile": "survivor",
    "symbol": "BROK"
   },
-  "solana:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": {
-   "count": 1,
-   "first_mcap": 495835,
-   "first_ts": 1797365813.7977867,
-   "last_mcap": 495835,
-   "last_ts": 1797365813.7977867,
-   "profile": "survivor",
-   "symbol": "NOVA"
-  },
   "solana:As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump": {
    "count": 1,
    "first_mcap": 114032,
@@ -658,7 +649,7 @@
    "symbol": "DEGENSANTA"
   }
  },
- "last_run": "2026-12-22 20:11:19 UTC",
+ "last_run": "2026-12-22 20:26:08 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1237,7 +1228,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2003104,
+    "last_mcap": 1914609,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -1293,7 +1284,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 473350,
+    "last_mcap": 476861,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -82079,5 +82070,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14523
+ "runs": 14526
 }
