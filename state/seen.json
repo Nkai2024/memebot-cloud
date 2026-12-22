@@ -81,6 +81,15 @@
    "profile": "migrated",
    "symbol": "Pilly"
   },
+  "solana:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": {
+   "count": 1,
+   "first_mcap": 631872,
+   "first_ts": 1797933392.8779511,
+   "last_mcap": 631872,
+   "last_ts": 1797933392.8779511,
+   "profile": "survivor",
+   "symbol": "Cheese"
+  },
   "solana:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
    "count": 2,
    "first_mcap": 2067164,
@@ -640,10 +649,10 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-22 09:46:43 UTC",
+ "last_run": "2026-12-22 09:56:50 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 1,
+  "alerts": 1,
+  "checked": 2,
   "rejected_safety": 0
  },
  "paper": {
@@ -865,7 +874,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1570732,
+    "last_mcap": 1516364,
     "missing": 0,
     "peak_mcap": 1570732,
     "profile": "survivor",
@@ -921,7 +930,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 878593,
+    "last_mcap": 858580,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -939,6 +948,60 @@
     "trough_mcap": 266436,
     "units": 3.6406491615247185e-05,
     "units_left": 5.460973742287078e-06
+   },
+   "9f00b85c": {
+    "chain": "solana",
+    "created_ts": 1797933392.8779712,
+    "entry_mcap": 631872,
+    "entry_ts": 1797933392.8779712,
+    "features": {
+     "age_min": 2390.243779627482,
+     "boosts": 0,
+     "buys_h1": 522,
+     "buys_h24": 22076,
+     "buys_m5": 206,
+     "change_h1": 17.93,
+     "change_h24": 1.91,
+     "change_h6": -9.62,
+     "change_m5": 6.13,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.013394624321338464,
+     "insiders": 0,
+     "liquidity": 57258.91,
+     "lp_locked_pct": 100,
+     "mcap": 631872,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.6063848247116561,
+     "score": 81,
+     "sells_h1": 477,
+     "sells_h24": 18266,
+     "sells_m5": 125,
+     "top1": 2.805861641642542,
+     "top10": 21.57544948432119,
+     "top5": 11.90994117088889,
+     "txns_h24": 40342,
+     "vol_h1": 31348,
+     "vol_h24": 1811884.49,
+     "vol_m5": 9008.06
+    },
+    "id": "9f00b85c",
+    "last_mcap": 647346,
+    "missing": 0,
+    "peak_mcap": 664733,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "Cheese",
+    "tf": "hour",
+    "token": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+    "tp_done": [],
+    "trough_mcap": 624827,
+    "units": 1.5351210371720853e-05,
+    "units_left": 1.5351210371720853e-05
    }
   },
   "started_ts": 1797891370.8394597,
@@ -81709,5 +81772,5 @@
   "solana:tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc": 1797348443.4852898,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14398
+ "runs": 14400
 }
