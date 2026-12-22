@@ -658,7 +658,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-22 16:01:19 UTC",
+ "last_run": "2026-12-22 16:11:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1061,7 +1061,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2138115,
+    "last_mcap": 2524117,
     "missing": 0,
     "peak_mcap": 2857501,
     "profile": "survivor",
@@ -1117,7 +1117,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 623889,
+    "last_mcap": 485939,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -81832,7 +81832,6 @@
   "solana:4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump": 1797563184.251143,
   "solana:4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump": 1797561684.237152,
   "solana:5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump": 1797754123.9528806,
-  "solana:5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump": 1797350543.4602182,
   "solana:5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump": 1797814052.8340316,
   "solana:5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump": 1797726568.958418,
   "solana:5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": 1797564684.3394368,
@@ -81907,5 +81906,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14473
+ "runs": 14475
 }
