@@ -270,6 +270,15 @@
    "profile": "migrated",
    "symbol": "BitBalls"
   },
+  "solana:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": {
+   "count": 1,
+   "first_mcap": 1173300,
+   "first_ts": 1797956770.4553258,
+   "last_mcap": 1173300,
+   "last_ts": 1797956770.4553258,
+   "profile": "survivor",
+   "symbol": "BANTHROPIC"
+  },
   "solana:A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump": {
    "count": 1,
    "first_mcap": 92551,
@@ -658,7 +667,7 @@
    "symbol": "TWOX"
   }
  },
- "last_run": "2026-12-22 16:21:19 UTC",
+ "last_run": "2026-12-22 16:31:19 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1061,9 +1070,9 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2824536,
+    "last_mcap": 2700698,
     "missing": 0,
-    "peak_mcap": 2862266,
+    "peak_mcap": 2872009,
     "profile": "survivor",
     "realized": 8.660768335111479,
     "size": 10,
@@ -1078,6 +1087,60 @@
     "trough_mcap": 1161321,
     "units": 8.352557131060232e-06,
     "units_left": 2.5057671393180695e-06
+   },
+   "24cabd4e": {
+    "chain": "solana",
+    "created_ts": 1797956770.4553423,
+    "entry_mcap": 1173300,
+    "entry_ts": 1797956770.4553423,
+    "features": {
+     "age_min": 2470.194309226672,
+     "boosts": 100,
+     "buys_h1": 14366,
+     "buys_h24": 169718,
+     "buys_m5": 1035,
+     "change_h1": 7.18,
+     "change_h24": 3.03,
+     "change_h6": 198,
+     "change_m5": -1.96,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.06690068195108283,
+     "insiders": 0,
+     "liquidity": 76541.17,
+     "lp_locked_pct": 100,
+     "mcap": 1173300,
+     "n_socials": 2,
+     "n_warn": 1,
+     "retracement_now": 0.6559532509436395,
+     "score": 74,
+     "sells_h1": 3981,
+     "sells_h24": 103330,
+     "sells_m5": 322,
+     "top1": 0.44385194169988573,
+     "top10": 4.420501041338463,
+     "top5": 2.214289712898343,
+     "txns_h24": 273048,
+     "vol_h1": 51859.05,
+     "vol_h24": 2149381.12,
+     "vol_m5": 3677.33
+    },
+    "id": "24cabd4e",
+    "last_mcap": 1173017,
+    "missing": 0,
+    "peak_mcap": 1173527,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "BANTHROPIC",
+    "tf": "hour",
+    "token": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
+    "tp_done": [],
+    "trough_mcap": 1105134,
+    "units": 8.267280320463648e-06,
+    "units_left": 8.267280320463648e-06
    },
    "9c205601": {
     "chain": "solana",
@@ -1117,7 +1180,7 @@
      "vol_m5": 240670.62
     },
     "id": "9c205601",
-    "last_mcap": 471630,
+    "last_mcap": 441828,
     "missing": 0,
     "peak_mcap": 1487421,
     "profile": "migrated",
@@ -81906,5 +81969,5 @@
   "solana:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797388578.9983854,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14477
+ "runs": 14479
 }
