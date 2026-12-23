@@ -567,15 +567,6 @@
    "profile": "migrated",
    "symbol": "MIRIN"
   },
-  "solana:jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": {
-   "count": 1,
-   "first_mcap": 95027,
-   "first_ts": 1797450870.1389928,
-   "last_mcap": 95027,
-   "last_ts": 1797450870.1389928,
-   "profile": "migrated",
-   "symbol": "BEANIE"
-  },
   "solana:r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink": {
    "count": 1,
    "first_mcap": 110531,
@@ -604,7 +595,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-23 19:49:33 UTC",
+ "last_run": "2026-12-23 19:59:33 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 1,
@@ -1544,7 +1535,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2323141,
+    "last_mcap": 2247008,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -82321,5 +82312,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 14807
+ "runs": 14809
 }
