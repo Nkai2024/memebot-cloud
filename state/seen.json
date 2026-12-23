@@ -611,9 +611,18 @@
    "last_ts": 1797886017.1996803,
    "profile": "migrated",
    "symbol": "DEGENSANTA"
+  },
+  "solana:svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump": {
+   "count": 1,
+   "first_mcap": 875787,
+   "first_ts": 1798003531.453189,
+   "last_mcap": 875787,
+   "last_ts": 1798003531.453189,
+   "profile": "survivor",
+   "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-23 05:20:41 UTC",
+ "last_run": "2026-12-23 05:35:41 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1313,7 +1322,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1772547,
+    "last_mcap": 1781896,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -1330,6 +1339,60 @@
     "trough_mcap": 1161321,
     "units": 8.352557131060232e-06,
     "units_left": 2.5057671393180695e-06
+   },
+   "27aa219f": {
+    "chain": "solana",
+    "created_ts": 1798003531.4532063,
+    "entry_mcap": 875787,
+    "entry_ts": 1798003531.4532063,
+    "features": {
+     "age_min": 4176.3654351433115,
+     "boosts": 0,
+     "buys_h1": 657,
+     "buys_h24": 1648,
+     "buys_m5": 99,
+     "change_h1": 2.16,
+     "change_h24": 37.95,
+     "change_h6": -1.49,
+     "change_m5": 4.62,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.04473786234577771,
+     "insiders": 0,
+     "liquidity": 61211.61,
+     "lp_locked_pct": 100,
+     "mcap": 875787,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.14645992162900393,
+     "score": 73,
+     "sells_h1": 622,
+     "sells_h24": 1580,
+     "sells_m5": 95,
+     "top1": 1.405070752807314,
+     "top10": 6.1583626837086785,
+     "top5": 4.087570228351111,
+     "txns_h24": 3228,
+     "vol_h1": 57370.46,
+     "vol_h24": 221505.03,
+     "vol_m5": 11706.27
+    },
+    "id": "27aa219f",
+    "last_mcap": 897889,
+    "missing": 0,
+    "peak_mcap": 936400,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "PRECIOUS",
+    "tf": "hour",
+    "token": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
+    "tp_done": [],
+    "trough_mcap": 875787,
+    "units": 1.1075752437521908e-05,
+    "units_left": 1.1075752437521908e-05
    },
    "9ba4047e": {
     "chain": "solana",
@@ -1369,7 +1432,7 @@
      "vol_m5": 81286.53
     },
     "id": "9ba4047e",
-    "last_mcap": 278256,
+    "last_mcap": 258493,
     "missing": 0,
     "peak_mcap": 499473,
     "profile": "migrated",
@@ -82149,5 +82212,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14633
+ "runs": 14636
 }
