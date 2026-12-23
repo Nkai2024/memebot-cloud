@@ -279,15 +279,6 @@
    "profile": "survivor",
    "symbol": "RATTLE"
   },
-  "solana:AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump": {
-   "count": 1,
-   "first_mcap": 110828,
-   "first_ts": 1797393080.1674237,
-   "last_mcap": 110828,
-   "last_ts": 1797393080.1674237,
-   "profile": "migrated",
-   "symbol": "MIMI"
-  },
   "solana:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
    "count": 1,
    "first_mcap": 1042135,
@@ -622,7 +613,7 @@
    "symbol": "DEGENSANTA"
   }
  },
- "last_run": "2026-12-23 03:45:41 UTC",
+ "last_run": "2026-12-23 03:55:41 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1322,7 +1313,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1701833,
+    "last_mcap": 1796489,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -1378,7 +1369,7 @@
      "vol_m5": 81286.53
     },
     "id": "9ba4047e",
-    "last_mcap": 433080,
+    "last_mcap": 392678,
     "missing": 0,
     "peak_mcap": 499473,
     "profile": "migrated",
@@ -82159,5 +82150,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14614
+ "runs": 14616
 }
