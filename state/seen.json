@@ -324,6 +324,15 @@
    "profile": "migrated",
    "symbol": "coal"
   },
+  "solana:CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT": {
+   "count": 1,
+   "first_mcap": 76201,
+   "first_ts": 1798036775.9409013,
+   "last_mcap": 76201,
+   "last_ts": 1798036775.9409013,
+   "profile": "migrated",
+   "symbol": "PUMPC"
+  },
   "solana:D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E": {
    "count": 1,
    "first_mcap": 67237,
@@ -595,7 +604,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-23 14:29:46 UTC",
+ "last_run": "2026-12-23 14:44:46 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1355,7 +1364,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1917802,
+    "last_mcap": 1758290,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -1411,7 +1420,7 @@
      "vol_m5": 11706.27
     },
     "id": "27aa219f",
-    "last_mcap": 2057297,
+    "last_mcap": 1477262,
     "missing": 0,
     "peak_mcap": 2334060,
     "profile": "survivor",
@@ -1428,6 +1437,62 @@
     "trough_mcap": 843985,
     "units": 1.1075752437521908e-05,
     "units_left": 3.322725731256572e-06
+   },
+   "60b207b8": {
+    "chain": "solana",
+    "created_ts": 1798036775.9409132,
+    "entry_mcap": 76201,
+    "entry_ts": 1798036775.9409132,
+    "features": {
+     "age_min": 13.525917065143584,
+     "boosts": 0,
+     "buys_h1": 2526,
+     "buys_h24": 2526,
+     "buys_m5": 631,
+     "change_h1": 216,
+     "change_h24": 216,
+     "change_h6": 216,
+     "change_m5": -7.16,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.48249238428847163,
+     "insiders": 0,
+     "liquidity": 18137.18,
+     "lp_locked_pct": 100,
+     "mcap": 76201,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.30490695283034414,
+     "score": 80,
+     "sells_h1": 2247,
+     "sells_h24": 2247,
+     "sells_m5": 472,
+     "top1": 3.2536013004343003,
+     "top10": 21.906907272781098,
+     "top5": 14.1234670786298,
+     "txns_h24": 4773,
+     "vol_h1": 148647.52,
+     "vol_h24": 148647.52,
+     "vol_m5": 37417.29
+    },
+    "id": "60b207b8",
+    "last_mcap": 123780,
+    "missing": 0,
+    "peak_mcap": 124362,
+    "profile": "migrated",
+    "realized": 9.088110389627431,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "PUMPC",
+    "tf": "minute",
+    "token": "CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 76201,
+    "units": 0.00012729491738953556,
+    "units_left": 3.8188475216860676e-05
    }
   },
   "started_ts": 1797891370.8394597,
@@ -82188,5 +82253,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14743
+ "runs": 14746
 }
