@@ -153,15 +153,6 @@
    "profile": "migrated",
    "symbol": "CHEPE"
   },
-  "solana:7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": {
-   "count": 1,
-   "first_mcap": 153881,
-   "first_ts": 1797457137.198719,
-   "last_mcap": 153881,
-   "last_ts": 1797457137.198719,
-   "profile": "migrated",
-   "symbol": "BrokAgenC"
-  },
   "solana:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": {
    "count": 1,
    "first_mcap": 161475,
@@ -586,7 +577,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-23 21:29:33 UTC",
+ "last_run": "2026-12-23 21:39:33 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1526,7 +1517,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2823084,
+    "last_mcap": 2631476,
     "missing": 0,
     "peak_mcap": 3046716,
     "profile": "survivor",
@@ -82303,5 +82294,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 14827
+ "runs": 14829
 }
