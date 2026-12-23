@@ -604,7 +604,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-23 15:59:46 UTC",
+ "last_run": "2026-12-23 16:09:46 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1484,7 +1484,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1725185,
+    "last_mcap": 1710656,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -82261,5 +82261,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14761
+ "runs": 14763
 }
