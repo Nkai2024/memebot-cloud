@@ -613,7 +613,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-23 17:14:46 UTC",
+ "last_run": "2026-12-23 17:24:46 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1493,7 +1493,7 @@
      "vol_m5": 22362.5
     },
     "id": "150a0e49",
-    "last_mcap": 161683,
+    "last_mcap": 134975,
     "missing": 0,
     "peak_mcap": 173920,
     "profile": "migrated",
@@ -1549,7 +1549,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1877362,
+    "last_mcap": 2340240,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -82328,5 +82328,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 14776
+ "runs": 14778
 }
