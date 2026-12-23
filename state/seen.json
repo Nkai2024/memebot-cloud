@@ -414,15 +414,6 @@
    "profile": "migrated",
    "symbol": "UP"
   },
-  "solana:EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump": {
-   "count": 1,
-   "first_mcap": 168936,
-   "first_ts": 1797448469.907819,
-   "last_mcap": 168936,
-   "last_ts": 1797448469.907819,
-   "profile": "migrated",
-   "symbol": "AI"
-  },
   "solana:EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump": {
    "count": 1,
    "first_mcap": 174851,
@@ -613,10 +604,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-23 19:04:33 UTC",
+ "last_run": "2026-12-23 19:19:33 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -1553,7 +1544,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1987523,
+    "last_mcap": 2052338,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -82331,5 +82322,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 14798
+ "runs": 14801
 }
