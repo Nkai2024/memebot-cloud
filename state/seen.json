@@ -558,15 +558,6 @@
    "profile": "migrated",
    "symbol": "MIRIN"
   },
-  "solana:jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": {
-   "count": 1,
-   "first_mcap": 388866,
-   "first_ts": 1797411341.9714396,
-   "last_mcap": 388866,
-   "last_ts": 1797411341.9714396,
-   "profile": "survivor",
-   "symbol": "UNCLEMILO"
-  },
   "solana:jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": {
    "count": 1,
    "first_mcap": 95027,
@@ -604,7 +595,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-23 08:50:17 UTC",
+ "last_run": "2026-12-23 09:00:17 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1304,7 +1295,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1878522,
+    "last_mcap": 1812495,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -1360,7 +1351,7 @@
      "vol_m5": 11706.27
     },
     "id": "27aa219f",
-    "last_mcap": 1325992,
+    "last_mcap": 1484922,
     "missing": 0,
     "peak_mcap": 1832368,
     "profile": "survivor",
@@ -1416,7 +1407,7 @@
      "vol_m5": 81286.53
     },
     "id": "9ba4047e",
-    "last_mcap": 271994,
+    "last_mcap": 184965,
     "missing": 0,
     "peak_mcap": 499473,
     "profile": "migrated",
@@ -82194,5 +82185,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14675
+ "runs": 14677
 }
