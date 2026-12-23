@@ -504,6 +504,15 @@
    "profile": "migrated",
    "symbol": "BROKBTC"
   },
+  "solana:GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump": {
+   "count": 1,
+   "first_mcap": 67539,
+   "first_ts": 1797991831.4019265,
+   "last_mcap": 67539,
+   "last_ts": 1797991831.4019265,
+   "profile": "migrated",
+   "symbol": "SOLG"
+  },
   "solana:GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump": {
    "count": 1,
    "first_mcap": 154807,
@@ -613,7 +622,7 @@
    "symbol": "DEGENSANTA"
   }
  },
- "last_run": "2026-12-23 02:05:41 UTC",
+ "last_run": "2026-12-23 02:15:41 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1253,7 +1262,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1627519,
+    "last_mcap": 1722601,
     "missing": 0,
     "peak_mcap": 2965451,
     "profile": "survivor",
@@ -1309,7 +1318,7 @@
      "vol_m5": 81286.53
     },
     "id": "9ba4047e",
-    "last_mcap": 365848,
+    "last_mcap": 348163,
     "missing": 0,
     "peak_mcap": 499473,
     "profile": "migrated",
@@ -1326,6 +1335,60 @@
     "trough_mcap": 150463,
     "units": 6.44676764387258e-05,
     "units_left": 1.934030293161774e-05
+   },
+   "a858fb2e": {
+    "chain": "solana",
+    "created_ts": 1797991831.4019434,
+    "entry_mcap": 67539,
+    "entry_ts": 1797991831.4019434,
+    "features": {
+     "age_min": 10.931103420257568,
+     "boosts": 0,
+     "buys_h1": 2318,
+     "buys_h24": 2318,
+     "buys_m5": 709,
+     "change_h1": 153,
+     "change_h24": 153,
+     "change_h6": 153,
+     "change_m5": 78.56,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.39281239228783355,
+     "insiders": 0,
+     "liquidity": 16266.35,
+     "lp_locked_pct": 100,
+     "mcap": 67539,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.051989910905282,
+     "score": 81,
+     "sells_h1": 1888,
+     "sells_h24": 1888,
+     "sells_m5": 569,
+     "top1": 3.0370505279576525,
+     "top10": 17.503748068017376,
+     "top5": 11.381285995575459,
+     "txns_h24": 4206,
+     "vol_h1": 131359.35,
+     "vol_h24": 131359.35,
+     "vol_m5": 39344.8
+    },
+    "id": "a858fb2e",
+    "last_mcap": 54208,
+    "missing": 0,
+    "peak_mcap": 67539,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "SOLG",
+    "tf": "minute",
+    "token": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+    "tp_done": [],
+    "trough_mcap": 34440,
+    "units": 0.00014362072284161744,
+    "units_left": 0.00014362072284161744
    }
   },
   "started_ts": 1797891370.8394597,
@@ -82091,5 +82154,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031
  },
- "runs": 14594
+ "runs": 14596
 }
