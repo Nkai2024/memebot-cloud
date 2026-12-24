@@ -144,15 +144,6 @@
    "profile": "migrated",
    "symbol": "MUNARA"
   },
-  "solana:6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump": {
-   "count": 1,
-   "first_mcap": 172228,
-   "first_ts": 1797470637.1844208,
-   "last_mcap": 172228,
-   "last_ts": 1797470637.1844208,
-   "profile": "migrated",
-   "symbol": "Anthropug"
-  },
   "solana:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": {
    "count": 1,
    "first_mcap": 69820,
@@ -559,7 +550,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-24 01:19:04 UTC",
+ "last_run": "2026-12-24 01:29:04 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1557,7 +1548,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 3116185,
+    "last_mcap": 3063134,
     "missing": 0,
     "peak_mcap": 3522276,
     "profile": "survivor",
@@ -82334,5 +82325,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 14873
+ "runs": 14875
 }
