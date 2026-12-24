@@ -261,15 +261,6 @@
    "profile": "survivor",
    "symbol": "RATTLE"
   },
-  "solana:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": {
-   "count": 1,
-   "first_mcap": 1042135,
-   "first_ts": 1797512273.797419,
-   "last_mcap": 1042135,
-   "last_ts": 1797512273.797419,
-   "profile": "survivor",
-   "symbol": "BROK"
-  },
   "solana:As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump": {
    "count": 1,
    "first_mcap": 114032,
@@ -559,7 +550,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-24 12:53:29 UTC",
+ "last_run": "2026-12-24 13:03:29 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -1615,7 +1606,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2750150,
+    "last_mcap": 2798886,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -1671,7 +1662,7 @@
      "vol_m5": 27919.67
     },
     "id": "ee8490c6",
-    "last_mcap": 126502,
+    "last_mcap": 98916,
     "missing": 0,
     "peak_mcap": 307549,
     "profile": "migrated",
@@ -82446,5 +82437,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15012
+ "runs": 15014
 }
