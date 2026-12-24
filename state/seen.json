@@ -108,6 +108,15 @@
    "profile": "survivor",
    "symbol": "DMR"
   },
+  "solana:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
+   "count": 1,
+   "first_mcap": 90392,
+   "first_ts": 1798103920.147328,
+   "last_mcap": 90392,
+   "last_ts": 1798103920.147328,
+   "profile": "migrated",
+   "symbol": "ZECT"
+  },
   "solana:6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump": {
    "count": 1,
    "first_mcap": 115956,
@@ -541,10 +550,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-24 09:13:50 UTC",
+ "last_run": "2026-12-24 09:23:50 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -1539,7 +1548,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 3261618,
+    "last_mcap": 3165308,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -1556,6 +1565,60 @@
     "trough_mcap": 1161321,
     "units": 8.352557131060232e-06,
     "units_left": 2.5057671393180695e-06
+   },
+   "80cbd9d9": {
+    "chain": "solana",
+    "created_ts": 1798103920.1473503,
+    "entry_mcap": 90392,
+    "entry_ts": 1798103920.1473503,
+    "features": {
+     "age_min": 12.358256741364796,
+     "boosts": 0,
+     "buys_h1": 1420,
+     "buys_h24": 1420,
+     "buys_m5": 324,
+     "change_h1": 91.25,
+     "change_h24": 91.25,
+     "change_h6": 91.25,
+     "change_m5": 45.93,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "insiders": 0,
+     "liquidity": 25167.37,
+     "lp_locked_pct": 100,
+     "mcap": 90392,
+     "n_socials": 2,
+     "n_warn": 0,
+     "score": 76,
+     "sells_h1": 952,
+     "sells_h24": 952,
+     "sells_m5": 269,
+     "top1": 4.646031945824881,
+     "top10": 27.54172989799472,
+     "top5": 16.476718921209912,
+     "txns_h24": 2372,
+     "vol_h1": 109992.17,
+     "vol_h24": 109992.17,
+     "vol_m5": 27840.12
+    },
+    "id": "80cbd9d9",
+    "last_mcap": 121387,
+    "missing": 0,
+    "peak_mcap": 121387,
+    "profile": "migrated",
+    "realized": 8.681351375121691,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "ZECT",
+    "tf": "minute",
+    "token": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 90392,
+    "units": 0.0001073103814496858,
+    "units_left": 3.2193114434905747e-05
    }
   },
   "started_ts": 1797891370.8394597,
@@ -82314,5 +82377,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 14968
+ "runs": 14970
 }
