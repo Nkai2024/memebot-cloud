@@ -468,6 +468,15 @@
    "profile": "migrated",
    "symbol": "CATEMAS"
   },
+  "solana:Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump": {
+   "count": 1,
+   "first_mcap": 70995,
+   "first_ts": 1798163246.2774835,
+   "last_mcap": 70995,
+   "last_ts": 1798163246.2774835,
+   "profile": "migrated",
+   "symbol": "COINCHAIN"
+  },
   "solana:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
    "count": 1,
    "first_mcap": 212768,
@@ -595,11 +604,11 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-25 01:42:36 UTC",
+ "last_run": "2026-12-25 01:52:36 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -1903,6 +1912,66 @@
     "trough_mcap": 125771,
     "units": 5.2777913803328816e-05,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1798163592.43769,
+    "created_ts": 1798163246.2775002,
+    "entry_mcap": 70995,
+    "entry_ts": 1798163246.2775002,
+    "features": {
+     "age_min": 19.611278688907625,
+     "boosts": 0,
+     "buys_h1": 3028,
+     "buys_h24": 3028,
+     "buys_m5": 721,
+     "change_h1": 175,
+     "change_h24": 175,
+     "change_h6": 175,
+     "change_m5": 67.65,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.11871780445491877,
+     "insiders": 0,
+     "liquidity": 17571.05,
+     "lp_locked_pct": 100,
+     "mcap": 70995,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.24349769841131297,
+     "score": 83,
+     "sells_h1": 2411,
+     "sells_h24": 2411,
+     "sells_m5": 643,
+     "top1": 2.8402746567109367,
+     "top10": 20.84076454163396,
+     "top5": 12.254217337306917,
+     "txns_h24": 5439,
+     "vol_h1": 147812.84,
+     "vol_h24": 147812.84,
+     "vol_m5": 43488.2
+    },
+    "id": "150cfc9f",
+    "last_mcap": 67543,
+    "missing": 0,
+    "peak_mcap": 95612,
+    "pnl": 1.555503087541375,
+    "pnl_pct": 15.555030875413745,
+    "profile": "migrated",
+    "realized": 11.555503087541375,
+    "reason": "moon bag stopped at entry",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "COINCHAIN",
+    "tf": "minute",
+    "token": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 67543,
+    "units": 0.00013662934009437284,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-24",
@@ -1945,7 +2014,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2288518,
+    "last_mcap": 2224401,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -2001,7 +2070,7 @@
      "vol_m5": 7704.82
     },
     "id": "5c4a5ebb",
-    "last_mcap": 190013,
+    "last_mcap": 186885,
     "missing": 0,
     "peak_mcap": 235588,
     "profile": "survivor",
@@ -82752,10 +82821,9 @@
   "solana:G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc": 1797885115.5357604,
   "solana:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797627391.922304,
   "solana:GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump": 1797731369.007772,
-  "solana:GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump": 1797558384.2948759,
   "solana:GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump": 1797672027.7642367,
   "solana:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797810765.2316399,
-  "solana:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798141671.8427124,
+  "solana:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798163545.1705582,
   "solana:HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump": 1797886015.5416715,
   "solana:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797609817.0687377,
   "solana:g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump": 1797669927.7073932,
@@ -82764,5 +82832,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15166
+ "runs": 15168
 }
