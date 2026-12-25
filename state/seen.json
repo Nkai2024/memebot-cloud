@@ -117,15 +117,6 @@
    "profile": "survivor",
    "symbol": "Cheese"
   },
-  "solana:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
-   "count": 2,
-   "first_mcap": 2067164,
-   "first_ts": 1797533244.5980804,
-   "last_mcap": 1415208,
-   "last_ts": 1797613153.8502266,
-   "profile": "survivor",
-   "symbol": "NOAH"
-  },
   "solana:5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump": {
    "count": 1,
    "first_mcap": 132191,
@@ -604,10 +595,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-25 16:51:22 UTC",
+ "last_run": "2026-12-25 17:06:15 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -2188,7 +2179,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2005396,
+    "last_mcap": 2042241,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -2244,7 +2235,7 @@
      "vol_m5": 12091.88
     },
     "id": "b1e29add",
-    "last_mcap": 144985,
+    "last_mcap": 146817,
     "missing": 0,
     "peak_mcap": 192976,
     "profile": "migrated",
@@ -2300,9 +2291,9 @@
      "vol_m5": 39011.58
     },
     "id": "e6a99ff4",
-    "last_mcap": 103112,
+    "last_mcap": 140847,
     "missing": 0,
-    "peak_mcap": 103112,
+    "peak_mcap": 142755,
     "profile": "migrated",
     "realized": 9.303329086135806,
     "size": 10,
@@ -83060,5 +83051,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15348
+ "runs": 15351
 }
