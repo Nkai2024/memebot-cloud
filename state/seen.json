@@ -613,11 +613,11 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-25 03:42:08 UTC",
+ "last_run": "2026-12-25 03:52:08 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
-  "rejected_safety": 0
+  "checked": 1,
+  "rejected_safety": 1
  },
  "paper": {
   "closed": [
@@ -2083,7 +2083,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 2265896,
+    "last_mcap": 2183439,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -2139,7 +2139,7 @@
      "vol_m5": 7704.82
     },
     "id": "5c4a5ebb",
-    "last_mcap": 215786,
+    "last_mcap": 231174,
     "missing": 0,
     "peak_mcap": 235588,
     "profile": "survivor",
@@ -82866,7 +82866,6 @@
   "solana:AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump": 1797879115.5131996,
   "solana:B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump": 1797877315.4569654,
   "solana:BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": 1798058361.3693538,
-  "solana:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": 1797565584.368282,
   "solana:Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump": 1797884515.5254567,
   "solana:CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump": 1798127597.8517604,
   "solana:Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ": 1797940591.9616706,
@@ -82890,6 +82889,7 @@
   "solana:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797810765.2316399,
   "solana:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798163545.1705582,
   "solana:HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump": 1797886015.5416715,
+  "solana:HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump": 1798170716.6370192,
   "solana:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797609817.0687377,
   "solana:g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump": 1797669927.7073932,
   "solana:iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump": 1797623491.908926,
@@ -82897,5 +82897,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15190
+ "runs": 15192
 }
