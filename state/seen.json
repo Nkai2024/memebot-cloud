@@ -577,10 +577,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-25 22:00:57 UTC",
+ "last_run": "2026-12-25 22:10:50 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -2355,12 +2355,10 @@
     "trough_mcap": 29434,
     "units": 0.00014190414886769266,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-25",
-  "positions": {
-   "1697f74e": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798236686.8039165,
     "created_ts": 1798236040.2772243,
     "entry_mcap": 53012,
     "entry_ts": 1798236040.2772243,
@@ -2397,22 +2395,30 @@
      "vol_m5": 20087.83
     },
     "id": "1697f74e",
-    "last_mcap": 57419,
+    "last_mcap": 40152,
     "missing": 0,
-    "peak_mcap": 57419,
+    "peak_mcap": 80136,
+    "pnl": 1.6374697879725328,
+    "pnl_pct": 16.374697879725318,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 11.637469787972533,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "GENESIS",
     "tf": "minute",
     "token": "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde",
-    "tp_done": [],
-    "trough_mcap": 52886,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 40152,
     "units": 0.00018297743907039915,
-    "units_left": 0.00018297743907039915
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-25",
+  "positions": {
    "1c0b7a07": {
     "chain": "solana",
     "created_ts": 1797927683.0039265,
@@ -2451,7 +2457,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1786797,
+    "last_mcap": 1827326,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -83208,5 +83214,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15410
+ "runs": 15412
 }
