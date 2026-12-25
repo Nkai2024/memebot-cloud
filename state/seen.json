@@ -126,15 +126,6 @@
    "profile": "migrated",
    "symbol": "PUMPMAS"
   },
-  "solana:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": {
-   "count": 1,
-   "first_mcap": 386205,
-   "first_ts": 1797616283.67197,
-   "last_mcap": 386205,
-   "last_ts": 1797616283.67197,
-   "profile": "survivor",
-   "symbol": "DMR"
-  },
   "solana:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
    "count": 1,
    "first_mcap": 90392,
@@ -323,15 +314,6 @@
    "last_ts": 1797716669.9038277,
    "profile": "migrated",
    "symbol": "SANTAPEPE"
-  },
-  "solana:CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump": {
-   "count": 1,
-   "first_mcap": 144096,
-   "first_ts": 1797616289.8518896,
-   "last_mcap": 144096,
-   "last_ts": 1797616289.8518896,
-   "profile": "migrated",
-   "symbol": "2SAKURAS"
   },
   "solana:CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump": {
    "count": 1,
@@ -595,7 +577,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-25 17:46:15 UTC",
+ "last_run": "2026-12-25 18:01:15 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2301,7 +2283,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1809449,
+    "last_mcap": 1828753,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -83061,5 +83043,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15359
+ "runs": 15362
 }
