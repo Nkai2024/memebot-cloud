@@ -261,6 +261,15 @@
    "profile": "migrated",
    "symbol": "KIN3TIQ"
   },
+  "solana:9voVYWETuQvJx75qww7GF1hnpPjfAvcL2QY5ERcwpump": {
+   "count": 1,
+   "first_mcap": 104473,
+   "first_ts": 1798213565.5065303,
+   "last_mcap": 104473,
+   "last_ts": 1798213565.5065303,
+   "profile": "migrated",
+   "symbol": "KEKIUS"
+  },
   "solana:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": {
    "count": 1,
    "first_mcap": 1173300,
@@ -595,10 +604,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-25 15:36:15 UTC",
+ "last_run": "2026-12-25 15:46:22 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -2123,7 +2132,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1733220,
+    "last_mcap": 1694304,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -2179,7 +2188,7 @@
      "vol_m5": 12091.88
     },
     "id": "b1e29add",
-    "last_mcap": 139976,
+    "last_mcap": 124831,
     "missing": 0,
     "peak_mcap": 179116,
     "profile": "migrated",
@@ -2196,6 +2205,58 @@
     "trough_mcap": 73237,
     "units": 0.00013244671409260345,
     "units_left": 3.9734014227781045e-05
+   },
+   "f1406e83": {
+    "chain": "solana",
+    "created_ts": 1798213565.506547,
+    "entry_mcap": 104473,
+    "entry_ts": 1798213565.506547,
+    "features": {
+     "age_min": 10.834240480264027,
+     "boosts": 0,
+     "buys_h1": 2705,
+     "buys_h24": 2705,
+     "buys_m5": 696,
+     "change_h1": 134,
+     "change_h24": 134,
+     "change_h6": 134,
+     "change_m5": -2.85,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "insiders": 0,
+     "liquidity": 27540.16,
+     "lp_locked_pct": 100,
+     "mcap": 104473,
+     "n_socials": 2,
+     "n_warn": 0,
+     "score": 80,
+     "sells_h1": 2240,
+     "sells_h24": 2240,
+     "sells_m5": 607,
+     "top1": 2.441681783445684,
+     "top10": 15.363566000298231,
+     "top5": 9.738807925922885,
+     "txns_h24": 4945,
+     "vol_h1": 232958.47,
+     "vol_h24": 232958.47,
+     "vol_m5": 44203.11
+    },
+    "id": "f1406e83",
+    "last_mcap": 100889,
+    "missing": 0,
+    "peak_mcap": 104473,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "KEKIUS",
+    "tf": "minute",
+    "token": "9voVYWETuQvJx75qww7GF1hnpPjfAvcL2QY5ERcwpump",
+    "tp_done": [],
+    "trough_mcap": 98985,
+    "units": 9.284695567275755e-05,
+    "units_left": 9.284695567275755e-05
    }
   },
   "started_ts": 1797891370.8394597,
@@ -82940,5 +83001,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15333
+ "runs": 15335
 }
