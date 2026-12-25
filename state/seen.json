@@ -360,15 +360,6 @@
    "profile": "migrated",
    "symbol": "L2E"
   },
-  "solana:DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump": {
-   "count": 1,
-   "first_mcap": 73534,
-   "first_ts": 1797602522.8736868,
-   "last_mcap": 73534,
-   "last_ts": 1797602522.8736868,
-   "profile": "migrated",
-   "symbol": "gitworth"
-  },
   "solana:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": {
    "count": 1,
    "first_mcap": 118460,
@@ -604,7 +595,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-25 13:56:43 UTC",
+ "last_run": "2026-12-25 14:06:43 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2132,7 +2123,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1651568,
+    "last_mcap": 1606433,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -82893,5 +82884,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15313
+ "runs": 15315
 }
