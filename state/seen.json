@@ -613,11 +613,11 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-25 08:17:08 UTC",
+ "last_run": "2026-12-25 08:27:08 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -2083,7 +2083,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1674412,
+    "last_mcap": 1705976,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -2139,7 +2139,7 @@
      "vol_m5": 7704.82
     },
     "id": "5c4a5ebb",
-    "last_mcap": 173521,
+    "last_mcap": 163271,
     "missing": 0,
     "peak_mcap": 259830,
     "profile": "survivor",
@@ -2151,7 +2151,7 @@
     "tf": "hour",
     "token": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
     "tp_done": [],
-    "trough_mcap": 165540,
+    "trough_mcap": 163271,
     "units": 4.558956234020153e-05,
     "units_left": 4.558956234020153e-05
    }
@@ -82895,5 +82895,5 @@
   "solana:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797645957.9528031,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15245
+ "runs": 15247
 }
