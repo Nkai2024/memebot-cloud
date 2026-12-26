@@ -306,15 +306,6 @@
    "profile": "migrated",
    "symbol": "CATILITY"
   },
-  "solana:CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump": {
-   "count": 1,
-   "first_mcap": 135919,
-   "first_ts": 1797716669.9038277,
-   "last_mcap": 135919,
-   "last_ts": 1797716669.9038277,
-   "profile": "migrated",
-   "symbol": "SANTAPEPE"
-  },
   "solana:CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": {
    "count": 1,
    "first_mcap": 284607,
@@ -559,7 +550,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-26 21:39:52 UTC",
+ "last_run": "2026-12-26 21:49:52 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -83428,5 +83419,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15691
+ "runs": 15693
 }
