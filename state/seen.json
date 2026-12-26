@@ -279,15 +279,6 @@
    "profile": "survivor",
    "symbol": "RATTLE"
   },
-  "solana:As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump": {
-   "count": 1,
-   "first_mcap": 114032,
-   "first_ts": 1797720269.9023213,
-   "last_mcap": 114032,
-   "last_ts": 1797720269.9023213,
-   "profile": "migrated",
-   "symbol": "CA"
-  },
   "solana:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": {
    "count": 1,
    "first_mcap": 506708,
@@ -341,15 +332,6 @@
    "last_ts": 1798232440.246497,
    "profile": "migrated",
    "symbol": "PULLEY"
-  },
-  "solana:EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump": {
-   "count": 1,
-   "first_mcap": 198152,
-   "first_ts": 1797720569.63167,
-   "last_mcap": 198152,
-   "last_ts": 1797720569.63167,
-   "profile": "migrated",
-   "symbol": "DECLAUDE"
   },
   "solana:EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": {
    "count": 1,
@@ -541,10 +523,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-26 22:44:52 UTC",
+ "last_run": "2026-12-26 22:54:52 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -83409,5 +83391,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15704
+ "runs": 15706
 }
