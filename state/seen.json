@@ -559,10 +559,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-26 17:37:28 UTC",
+ "last_run": "2026-12-26 17:49:52 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -2617,7 +2617,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1353070,
+    "last_mcap": 1350198,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -2673,21 +2673,23 @@
      "vol_m5": 56025.02
     },
     "id": "c20668ac",
-    "last_mcap": 89533,
+    "last_mcap": 133235,
     "missing": 0,
-    "peak_mcap": 89533,
+    "peak_mcap": 138845,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.684259556441564,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "BLASTED",
     "tf": "minute",
     "token": "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump",
-    "tp_done": [],
-    "trough_mcap": 75130,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 73333,
     "units": 0.00011510210862316519,
-    "units_left": 0.00011510210862316519
+    "units_left": 3.453063258694956e-05
    }
   },
   "started_ts": 1797891370.8394597,
@@ -83418,5 +83420,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15642
+ "runs": 15645
 }
