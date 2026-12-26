@@ -189,15 +189,6 @@
    "profile": "migrated",
    "symbol": "PILLY"
   },
-  "solana:8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump": {
-   "count": 1,
-   "first_mcap": 88020,
-   "first_ts": 1797675900.1311247,
-   "last_mcap": 88020,
-   "last_ts": 1797675900.1311247,
-   "profile": "migrated",
-   "symbol": "SANTARALLY"
-  },
   "solana:9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump": {
    "count": 1,
    "first_mcap": 149889,
@@ -550,7 +541,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-26 10:15:01 UTC",
+ "last_run": "2026-12-26 10:30:01 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2490,7 +2481,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1379870,
+    "last_mcap": 1381801,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -83239,5 +83230,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15557
+ "runs": 15560
 }
