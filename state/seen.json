@@ -559,7 +559,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-26 20:44:52 UTC",
+ "last_run": "2026-12-26 20:54:52 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2635,12 +2635,10 @@
     "trough_mcap": 73333,
     "units": 0.00011510210862316519,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-26",
-  "positions": {
-   "1c0b7a07": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798318228.383545,
     "created_ts": 1797927683.0039265,
     "entry_mcap": 1161321,
     "entry_ts": 1797927683.0039265,
@@ -2677,13 +2675,16 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1202791,
+    "last_mcap": 1160496,
     "missing": 0,
     "peak_mcap": 3526222,
+    "pnl": 1.4814630949582401,
+    "pnl_pct": 14.814630949582398,
     "profile": "survivor",
-    "realized": 8.660768335111479,
+    "realized": 11.48146309495824,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "SOLC",
     "tf": "hour",
@@ -2691,11 +2692,13 @@
     "tp_done": [
      0
     ],
-    "trough_mcap": 1161321,
+    "trough_mcap": 1160496,
     "units": 8.352557131060232e-06,
-    "units_left": 2.5057671393180695e-06
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-26",
+  "positions": {},
   "started_ts": 1797891370.8394597,
   "version": "v5"
  },
@@ -83425,5 +83428,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15680
+ "runs": 15682
 }
