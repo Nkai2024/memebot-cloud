@@ -297,15 +297,6 @@
    "profile": "migrated",
    "symbol": "MISANTHROPIC"
   },
-  "solana:BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump": {
-   "count": 1,
-   "first_mcap": 101168,
-   "first_ts": 1797717569.5984921,
-   "last_mcap": 101168,
-   "last_ts": 1797717569.5984921,
-   "profile": "migrated",
-   "symbol": "CATILITY"
-  },
   "solana:CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": {
    "count": 1,
    "first_mcap": 284607,
@@ -550,7 +541,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-26 21:59:52 UTC",
+ "last_run": "2026-12-26 22:09:52 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -83419,5 +83410,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15695
+ "runs": 15697
 }
