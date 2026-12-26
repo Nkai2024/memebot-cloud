@@ -216,6 +216,15 @@
    "profile": "survivor",
    "symbol": "SOLC"
   },
+  "solana:9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": {
+   "count": 1,
+   "first_mcap": 84273,
+   "first_ts": 1798306631.1373172,
+   "last_mcap": 84273,
+   "last_ts": 1798306631.1373172,
+   "profile": "migrated",
+   "symbol": "BLASTED"
+  },
   "solana:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": {
    "count": 1,
    "first_mcap": 923005,
@@ -550,10 +559,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-26 17:32:21 UTC",
+ "last_run": "2026-12-26 17:37:28 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -2608,7 +2617,7 @@
      "vol_m5": 4473.5
     },
     "id": "1c0b7a07",
-    "last_mcap": 1382242,
+    "last_mcap": 1353070,
     "missing": 0,
     "peak_mcap": 3526222,
     "profile": "survivor",
@@ -2625,6 +2634,60 @@
     "trough_mcap": 1161321,
     "units": 8.352557131060232e-06,
     "units_left": 2.5057671393180695e-06
+   },
+   "c20668ac": {
+    "chain": "solana",
+    "created_ts": 1798306631.1373358,
+    "entry_mcap": 84273,
+    "entry_ts": 1798306631.1373358,
+    "features": {
+     "age_min": 15.359216650327047,
+     "boosts": 0,
+     "buys_h1": 2819,
+     "buys_h24": 2819,
+     "buys_m5": 843,
+     "change_h1": 248,
+     "change_h24": 248,
+     "change_h6": 248,
+     "change_m5": 102,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.04916928590925626,
+     "insiders": 0,
+     "liquidity": 18389.2,
+     "lp_locked_pct": 100,
+     "mcap": 84273,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.1355686542716506,
+     "score": 75,
+     "sells_h1": 2086,
+     "sells_h24": 2086,
+     "sells_m5": 636,
+     "top1": 3.5341434117456396,
+     "top10": 25.088670504095333,
+     "top5": 15.233005920291681,
+     "txns_h24": 4905,
+     "vol_h1": 142802.13,
+     "vol_h24": 142802.13,
+     "vol_m5": 56025.02
+    },
+    "id": "c20668ac",
+    "last_mcap": 89533,
+    "missing": 0,
+    "peak_mcap": 89533,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "BLASTED",
+    "tf": "minute",
+    "token": "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump",
+    "tp_done": [],
+    "trough_mcap": 75130,
+    "units": 0.00011510210862316519,
+    "units_left": 0.00011510210862316519
    }
   },
   "started_ts": 1797891370.8394597,
@@ -83355,5 +83418,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15641
+ "runs": 15642
 }
