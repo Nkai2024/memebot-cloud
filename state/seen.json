@@ -279,15 +279,6 @@
    "profile": "survivor",
    "symbol": "BANTHROPIC"
   },
-  "solana:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": {
-   "count": 1,
-   "first_mcap": 506708,
-   "first_ts": 1797809864.705165,
-   "last_mcap": 506708,
-   "last_ts": 1797809864.705165,
-   "profile": "migrated",
-   "symbol": "MISANTHROPIC"
-  },
   "solana:BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf": {
    "count": 1,
    "first_mcap": 53374,
@@ -505,7 +496,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-27 23:37:51 UTC",
+ "last_run": "2026-12-27 23:47:51 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2975,7 +2966,7 @@
      "vol_m5": 15214.95
     },
     "id": "14034f0c",
-    "last_mcap": 319387,
+    "last_mcap": 304512,
     "missing": 0,
     "peak_mcap": 859414,
     "profile": "migrated",
@@ -3032,7 +3023,7 @@
      "vol_m5": 16266.43
     },
     "id": "d069eb9d",
-    "last_mcap": 935038,
+    "last_mcap": 854877,
     "missing": 0,
     "peak_mcap": 1108564,
     "profile": "survivor",
@@ -3044,7 +3035,7 @@
     "tf": "hour",
     "token": "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump",
     "tp_done": [],
-    "trough_mcap": 865940,
+    "trough_mcap": 854877,
     "units": 9.678813078171881e-06,
     "units_left": 9.678813078171881e-06
    }
@@ -83740,7 +83731,6 @@
   "solana:4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump": 1798187816.77783,
   "solana:5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump": 1797814052.8340316,
   "solana:7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": 1798149745.054664,
-  "solana:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797810163.9072332,
   "solana:8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump": 1798162045.1492975,
   "solana:89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump": 1798326280.8665805,
   "solana:9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump": 1797815551.2704558,
@@ -83776,5 +83766,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16003
+ "runs": 16005
 }
