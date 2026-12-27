@@ -523,7 +523,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-27 15:23:34 UTC",
+ "last_run": "2026-12-27 15:33:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2875,9 +2875,9 @@
      "vol_m5": 15214.95
     },
     "id": "14034f0c",
-    "last_mcap": 719831,
+    "last_mcap": 785250,
     "missing": 0,
-    "peak_mcap": 783628,
+    "peak_mcap": 839978,
     "profile": "migrated",
     "realized": 16.077909670566665,
     "size": 10,
@@ -2932,7 +2932,7 @@
      "vol_m5": 16266.43
     },
     "id": "d069eb9d",
-    "last_mcap": 964990,
+    "last_mcap": 967649,
     "missing": 0,
     "peak_mcap": 1108564,
     "profile": "survivor",
@@ -83626,6 +83626,7 @@
  "rejected": {
   "bsc:0x0dC7C94a5e0D912613682c10BB7183aecb137777": 1798310692.9236753,
   "bsc:0x4A7D144be9F9B07a203c67b1303BdB759AA27777": 1797896795.247021,
+  "bsc:0x8F62231967E84ffFb7025fda779C4F85b202FfFf": 1798385314.6724775,
   "bsc:0x9Af78837546D1c72784eA2a170268aD4087CffFF": 1798301166.6609468,
   "bsc:0xAB307ec8025E394383483a5849321F031B4B7777": 1797921374.9503174,
   "bsc:0xe87651D18Be0b03e76912F0f3D83e69B57607777": 1798201603.257376,
@@ -83673,5 +83674,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15904
+ "runs": 15906
 }
