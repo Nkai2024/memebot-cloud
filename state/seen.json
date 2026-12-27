@@ -468,15 +468,6 @@
    "profile": "migrated",
    "symbol": "Hedwig"
   },
-  "solana:J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": {
-   "count": 1,
-   "first_mcap": 119519,
-   "first_ts": 1797800864.85207,
-   "last_mcap": 119519,
-   "last_ts": 1797800864.85207,
-   "profile": "migrated",
-   "symbol": "ETHCH"
-  },
   "solana:J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump": {
    "count": 1,
    "first_mcap": 157612,
@@ -541,10 +532,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-27 21:03:22 UTC",
+ "last_run": "2026-12-27 21:17:51 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 0,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -3011,7 +3002,7 @@
      "vol_m5": 15214.95
     },
     "id": "14034f0c",
-    "last_mcap": 342586,
+    "last_mcap": 325328,
     "missing": 0,
     "peak_mcap": 859414,
     "profile": "migrated",
@@ -3068,7 +3059,7 @@
      "vol_m5": 16266.43
     },
     "id": "d069eb9d",
-    "last_mcap": 965985,
+    "last_mcap": 968243,
     "missing": 0,
     "peak_mcap": 1108564,
     "profile": "survivor",
@@ -83812,5 +83803,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15972
+ "runs": 15975
 }
