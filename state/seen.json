@@ -342,15 +342,6 @@
    "profile": "migrated",
    "symbol": "QBIT"
   },
-  "solana:EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump": {
-   "count": 1,
-   "first_mcap": 104132,
-   "first_ts": 1797724170.3891168,
-   "last_mcap": 104132,
-   "last_ts": 1797724170.3891168,
-   "profile": "migrated",
-   "symbol": "SANTANA"
-  },
   "solana:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
    "count": 1,
    "first_mcap": 85606,
@@ -505,7 +496,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-26 23:49:31 UTC",
+ "last_run": "2026-12-26 23:59:31 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -83342,7 +83333,6 @@
   "solana:89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump": 1798326280.8665805,
   "solana:8Wg3pAZYfqmtDLsNheQFe2bXHj6Qmdzprt7RGTQPpump": 1797759523.9792624,
   "solana:9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump": 1797815551.2704558,
-  "solana:9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump": 1797724168.9468453,
   "solana:ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump": 1797884815.5647178,
   "solana:AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump": 1798228239.1053221,
   "solana:AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump": 1797879115.5131996,
@@ -83373,5 +83363,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15717
+ "runs": 15719
 }
