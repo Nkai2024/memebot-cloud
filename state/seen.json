@@ -468,6 +468,15 @@
    "profile": "migrated",
    "symbol": "AUTISM"
   },
+  "solana:QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump": {
+   "count": 1,
+   "first_mcap": 1002189,
+   "first_ts": 1798376003.7785747,
+   "last_mcap": 1002189,
+   "last_ts": 1798376003.7785747,
+   "profile": "survivor",
+   "symbol": "E"
+  },
   "solana:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": {
    "count": 1,
    "first_mcap": 94273,
@@ -514,7 +523,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-27 12:48:34 UTC",
+ "last_run": "2026-12-27 13:03:34 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2808,7 +2817,7 @@
      "vol_m5": 15214.95
     },
     "id": "14034f0c",
-    "last_mcap": 416294,
+    "last_mcap": 449511,
     "missing": 0,
     "peak_mcap": 480897,
     "profile": "migrated",
@@ -2826,6 +2835,60 @@
     "trough_mcap": 89276,
     "units": 0.00010459912654337627,
     "units_left": 1.568986898150644e-05
+   },
+   "d069eb9d": {
+    "chain": "solana",
+    "created_ts": 1798376003.7785933,
+    "entry_mcap": 1002189,
+    "entry_ts": 1798376003.7785933,
+    "features": {
+     "age_min": 7151.121366751194,
+     "boosts": 0,
+     "buys_h1": 495,
+     "buys_h24": 1248,
+     "buys_m5": 108,
+     "change_h1": 42.32,
+     "change_h24": 106,
+     "change_h6": 39.44,
+     "change_m5": 5.28,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.2327890581529382,
+     "insiders": 0,
+     "liquidity": 68998.16,
+     "lp_locked_pct": 100,
+     "mcap": 1002189,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.20624905977386299,
+     "score": 70,
+     "sells_h1": 492,
+     "sells_h24": 1537,
+     "sells_m5": 110,
+     "top1": 0.4541642003595532,
+     "top10": 3.390816816353641,
+     "top5": 1.9940808031737391,
+     "txns_h24": 2785,
+     "vol_h1": 91009.6,
+     "vol_h24": 225376.1,
+     "vol_m5": 16266.43
+    },
+    "id": "d069eb9d",
+    "last_mcap": 987437,
+    "missing": 0,
+    "peak_mcap": 1099288,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "E",
+    "tf": "hour",
+    "token": "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump",
+    "tp_done": [],
+    "trough_mcap": 971941,
+    "units": 9.678813078171881e-06,
+    "units_left": 9.678813078171881e-06
    }
   },
   "started_ts": 1797891370.8394597,
@@ -83552,5 +83615,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15873
+ "runs": 15876
 }
