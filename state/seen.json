@@ -72,6 +72,15 @@
    "profile": "migrated",
    "symbol": "UNZIP"
   },
+  "solana:4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES": {
+   "count": 1,
+   "first_mcap": 78345,
+   "first_ts": 1798332561.303322,
+   "last_mcap": 78345,
+   "last_ts": 1798332561.303322,
+   "profile": "migrated",
+   "symbol": "BMM"
+  },
   "solana:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": {
    "count": 1,
    "first_mcap": 183789,
@@ -496,7 +505,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-27 00:44:31 UTC",
+ "last_run": "2026-12-27 00:54:31 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2631,6 +2640,64 @@
     ],
     "trough_mcap": 1160496,
     "units": 8.352557131060232e-06,
+    "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1798332907.68117,
+    "created_ts": 1798332561.3033404,
+    "entry_mcap": 78345,
+    "entry_ts": 1798332561.3033404,
+    "features": {
+     "age_min": 19.61342392365138,
+     "boosts": 0,
+     "buys_h1": 2242,
+     "buys_h24": 2242,
+     "buys_m5": 434,
+     "change_h1": 223,
+     "change_h24": 223,
+     "change_h6": 223,
+     "change_m5": 72.4,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.19042375811166803,
+     "insiders": 0,
+     "liquidity": 17539.85,
+     "lp_locked_pct": 100,
+     "mcap": 78345,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.30096309128266974,
+     "score": 74,
+     "sells_h1": 1773,
+     "sells_h24": 1773,
+     "sells_m5": 414,
+     "top1": 3.051172309607484,
+     "top10": 23.753980321065267,
+     "top5": 13.296081948669826,
+     "txns_h24": 4015,
+     "vol_h1": 118826.23,
+     "vol_h24": 118826.23,
+     "vol_m5": 34194.56
+    },
+    "id": "0f85e2f7",
+    "last_mcap": 37548,
+    "missing": 0,
+    "peak_mcap": 82891,
+    "pnl": -5.490597587593338,
+    "pnl_pct": -54.90597587593338,
+    "profile": "migrated",
+    "realized": 4.509402412406662,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "BMM",
+    "tf": "minute",
+    "token": "4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES",
+    "tp_done": [],
+    "trough_mcap": 37548,
+    "units": 0.00012381134724615483,
     "units_left": 0.0
    }
   ],
@@ -83362,5 +83429,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15728
+ "runs": 15730
 }
