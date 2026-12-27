@@ -514,7 +514,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-27 02:44:31 UTC",
+ "last_run": "2026-12-27 02:59:31 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2708,12 +2708,10 @@
     "trough_mcap": 37548,
     "units": 0.00012381134724615483,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-26",
-  "positions": {
-   "488d4c3f": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798339987.7257245,
     "created_ts": 1798337961.2213984,
     "entry_mcap": 68440,
     "entry_ts": 1798337961.2213984,
@@ -2750,23 +2748,28 @@
      "vol_m5": 16135.68
     },
     "id": "488d4c3f",
-    "last_mcap": 52016,
+    "last_mcap": 33268,
     "missing": 0,
     "peak_mcap": 68440,
+    "pnl": -5.426379135008768,
+    "pnl_pct": -54.26379135008767,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.573620864991232,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "CANDLE",
     "tf": "minute",
     "token": "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump",
     "tp_done": [],
-    "trough_mcap": 37279,
+    "trough_mcap": 33268,
     "units": 0.0001417299824663939,
-    "units_left": 0.0001417299824663939
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-26",
+  "positions": {},
   "started_ts": 1797891370.8394597,
   "version": "v5"
  },
@@ -83493,5 +83496,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15752
+ "runs": 15755
 }
