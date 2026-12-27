@@ -505,7 +505,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-27 01:09:31 UTC",
+ "last_run": "2026-12-27 01:19:31 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -83430,5 +83430,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 15733
+ "runs": 15735
 }
