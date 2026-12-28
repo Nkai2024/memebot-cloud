@@ -9,15 +9,6 @@
    "profile": "migrated",
    "symbol": "ROBO"
   },
-  "solana:2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump": {
-   "count": 1,
-   "first_mcap": 66052,
-   "first_ts": 1797870142.3872905,
-   "last_mcap": 66052,
-   "last_ts": 1797870142.3872905,
-   "profile": "migrated",
-   "symbol": "Library"
-  },
   "solana:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
    "count": 1,
    "first_mcap": 62088,
@@ -451,7 +442,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 16:16:45 UTC",
+ "last_run": "2026-12-28 16:31:45 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -83788,5 +83779,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16203
+ "runs": 16206
 }
