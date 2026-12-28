@@ -18,6 +18,15 @@
    "profile": "migrated",
    "symbol": "TAPP"
   },
+  "solana:2c75M5YkNJuqBukf9CGeN5aL3HeNb1GYoNFrR55Epump": {
+   "count": 1,
+   "first_mcap": 59639,
+   "first_ts": 1798483295.1230803,
+   "last_mcap": 59639,
+   "last_ts": 1798483295.1230803,
+   "profile": "migrated",
+   "symbol": "COURT"
+  },
   "solana:2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
    "count": 1,
    "first_mcap": 94181,
@@ -451,10 +460,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 18:31:45 UTC",
+ "last_run": "2026-12-28 18:41:52 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -3102,7 +3111,7 @@
      "vol_m5": 24370.24
     },
     "id": "20d4b79e",
-    "last_mcap": 52750,
+    "last_mcap": 47959,
     "missing": 0,
     "peak_mcap": 78765,
     "profile": "migrated",
@@ -3117,6 +3126,60 @@
     "trough_mcap": 44072,
     "units": 0.00012315114581349583,
     "units_left": 0.00012315114581349583
+   },
+   "395424ea": {
+    "chain": "solana",
+    "created_ts": 1798483295.1231,
+    "entry_mcap": 59639,
+    "entry_ts": 1798483295.1231,
+    "features": {
+     "age_min": 29.642538285255434,
+     "boosts": 0,
+     "buys_h1": 2981,
+     "buys_h24": 2981,
+     "buys_m5": 451,
+     "change_h1": 153,
+     "change_h24": 153,
+     "change_h6": 153,
+     "change_m5": 47.19,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.06838819996787707,
+     "insiders": 0,
+     "liquidity": 15299.64,
+     "lp_locked_pct": 100,
+     "mcap": 59639,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.2553263662421044,
+     "score": 76,
+     "sells_h1": 2605,
+     "sells_h24": 2605,
+     "sells_m5": 426,
+     "top1": 2.384612499069303,
+     "top10": 18.277258801160816,
+     "top5": 10.865083101531138,
+     "txns_h24": 5586,
+     "vol_h1": 144623.51,
+     "vol_h24": 144623.51,
+     "vol_m5": 27608.79
+    },
+    "id": "395424ea",
+    "last_mcap": 53981,
+    "missing": 0,
+    "peak_mcap": 59639,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "COURT",
+    "tf": "minute",
+    "token": "2c75M5YkNJuqBukf9CGeN5aL3HeNb1GYoNFrR55Epump",
+    "tp_done": [],
+    "trough_mcap": 53981,
+    "units": 0.00016264524891430103,
+    "units_left": 0.00016264524891430103
    }
   },
   "started_ts": 1797891370.8394597,
@@ -83842,5 +83905,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16230
+ "runs": 16232
 }
