@@ -423,15 +423,6 @@
    "profile": "migrated",
    "symbol": "PAIR"
   },
-  "solana:s24NkrzaWRSLv1QS3er7PSvK6VpshgTpmUbTbAUpump": {
-   "count": 1,
-   "first_mcap": 78233,
-   "first_ts": 1797886017.1996803,
-   "last_mcap": 78233,
-   "last_ts": 1797886017.1996803,
-   "profile": "migrated",
-   "symbol": "DEGENSANTA"
-  },
   "solana:svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump": {
    "count": 1,
    "first_mcap": 875787,
@@ -442,7 +433,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 20:41:12 UTC",
+ "last_run": "2026-12-28 20:51:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -83882,11 +83873,10 @@
   "solana:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798132071.743335,
   "solana:GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump": 1798449125.5919187,
   "solana:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798163545.1705582,
-  "solana:HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump": 1797886015.5416715,
   "solana:HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump": 1798170716.6370192,
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16256
+ "runs": 16258
 }
