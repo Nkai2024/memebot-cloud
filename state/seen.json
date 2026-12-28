@@ -198,15 +198,6 @@
    "profile": "migrated",
    "symbol": "J*B"
   },
-  "solana:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": {
-   "count": 1,
-   "first_mcap": 213892,
-   "first_ts": 1797883616.458292,
-   "last_mcap": 213892,
-   "last_ts": 1797883616.458292,
-   "profile": "migrated",
-   "symbol": "CC"
-  },
   "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
    "count": 1,
    "first_mcap": 1161321,
@@ -451,7 +442,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 19:56:12 UTC",
+ "last_run": "2026-12-28 20:11:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3160,7 +3151,7 @@
      "vol_m5": 24370.24
     },
     "id": "20d4b79e",
-    "last_mcap": 60681,
+    "last_mcap": 47794,
     "missing": 0,
     "peak_mcap": 78765,
     "profile": "migrated",
@@ -3172,7 +3163,7 @@
     "tf": "minute",
     "token": "ALJkae914uHWkhYpNakWU9FUdxJGzEwVd2zGJyqk4iMS",
     "tp_done": [],
-    "trough_mcap": 44072,
+    "trough_mcap": 42502,
     "units": 0.00012315114581349583,
     "units_left": 0.00012315114581349583
    }
@@ -83885,7 +83876,6 @@
   "solana:EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump": 1797935791.8913321,
   "solana:EwtwBZDRwEVgXw9cYGPZDj4sEY1Sfi5ZCAQhovTWpump": 1797888115.6439877,
   "solana:F9LTX7zc9V1Hek9hqEYrMq6BgbQ7PDLVGst2vt1Ppump": 1798042474.901063,
-  "solana:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797883015.5113418,
   "solana:FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump": 1798082933.0898206,
   "solana:FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5": 1798393690.5475864,
   "solana:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798132071.743335,
@@ -83898,5 +83888,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16247
+ "runs": 16250
 }
