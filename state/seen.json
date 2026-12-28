@@ -442,7 +442,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 20:31:12 UTC",
+ "last_run": "2026-12-28 20:41:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3109,12 +3109,10 @@
     "trough_mcap": 29400,
     "units": 0.00016264524891430103,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-28",
-  "positions": {
-   "20d4b79e": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798490028.766082,
     "created_ts": 1798476694.9383879,
     "entry_mcap": 78765,
     "entry_ts": 1798476694.9383879,
@@ -3151,23 +3149,28 @@
      "vol_m5": 24370.24
     },
     "id": "20d4b79e",
-    "last_mcap": 42617,
+    "last_mcap": 36934,
     "missing": 0,
     "peak_mcap": 78765,
+    "pnl": -5.587989513108615,
+    "pnl_pct": -55.879895131086144,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 4.412010486891385,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "GEMBER",
     "tf": "minute",
     "token": "ALJkae914uHWkhYpNakWU9FUdxJGzEwVd2zGJyqk4iMS",
     "tp_done": [],
-    "trough_mcap": 42381,
+    "trough_mcap": 36934,
     "units": 0.00012315114581349583,
-    "units_left": 0.00012315114581349583
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-28",
+  "positions": {},
   "started_ts": 1797891370.8394597,
   "version": "v5"
  },
@@ -83877,7 +83880,6 @@
   "solana:FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump": 1798082933.0898206,
   "solana:FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5": 1798393690.5475864,
   "solana:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798132071.743335,
-  "solana:G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc": 1797885115.5357604,
   "solana:GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump": 1798449125.5919187,
   "solana:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798163545.1705582,
   "solana:HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump": 1797886015.5416715,
@@ -83886,5 +83888,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16254
+ "runs": 16256
 }
