@@ -144,15 +144,6 @@
    "profile": "survivor",
    "symbol": "Cheese"
   },
-  "solana:5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump": {
-   "count": 1,
-   "first_mcap": 132191,
-   "first_ts": 1797812251.0888505,
-   "last_mcap": 132191,
-   "last_ts": 1797812251.0888505,
-   "profile": "migrated",
-   "symbol": "PUMPMAS"
-  },
   "solana:67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump": {
    "count": 1,
    "first_mcap": 101595,
@@ -496,7 +487,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 00:12:51 UTC",
+ "last_run": "2026-12-28 00:22:51 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -2966,7 +2957,7 @@
      "vol_m5": 15214.95
     },
     "id": "14034f0c",
-    "last_mcap": 347199,
+    "last_mcap": 329493,
     "missing": 0,
     "peak_mcap": 859414,
     "profile": "migrated",
@@ -3023,7 +3014,7 @@
      "vol_m5": 16266.43
     },
     "id": "d069eb9d",
-    "last_mcap": 845317,
+    "last_mcap": 846573,
     "missing": 0,
     "peak_mcap": 1108564,
     "profile": "survivor",
@@ -3035,7 +3026,7 @@
     "tf": "hour",
     "token": "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump",
     "tp_done": [],
-    "trough_mcap": 843822,
+    "trough_mcap": 843799,
     "units": 9.678813078171881e-06,
     "units_left": 9.678813078171881e-06
    }
@@ -83765,5 +83756,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16010
+ "runs": 16012
 }
