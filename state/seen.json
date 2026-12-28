@@ -162,15 +162,6 @@
    "profile": "migrated",
    "symbol": "MEMEC"
   },
-  "solana:6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump": {
-   "count": 1,
-   "first_mcap": 137666,
-   "first_ts": 1797880316.3446543,
-   "last_mcap": 137666,
-   "last_ts": 1797880316.3446543,
-   "profile": "migrated",
-   "symbol": "PUMPILLIONS"
-  },
   "solana:6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump": {
    "count": 1,
    "first_mcap": 71337,
@@ -460,7 +451,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 19:01:45 UTC",
+ "last_run": "2026-12-28 19:16:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3169,7 +3160,7 @@
      "vol_m5": 24370.24
     },
     "id": "20d4b79e",
-    "last_mcap": 51665,
+    "last_mcap": 57112,
     "missing": 0,
     "peak_mcap": 78765,
     "profile": "migrated",
@@ -83908,5 +83899,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16236
+ "runs": 16239
 }
