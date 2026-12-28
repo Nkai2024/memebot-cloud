@@ -424,7 +424,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 22:56:12 UTC",
+ "last_run": "2026-12-28 23:06:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3149,12 +3149,10 @@
     "trough_mcap": 36934,
     "units": 0.00012315114581349583,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-28",
-  "positions": {
-   "9aa69d69": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798499208.8158934,
     "created_ts": 1798497962.2165449,
     "entry_mcap": 68608,
     "entry_ts": 1798497962.2165449,
@@ -3191,23 +3189,30 @@
      "vol_m5": 47100.44
     },
     "id": "9aa69d69",
-    "last_mcap": 58471,
+    "last_mcap": 63705,
     "missing": 0,
-    "peak_mcap": 68608,
+    "peak_mcap": 100959,
+    "pnl": 2.3129425897854468,
+    "pnl_pct": 23.12942589785447,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 12.312942589785447,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "UNRESTRICTED",
     "tf": "minute",
     "token": "J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 46542,
     "units": 0.0001413829291044776,
-    "units_left": 0.0001413829291044776
+    "units_left": 0.0
    }
-  },
+  ],
+  "last_summary_day": "2026-12-28",
+  "positions": {},
   "started_ts": 1797891370.8394597,
   "version": "v5"
  },
@@ -83923,5 +83928,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16283
+ "runs": 16285
 }
