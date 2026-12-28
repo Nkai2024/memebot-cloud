@@ -45,15 +45,6 @@
    "profile": "migrated",
    "symbol": "PERC"
   },
-  "solana:2z4xS54SusXQ6rC1uQoXeWMFEivKG93DC6oBUH9fpump": {
-   "count": 1,
-   "first_mcap": 107653,
-   "first_ts": 1797889316.6777828,
-   "last_mcap": 107653,
-   "last_ts": 1797889316.6777828,
-   "profile": "migrated",
-   "symbol": "PEPEC"
-  },
   "solana:31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": {
    "count": 1,
    "first_mcap": 94209,
@@ -424,7 +415,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-28 21:36:12 UTC",
+ "last_run": "2026-12-28 21:46:12 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -83868,5 +83859,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16267
+ "runs": 16269
 }
