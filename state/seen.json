@@ -126,15 +126,6 @@
    "profile": "migrated",
    "symbol": "ZECT"
   },
-  "solana:6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump": {
-   "count": 1,
-   "first_mcap": 71337,
-   "first_ts": 1797964270.5226994,
-   "last_mcap": 71337,
-   "last_ts": 1797964270.5226994,
-   "profile": "migrated",
-   "symbol": "MUNARA"
-  },
   "solana:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
    "count": 1,
    "first_mcap": 670325,
@@ -388,7 +379,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 18:29:37 UTC",
+ "last_run": "2026-12-29 18:39:37 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3291,12 +3282,10 @@
     "trough_mcap": 80862,
     "units": 0.00010308511429694889,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-28",
-  "positions": {
-   "07b604c4": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798569193.2906923,
     "created_ts": 1798527310.8380992,
     "entry_mcap": 303859,
     "entry_ts": 1798527310.8380992,
@@ -3333,22 +3322,88 @@
      "vol_m5": 604.13
     },
     "id": "07b604c4",
-    "last_mcap": 252910,
+    "last_mcap": 191702,
     "missing": 0,
     "peak_mcap": 380970,
+    "pnl": -4.0639437436442565,
+    "pnl_pct": -40.63943743644256,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 5.9360562563557435,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "PCT",
     "tf": "hour",
     "token": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
     "tp_done": [],
-    "trough_mcap": 227948,
+    "trough_mcap": 191702,
     "units": 3.192270098960373e-05,
-    "units_left": 3.192270098960373e-05
+    "units_left": 0.0
    },
+   {
+    "chain": "solana",
+    "close_ts": 1798569313.2917633,
+    "created_ts": 1798527011.2148852,
+    "entry_mcap": 1325310,
+    "entry_ts": 1798527011.2148852,
+    "features": {
+     "age_min": 1626.359212998549,
+     "boosts": 0,
+     "buys_h1": 1716,
+     "buys_h24": 57241,
+     "buys_m5": 75,
+     "change_h1": -3.03,
+     "change_h24": 140,
+     "change_h6": 75.39,
+     "change_m5": -6.11,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.019481442756261954,
+     "insiders": 0,
+     "liquidity": 94738.4,
+     "lp_locked_pct": 99.99868484546694,
+     "mcap": 1325310,
+     "n_socials": 3,
+     "n_warn": 0,
+     "retracement_now": 0.34837271143479775,
+     "score": 79,
+     "sells_h1": 1215,
+     "sells_h24": 42328,
+     "sells_m5": 69,
+     "top1": 1.6012729354457356,
+     "top10": 11.501847683146625,
+     "top5": 6.914197810895471,
+     "txns_h24": 99569,
+     "vol_h1": 132885.92,
+     "vol_h24": 4191472.24,
+     "vol_m5": 6475.85
+    },
+    "id": "ccdc9d38",
+    "last_mcap": 1162422,
+    "missing": 0,
+    "peak_mcap": 3472168,
+    "pnl": 1.1165094051957638,
+    "pnl_pct": 11.165094051957647,
+    "profile": "survivor",
+    "realized": 11.116509405195764,
+    "reason": "moon bag stopped at entry",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "2027",
+    "tf": "hour",
+    "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 1162422,
+    "units": 7.319042337264489e-06,
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-28",
+  "positions": {
    "32412a9d": {
     "chain": "solana",
     "created_ts": 1798560892.4840868,
@@ -3387,9 +3442,9 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 143418,
+    "last_mcap": 163626,
     "missing": 0,
-    "peak_mcap": 162187,
+    "peak_mcap": 163626,
     "profile": "migrated",
     "realized": 9.274040941042365,
     "size": 10,
@@ -3443,7 +3498,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 871518,
+    "last_mcap": 890113,
     "missing": 0,
     "peak_mcap": 1015274,
     "profile": "survivor",
@@ -3460,62 +3515,6 @@
     "trough_mcap": 569077,
     "units": 1.4470592622981389e-05,
     "units_left": 4.3411777868944165e-06
-   },
-   "ccdc9d38": {
-    "chain": "solana",
-    "created_ts": 1798527011.2148852,
-    "entry_mcap": 1325310,
-    "entry_ts": 1798527011.2148852,
-    "features": {
-     "age_min": 1626.359212998549,
-     "boosts": 0,
-     "buys_h1": 1716,
-     "buys_h24": 57241,
-     "buys_m5": 75,
-     "change_h1": -3.03,
-     "change_h24": 140,
-     "change_h6": 75.39,
-     "change_m5": -6.11,
-     "creator_pct": 0.0,
-     "dex": "pumpswap",
-     "first_candle_share": 0.019481442756261954,
-     "insiders": 0,
-     "liquidity": 94738.4,
-     "lp_locked_pct": 99.99868484546694,
-     "mcap": 1325310,
-     "n_socials": 3,
-     "n_warn": 0,
-     "retracement_now": 0.34837271143479775,
-     "score": 79,
-     "sells_h1": 1215,
-     "sells_h24": 42328,
-     "sells_m5": 69,
-     "top1": 1.6012729354457356,
-     "top10": 11.501847683146625,
-     "top5": 6.914197810895471,
-     "txns_h24": 99569,
-     "vol_h1": 132885.92,
-     "vol_h24": 4191472.24,
-     "vol_m5": 6475.85
-    },
-    "id": "ccdc9d38",
-    "last_mcap": 1735259,
-    "missing": 0,
-    "peak_mcap": 3472168,
-    "profile": "survivor",
-    "realized": 8.640734998151375,
-    "size": 10,
-    "status": "open",
-    "strategy": "INSTANT",
-    "symbol": "2027",
-    "tf": "hour",
-    "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-    "tp_done": [
-     0
-    ],
-    "trough_mcap": 1241411,
-    "units": 7.319042337264489e-06,
-    "units_left": 2.1957127011793467e-06
    }
   },
   "started_ts": 1797891370.8394597,
@@ -84227,5 +84226,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16518
+ "runs": 16520
 }
