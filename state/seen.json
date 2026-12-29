@@ -234,15 +234,6 @@
    "profile": "migrated",
    "symbol": "PUMPC"
   },
-  "solana:D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E": {
-   "count": 1,
-   "first_mcap": 67237,
-   "first_ts": 1797952268.7928967,
-   "last_mcap": 67237,
-   "last_ts": 1797952268.7928967,
-   "profile": "migrated",
-   "symbol": "L2E"
-  },
   "solana:DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump": {
    "count": 1,
    "first_mcap": 65810,
@@ -388,7 +379,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 15:10:03 UTC",
+ "last_run": "2026-12-29 15:25:03 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3273,7 +3264,7 @@
      "vol_m5": 604.13
     },
     "id": "07b604c4",
-    "last_mcap": 323132,
+    "last_mcap": 320447,
     "missing": 0,
     "peak_mcap": 357907,
     "profile": "survivor",
@@ -3327,9 +3318,9 @@
      "vol_m5": 6475.85
     },
     "id": "ccdc9d38",
-    "last_mcap": 2089530,
+    "last_mcap": 2390380,
     "missing": 0,
-    "peak_mcap": 2123852,
+    "peak_mcap": 2434973,
     "profile": "survivor",
     "realized": 8.640734998151375,
     "size": 10,
@@ -84055,5 +84046,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16478
+ "runs": 16481
 }
