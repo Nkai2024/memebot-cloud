@@ -108,15 +108,6 @@
    "profile": "migrated",
    "symbol": "BIT"
   },
-  "solana:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
-   "count": 1,
-   "first_mcap": 266436,
-   "first_ts": 1797898884.287431,
-   "last_mcap": 266436,
-   "last_ts": 1797898884.287431,
-   "profile": "migrated",
-   "symbol": "Pilly"
-  },
   "solana:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": {
    "count": 1,
    "first_mcap": 631872,
@@ -415,10 +406,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 00:21:12 UTC",
+ "last_run": "2026-12-29 00:31:12 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -83918,5 +83909,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16300
+ "runs": 16302
 }
