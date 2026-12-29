@@ -388,7 +388,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 10:50:21 UTC",
+ "last_run": "2026-12-29 11:00:21 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3273,7 +3273,7 @@
      "vol_m5": 604.13
     },
     "id": "07b604c4",
-    "last_mcap": 277220,
+    "last_mcap": 275465,
     "missing": 0,
     "peak_mcap": 317381,
     "profile": "survivor",
@@ -3327,7 +3327,7 @@
      "vol_m5": 6475.85
     },
     "id": "ccdc9d38",
-    "last_mcap": 1729250,
+    "last_mcap": 1719008,
     "missing": 0,
     "peak_mcap": 1746371,
     "profile": "survivor",
@@ -84029,7 +84029,6 @@
   "solana:28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump": 1798224664.5463943,
   "solana:2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump": 1798072433.0255067,
   "solana:2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump": 1798099118.856923,
-  "solana:3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump": 1797936991.9164736,
   "solana:3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": 1798186616.7372358,
   "solana:4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump": 1798187816.77783,
   "solana:7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": 1798149745.054664,
@@ -84058,5 +84057,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16426
+ "runs": 16428
 }
