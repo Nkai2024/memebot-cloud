@@ -198,6 +198,15 @@
    "profile": "migrated",
    "symbol": "GEMBER"
   },
+  "solana:BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq": {
+   "count": 1,
+   "first_mcap": 63164,
+   "first_ts": 1798560892.4840658,
+   "last_mcap": 63164,
+   "last_ts": 1798560892.4840658,
+   "profile": "migrated",
+   "symbol": "ZEC"
+  },
   "solana:BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf": {
    "count": 1,
    "first_mcap": 53374,
@@ -379,10 +388,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 16:05:03 UTC",
+ "last_run": "2026-12-29 16:20:03 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -3264,9 +3273,9 @@
      "vol_m5": 604.13
     },
     "id": "07b604c4",
-    "last_mcap": 335100,
+    "last_mcap": 380970,
     "missing": 0,
-    "peak_mcap": 362217,
+    "peak_mcap": 380970,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -3279,6 +3288,60 @@
     "trough_mcap": 227948,
     "units": 3.192270098960373e-05,
     "units_left": 3.192270098960373e-05
+   },
+   "32412a9d": {
+    "chain": "solana",
+    "created_ts": 1798560892.4840868,
+    "entry_mcap": 63164,
+    "entry_ts": 1798560892.4840868,
+    "features": {
+     "age_min": 11.585763645172118,
+     "boosts": 0,
+     "buys_h1": 1550,
+     "buys_h24": 1550,
+     "buys_m5": 481,
+     "change_h1": 160,
+     "change_h24": 160,
+     "change_h6": 160,
+     "change_m5": 54.54,
+     "creator_pct": 0.0,
+     "dex": "raydium",
+     "first_candle_share": 0.004397742863677297,
+     "insiders": 0,
+     "liquidity": 16511.08,
+     "lp_locked_pct": 99.99999997156573,
+     "mcap": 63164,
+     "n_socials": 2,
+     "n_warn": 1,
+     "retracement_now": 1.0,
+     "score": 82,
+     "sells_h1": 1264,
+     "sells_h24": 1264,
+     "sells_m5": 410,
+     "top1": 2.9790624813709,
+     "top10": 17.8647714040793,
+     "top5": 11.3893398869719,
+     "txns_h24": 2814,
+     "vol_h1": 94135.04,
+     "vol_h24": 94135.04,
+     "vol_m5": 29938.95
+    },
+    "id": "32412a9d",
+    "last_mcap": 73490,
+    "missing": 0,
+    "peak_mcap": 73490,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "ZEC",
+    "tf": "minute",
+    "token": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
+    "tp_done": [],
+    "trough_mcap": 59659,
+    "units": 0.00015356848837945664,
+    "units_left": 0.00015356848837945664
    },
    "ccdc9d38": {
     "chain": "solana",
@@ -3318,7 +3381,7 @@
      "vol_m5": 6475.85
     },
     "id": "ccdc9d38",
-    "last_mcap": 2732956,
+    "last_mcap": 2826021,
     "missing": 0,
     "peak_mcap": 3472168,
     "profile": "survivor",
@@ -84046,5 +84109,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16489
+ "runs": 16492
 }
