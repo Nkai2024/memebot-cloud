@@ -180,15 +180,6 @@
    "profile": "survivor",
    "symbol": "2027"
   },
-  "solana:9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
-   "count": 1,
-   "first_mcap": 1161321,
-   "first_ts": 1797927683.0039053,
-   "last_mcap": 1161321,
-   "last_ts": 1797927683.0039053,
-   "profile": "survivor",
-   "symbol": "SOLC"
-  },
   "solana:9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": {
    "count": 1,
    "first_mcap": 84273,
@@ -415,7 +406,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 08:15:21 UTC",
+ "last_run": "2026-12-29 08:25:21 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3300,7 +3291,7 @@
      "vol_m5": 604.13
     },
     "id": "07b604c4",
-    "last_mcap": 239826,
+    "last_mcap": 270201,
     "missing": 0,
     "peak_mcap": 303859,
     "profile": "survivor",
@@ -3354,7 +3345,7 @@
      "vol_m5": 6475.85
     },
     "id": "ccdc9d38",
-    "last_mcap": 1354853,
+    "last_mcap": 1290478,
     "missing": 0,
     "peak_mcap": 1497611,
     "profile": "survivor",
@@ -3366,7 +3357,7 @@
     "tf": "hour",
     "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
     "tp_done": [],
-    "trough_mcap": 1295450,
+    "trough_mcap": 1289247,
     "units": 7.319042337264489e-06,
     "units_left": 7.319042337264489e-06
    }
@@ -84084,5 +84075,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16395
+ "runs": 16397
 }
