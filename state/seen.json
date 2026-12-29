@@ -99,15 +99,6 @@
    "profile": "migrated",
    "symbol": "BIT"
   },
-  "solana:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": {
-   "count": 1,
-   "first_mcap": 631872,
-   "first_ts": 1797933392.8779511,
-   "last_mcap": 631872,
-   "last_ts": 1797933392.8779511,
-   "profile": "survivor",
-   "symbol": "Cheese"
-  },
   "solana:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": {
    "count": 1,
    "first_mcap": 303859,
@@ -406,7 +397,7 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 09:55:21 UTC",
+ "last_run": "2026-12-29 10:05:21 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3291,9 +3282,9 @@
      "vol_m5": 604.13
     },
     "id": "07b604c4",
-    "last_mcap": 292359,
+    "last_mcap": 299339,
     "missing": 0,
-    "peak_mcap": 315777,
+    "peak_mcap": 317381,
     "profile": "survivor",
     "realized": 0.0,
     "size": 10,
@@ -3345,7 +3336,7 @@
      "vol_m5": 6475.85
     },
     "id": "ccdc9d38",
-    "last_mcap": 1376010,
+    "last_mcap": 1420320,
     "missing": 0,
     "peak_mcap": 1497611,
     "profile": "survivor",
@@ -84075,5 +84066,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16415
+ "runs": 16417
 }
