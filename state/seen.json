@@ -144,6 +144,15 @@
    "profile": "migrated",
    "symbol": "MUNARA"
   },
+  "solana:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": {
+   "count": 1,
+   "first_mcap": 2565632,
+   "first_ts": 1798531511.172703,
+   "last_mcap": 2565632,
+   "last_ts": 1798531511.172703,
+   "profile": "survivor",
+   "symbol": "MEOWZILLA"
+  },
   "solana:7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump": {
    "count": 1,
    "first_mcap": 69219,
@@ -406,10 +415,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 07:50:21 UTC",
+ "last_run": "2026-12-29 08:05:28 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -3233,7 +3242,7 @@
      "vol_m5": 604.13
     },
     "id": "07b604c4",
-    "last_mcap": 244814,
+    "last_mcap": 243271,
     "missing": 0,
     "peak_mcap": 303859,
     "profile": "survivor",
@@ -3248,6 +3257,60 @@
     "trough_mcap": 227948,
     "units": 3.192270098960373e-05,
     "units_left": 3.192270098960373e-05
+   },
+   "164e1c2a": {
+    "chain": "solana",
+    "created_ts": 1798531511.1727219,
+    "entry_mcap": 2565632,
+    "entry_ts": 1798531511.1727219,
+    "features": {
+     "age_min": 2190.010748887062,
+     "boosts": 0,
+     "buys_h1": 5908,
+     "buys_h24": 121540,
+     "buys_m5": 170,
+     "change_h1": 43.8,
+     "change_h24": 34.07,
+     "change_h6": 0.83,
+     "change_m5": -4.63,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.04569399818209598,
+     "insiders": 0,
+     "liquidity": 114550.75,
+     "lp_locked_pct": 100,
+     "mcap": 2565632,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.6446563575098321,
+     "score": 70,
+     "sells_h1": 3074,
+     "sells_h24": 87673,
+     "sells_m5": 142,
+     "top1": 2.142974694644315,
+     "top10": 21.136444811529756,
+     "top5": 10.636921645620083,
+     "txns_h24": 209213,
+     "vol_h1": 201414.61,
+     "vol_h24": 2272450.63,
+     "vol_m5": 6156.65
+    },
+    "id": "164e1c2a",
+    "last_mcap": 2565632,
+    "missing": 0,
+    "peak_mcap": 2565632,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "MEOWZILLA",
+    "tf": "hour",
+    "token": "7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump",
+    "tp_done": [],
+    "trough_mcap": 2565632,
+    "units": 3.7807448613051284e-06,
+    "units_left": 3.7807448613051284e-06
    },
    "ccdc9d38": {
     "chain": "solana",
@@ -3287,7 +3350,7 @@
      "vol_m5": 6475.85
     },
     "id": "ccdc9d38",
-    "last_mcap": 1324852,
+    "last_mcap": 1333272,
     "missing": 0,
     "peak_mcap": 1497611,
     "profile": "survivor",
@@ -3299,7 +3362,7 @@
     "tf": "hour",
     "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
     "tp_done": [],
-    "trough_mcap": 1324852,
+    "trough_mcap": 1295450,
     "units": 7.319042337264489e-06,
     "units_left": 7.319042337264489e-06
    }
@@ -84017,5 +84080,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16390
+ "runs": 16393
 }
