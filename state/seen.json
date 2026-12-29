@@ -288,15 +288,6 @@
    "profile": "migrated",
    "symbol": "REPL"
   },
-  "solana:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
-   "count": 1,
-   "first_mcap": 85606,
-   "first_ts": 1797962469.4623468,
-   "last_mcap": 85606,
-   "last_ts": 1797962469.4623468,
-   "profile": "migrated",
-   "symbol": "Qavvi"
-  },
   "solana:Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump": {
    "count": 1,
    "first_mcap": 70995,
@@ -397,10 +388,10 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-29 17:54:44 UTC",
+ "last_run": "2026-12-29 18:09:37 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -3282,7 +3273,7 @@
      "vol_m5": 604.13
     },
     "id": "07b604c4",
-    "last_mcap": 295115,
+    "last_mcap": 271583,
     "missing": 0,
     "peak_mcap": 380970,
     "profile": "survivor",
@@ -3336,21 +3327,23 @@
      "vol_m5": 33391.23
     },
     "id": "1e91145a",
-    "last_mcap": 101698,
+    "last_mcap": 134814,
     "missing": 0,
-    "peak_mcap": 110294,
+    "peak_mcap": 134814,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.687893648044039,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "BLUE",
     "tf": "minute",
     "token": "71KSxytHwFC5XAsNFe3VNjEaHKJ5QuShGUPwquE7pump",
-    "tp_done": [],
-    "trough_mcap": 87341,
+    "tp_done": [
+     0
+    ],
+    "trough_mcap": 80862,
     "units": 0.00010308511429694889,
-    "units_left": 0.00010308511429694889
+    "units_left": 3.0925534289084674e-05
    },
    "32412a9d": {
     "chain": "solana",
@@ -3390,7 +3383,7 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 95761,
+    "last_mcap": 126405,
     "missing": 0,
     "peak_mcap": 162187,
     "profile": "migrated",
@@ -3446,9 +3439,9 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 938714,
+    "last_mcap": 972717,
     "missing": 0,
-    "peak_mcap": 938714,
+    "peak_mcap": 972717,
     "profile": "survivor",
     "realized": 8.902020776041471,
     "size": 10,
@@ -3502,7 +3495,7 @@
      "vol_m5": 6475.85
     },
     "id": "ccdc9d38",
-    "last_mcap": 2657677,
+    "last_mcap": 2114249,
     "missing": 0,
     "peak_mcap": 3472168,
     "profile": "survivor",
@@ -84230,5 +84223,5 @@
   "solana:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797974757.5300891,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16511
+ "runs": 16514
 }
