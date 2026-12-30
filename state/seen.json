@@ -117,6 +117,15 @@
    "profile": "migrated",
    "symbol": "ZECT"
   },
+  "solana:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": {
+   "count": 1,
+   "first_mcap": 281896,
+   "first_ts": 1798610325.5894275,
+   "last_mcap": 281896,
+   "last_ts": 1798610325.5894275,
+   "profile": "survivor",
+   "symbol": "MOLLOP"
+  },
   "solana:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
    "count": 1,
    "first_mcap": 670325,
@@ -352,10 +361,10 @@
    "symbol": "PAIR"
   }
  },
- "last_run": "2026-12-30 05:48:55 UTC",
+ "last_run": "2026-12-30 05:59:02 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -3415,7 +3424,7 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 115646,
+    "last_mcap": 97962,
     "missing": 0,
     "peak_mcap": 164683,
     "profile": "migrated",
@@ -3471,7 +3480,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2545362,
+    "last_mcap": 2547521,
     "missing": 0,
     "peak_mcap": 3440573,
     "profile": "survivor",
@@ -3489,6 +3498,60 @@
     "trough_mcap": 569077,
     "units": 1.4470592622981389e-05,
     "units_left": 2.1705888934472083e-06
+   },
+   "ffc0d4d4": {
+    "chain": "solana",
+    "created_ts": 1798610325.589447,
+    "entry_mcap": 281896,
+    "entry_ts": 1798610325.589447,
+    "features": {
+     "age_min": 1540.6840548872947,
+     "boosts": 0,
+     "buys_h1": 1013,
+     "buys_h24": 11762,
+     "buys_m5": 484,
+     "change_h1": 262,
+     "change_h24": 133,
+     "change_h6": 528,
+     "change_m5": -37.48,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.14105342764040452,
+     "insiders": 0,
+     "liquidity": 41316.17,
+     "lp_locked_pct": 100,
+     "mcap": 281896,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.4243188076821188,
+     "score": 76,
+     "sells_h1": 978,
+     "sells_h24": 12125,
+     "sells_m5": 446,
+     "top1": 3.123917357767787,
+     "top10": 22.280627850809807,
+     "top5": 13.377264724208475,
+     "txns_h24": 23887,
+     "vol_h1": 142283.37,
+     "vol_h24": 1080513.45,
+     "vol_m5": 55003.85
+    },
+    "id": "ffc0d4d4",
+    "last_mcap": 288405,
+    "missing": 0,
+    "peak_mcap": 306964,
+    "profile": "survivor",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "MOLLOP",
+    "tf": "hour",
+    "token": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
+    "tp_done": [],
+    "trough_mcap": 281896,
+    "units": 3.440985327922354e-05,
+    "units_left": 3.440985327922354e-05
    }
   },
   "started_ts": 1797891370.8394597,
@@ -84205,5 +84268,5 @@
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16654
+ "runs": 16656
 }
