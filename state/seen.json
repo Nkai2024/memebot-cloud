@@ -370,11 +370,11 @@
    "symbol": "PRECIOUS"
   }
  },
- "last_run": "2026-12-30 01:04:14 UTC",
+ "last_run": "2026-12-30 01:14:14 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -3433,7 +3433,7 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 91792,
+    "last_mcap": 74672,
     "missing": 0,
     "peak_mcap": 164683,
     "profile": "migrated",
@@ -3489,7 +3489,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 1593926,
+    "last_mcap": 1586240,
     "missing": 0,
     "peak_mcap": 1871497,
     "profile": "survivor",
@@ -84220,5 +84220,5 @@
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16597
+ "runs": 16599
 }
