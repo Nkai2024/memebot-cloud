@@ -379,7 +379,7 @@
    "symbol": "PAIR"
   }
  },
- "last_run": "2026-12-30 14:03:27 UTC",
+ "last_run": "2026-12-30 14:18:27 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3558,7 +3558,7 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 132530,
+    "last_mcap": 136817,
     "missing": 0,
     "peak_mcap": 181524,
     "profile": "migrated",
@@ -3614,9 +3614,9 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2987506,
+    "last_mcap": 3403264,
     "missing": 0,
-    "peak_mcap": 3440573,
+    "peak_mcap": 3468501,
     "profile": "survivor",
     "realized": 16.031996959832917,
     "size": 10,
@@ -3671,7 +3671,7 @@
      "vol_m5": 3106.18
     },
     "id": "a11efe45",
-    "last_mcap": 303113,
+    "last_mcap": 320611,
     "missing": 0,
     "peak_mcap": 340444,
     "profile": "survivor",
@@ -84402,5 +84402,5 @@
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805,
   "solana:y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump": 1798042774.8764086
  },
- "runs": 16753
+ "runs": 16756
 }
