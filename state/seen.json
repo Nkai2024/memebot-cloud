@@ -361,7 +361,7 @@
    "symbol": "PAIR"
   }
  },
- "last_run": "2026-12-30 18:52:57 UTC",
+ "last_run": "2026-12-30 19:02:58 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3500,7 +3500,7 @@
     "units_left": 0.0
    }
   ],
-  "last_summary_day": "2026-12-29",
+  "last_summary_day": "2026-12-30",
   "positions": {
    "32412a9d": {
     "chain": "solana",
@@ -3540,7 +3540,7 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 134106,
+    "last_mcap": 124048,
     "missing": 0,
     "peak_mcap": 210237,
     "profile": "migrated",
@@ -3596,7 +3596,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 4168696,
+    "last_mcap": 3994537,
     "missing": 0,
     "peak_mcap": 4470260,
     "profile": "survivor",
@@ -3653,7 +3653,7 @@
      "vol_m5": 3106.18
     },
     "id": "a11efe45",
-    "last_mcap": 256465,
+    "last_mcap": 252777,
     "missing": 0,
     "peak_mcap": 340444,
     "profile": "survivor",
@@ -84381,5 +84381,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 16811
+ "runs": 16813
 }
