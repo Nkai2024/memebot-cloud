@@ -370,10 +370,10 @@
    "symbol": "PAIR"
   }
  },
- "last_run": "2026-12-31 06:32:30 UTC",
+ "last_run": "2026-12-31 06:47:23 UTC",
  "last_summary": {
-  "alerts": 1,
-  "checked": 1,
+  "alerts": 0,
+  "checked": 0,
   "rejected_safety": 0
  },
  "paper": {
@@ -3565,12 +3565,10 @@
     "trough_mcap": 196919,
     "units": 3.4343942188877515e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-30",
-  "positions": {
-   "2df43c57": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798699019.6428463,
     "created_ts": 1798698433.4766195,
     "entry_mcap": 132954,
     "entry_ts": 1798698433.4766195,
@@ -3607,22 +3605,28 @@
      "vol_m5": 32709
     },
     "id": "2df43c57",
-    "last_mcap": 85925,
+    "last_mcap": 53292,
     "missing": 0,
     "peak_mcap": 132954,
+    "pnl": -6.2285871203574175,
+    "pnl_pct": -62.285871203574175,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 3.771412879642583,
+    "reason": "stop loss -50%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "CLAUDE",
     "tf": "minute",
     "token": "6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump",
     "tp_done": [],
-    "trough_mcap": 85925,
+    "trough_mcap": 53292,
     "units": 7.295756427034914e-05,
-    "units_left": 7.295756427034914e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-30",
+  "positions": {
    "32412a9d": {
     "chain": "solana",
     "created_ts": 1798560892.4840868,
@@ -3661,7 +3665,7 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 77766,
+    "last_mcap": 78070,
     "missing": 0,
     "peak_mcap": 210237,
     "profile": "migrated",
@@ -3717,9 +3721,9 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 114143,
+    "last_mcap": 100551,
     "missing": 0,
-    "peak_mcap": 114354,
+    "peak_mcap": 129786,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -3729,7 +3733,7 @@
     "tf": "minute",
     "token": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
     "tp_done": [],
-    "trough_mcap": 87225,
+    "trough_mcap": 58570,
     "units": 8.482431747031149e-05,
     "units_left": 8.482431747031149e-05
    },
@@ -3771,7 +3775,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 3012699,
+    "last_mcap": 3125301,
     "missing": 0,
     "peak_mcap": 4470260,
     "profile": "survivor",
@@ -84501,5 +84505,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 16951
+ "runs": 16954
 }
