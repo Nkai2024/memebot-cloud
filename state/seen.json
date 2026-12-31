@@ -361,7 +361,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2026-12-31 19:10:48 UTC",
+ "last_run": "2026-12-31 19:20:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3790,12 +3790,10 @@
     "trough_mcap": 988058,
     "units": 6.5826083415898695e-06,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-31",
-  "positions": {
-   "1d8057be": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798744524.645445,
     "created_ts": 1798725669.1764956,
     "entry_mcap": 845581,
     "entry_ts": 1798725669.1764956,
@@ -3832,22 +3830,28 @@
      "vol_m5": 213.1
     },
     "id": "1d8057be",
-    "last_mcap": 603596,
+    "last_mcap": 572758,
     "missing": 0,
     "peak_mcap": 894386,
+    "pnl": -3.6267725717583534,
+    "pnl_pct": -36.26772571758353,
     "profile": "survivor",
-    "realized": 0.0,
+    "realized": 6.373227428241647,
+    "reason": "stop loss -30%",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "2027",
     "tf": "hour",
     "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
     "tp_done": [],
-    "trough_mcap": 603596,
+    "trough_mcap": 572758,
     "units": 1.1471402503130983e-05,
-    "units_left": 1.1471402503130983e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-31",
+  "positions": {
    "358c2fe3": {
     "chain": "solana",
     "created_ts": 1798698733.121416,
@@ -3886,7 +3890,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 225288,
+    "last_mcap": 240080,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -3943,7 +3947,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2924265,
+    "last_mcap": 3108546,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84669,5 +84673,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17103
+ "runs": 17105
 }
