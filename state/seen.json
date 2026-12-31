@@ -90,15 +90,6 @@
    "profile": "migrated",
    "symbol": "ZQASH"
   },
-  "solana:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
-   "count": 1,
-   "first_mcap": 90392,
-   "first_ts": 1798103920.147328,
-   "last_mcap": 90392,
-   "last_ts": 1798103920.147328,
-   "profile": "migrated",
-   "symbol": "ZECT"
-  },
   "solana:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": {
    "count": 1,
    "first_mcap": 114354,
@@ -370,7 +361,7 @@
    "symbol": "PAIR"
   }
  },
- "last_run": "2026-12-31 09:16:53 UTC",
+ "last_run": "2026-12-31 09:26:53 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3725,7 +3716,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 518561,
+    "last_mcap": 433661,
     "missing": 0,
     "peak_mcap": 692671,
     "profile": "migrated",
@@ -3782,7 +3773,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 3789614,
+    "last_mcap": 3566999,
     "missing": 0,
     "peak_mcap": 4470260,
     "profile": "survivor",
@@ -84511,5 +84502,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 16984
+ "runs": 16986
 }
