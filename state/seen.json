@@ -352,7 +352,7 @@
    "symbol": "PAIR"
   }
  },
- "last_run": "2026-12-31 02:42:23 UTC",
+ "last_run": "2026-12-31 02:52:23 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3589,7 +3589,7 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 98049,
+    "last_mcap": 101082,
     "missing": 0,
     "peak_mcap": 210237,
     "profile": "migrated",
@@ -3645,7 +3645,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2976514,
+    "last_mcap": 2746899,
     "missing": 0,
     "peak_mcap": 4470260,
     "profile": "survivor",
@@ -84375,5 +84375,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 16905
+ "runs": 16907
 }
