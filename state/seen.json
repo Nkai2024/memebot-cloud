@@ -45,15 +45,6 @@
    "profile": "survivor",
    "symbol": "Ladder"
   },
-  "solana:4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump": {
-   "count": 1,
-   "first_mcap": 100120,
-   "first_ts": 1798141073.4746783,
-   "last_mcap": 100120,
-   "last_ts": 1798141073.4746783,
-   "profile": "migrated",
-   "symbol": "APEWIRE"
-  },
   "solana:4aZk4ifky8hy59dZ37LDAr3Ui8qqCkDTSLjhB94STuQu": {
    "count": 1,
    "first_mcap": 120782,
@@ -361,7 +352,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2026-12-31 19:35:48 UTC",
+ "last_run": "2026-12-31 19:45:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3890,7 +3881,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 231307,
+    "last_mcap": 251302,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -3947,7 +3938,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 3023537,
+    "last_mcap": 3116503,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84673,5 +84664,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17108
+ "runs": 17110
 }
