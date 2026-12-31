@@ -361,7 +361,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2026-12-31 11:16:53 UTC",
+ "last_run": "2026-12-31 11:31:53 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3716,7 +3716,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 832942,
+    "last_mcap": 766521,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -3773,7 +3773,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 4195992,
+    "last_mcap": 3985076,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -3830,7 +3830,7 @@
      "vol_m5": 1154.51
     },
     "id": "acbc6a44",
-    "last_mcap": 1546112,
+    "last_mcap": 1472490,
     "missing": 0,
     "peak_mcap": 1765868,
     "profile": "survivor",
@@ -84556,5 +84556,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17008
+ "runs": 17011
 }
