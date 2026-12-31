@@ -279,14 +279,14 @@
    "profile": "migrated",
    "symbol": "COINCHAIN"
   },
-  "solana:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
+  "solana:G1Smwg87FWJRsv1XQM7T7Ko3BZSaNDc2vDUAhGhRpump": {
    "count": 1,
-   "first_mcap": 212768,
-   "first_ts": 1798150646.154594,
-   "last_mcap": 212768,
-   "last_ts": 1798150646.154594,
-   "profile": "survivor",
-   "symbol": "Grinch"
+   "first_mcap": 76707,
+   "first_ts": 1798755038.1972408,
+   "last_mcap": 76707,
+   "last_ts": 1798755038.1972408,
+   "profile": "migrated",
+   "symbol": "FRONTIERRSI"
   },
   "solana:HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde": {
    "count": 1,
@@ -343,7 +343,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2026-12-31 22:05:48 UTC",
+ "last_run": "2026-12-31 22:20:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3830,6 +3830,64 @@
     "trough_mcap": 572758,
     "units": 1.1471402503130983e-05,
     "units_left": 0.0
+   },
+   {
+    "chain": "solana",
+    "close_ts": 1798755564.7172103,
+    "created_ts": 1798755038.197254,
+    "entry_mcap": 76707,
+    "entry_ts": 1798755038.197254,
+    "features": {
+     "age_min": 26.17976218064626,
+     "boosts": 0,
+     "buys_h1": 3773,
+     "buys_h24": 3773,
+     "buys_m5": 899,
+     "change_h1": 204,
+     "change_h24": 204,
+     "change_h6": 204,
+     "change_m5": 9.93,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.05816654132475304,
+     "insiders": 0,
+     "liquidity": 17712.59,
+     "lp_locked_pct": 100,
+     "mcap": 76707,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.19706797314888405,
+     "score": 73,
+     "sells_h1": 2178,
+     "sells_h24": 2178,
+     "sells_m5": 516,
+     "top1": 1.973620263468766,
+     "top10": 18.981212607257813,
+     "top5": 9.641184177900646,
+     "txns_h24": 5951,
+     "vol_h1": 74596.25,
+     "vol_h24": 74596.25,
+     "vol_m5": 18071.69
+    },
+    "id": "6f766266",
+    "last_mcap": 1174,
+    "missing": 0,
+    "peak_mcap": 77029,
+    "pnl": -9.855995332890089,
+    "pnl_pct": -98.55995332890089,
+    "profile": "migrated",
+    "realized": 0.14400466710991172,
+    "reason": "stop loss -50%",
+    "size": 10,
+    "status": "closed",
+    "strategy": "INSTANT",
+    "symbol": "FRONTIERRSI",
+    "tf": "minute",
+    "token": "G1Smwg87FWJRsv1XQM7T7Ko3BZSaNDc2vDUAhGhRpump",
+    "tp_done": [],
+    "trough_mcap": 1174,
+    "units": 0.0001264552126924531,
+    "units_left": 0.0
    }
   ],
   "last_summary_day": "2026-12-31",
@@ -3872,7 +3930,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 283944,
+    "last_mcap": 253588,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -3929,7 +3987,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 3223521,
+    "last_mcap": 3209662,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84654,5 +84712,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17138
+ "runs": 17141
 }
