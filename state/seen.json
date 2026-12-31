@@ -370,7 +370,7 @@
    "symbol": "PAIR"
   }
  },
- "last_run": "2026-12-31 07:07:23 UTC",
+ "last_run": "2026-12-31 07:17:23 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3623,12 +3623,10 @@
     "trough_mcap": 53292,
     "units": 7.295756427034914e-05,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-30",
-  "positions": {
-   "32412a9d": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798701299.657993,
     "created_ts": 1798560892.4840868,
     "entry_mcap": 63164,
     "entry_ts": 1798560892.4840868,
@@ -3665,13 +3663,16 @@
      "vol_m5": 29938.95
     },
     "id": "32412a9d",
-    "last_mcap": 85907,
+    "last_mcap": 57311,
     "missing": 0,
     "peak_mcap": 210237,
+    "pnl": 1.8351795595592417,
+    "pnl_pct": 18.351795595592414,
     "profile": "migrated",
-    "realized": 9.274040941042365,
+    "realized": 11.835179559559242,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "ZEC",
     "tf": "minute",
@@ -3681,8 +3682,11 @@
     ],
     "trough_mcap": 34502,
     "units": 0.00015356848837945664,
-    "units_left": 4.6070546513837004e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-30",
+  "positions": {
    "358c2fe3": {
     "chain": "solana",
     "created_ts": 1798698733.121416,
@@ -3721,9 +3725,9 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 177741,
+    "last_mcap": 250940,
     "missing": 0,
-    "peak_mcap": 177741,
+    "peak_mcap": 278750,
     "profile": "migrated",
     "realized": 9.810795911817689,
     "size": 10,
@@ -3777,7 +3781,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2931696,
+    "last_mcap": 2927767,
     "missing": 0,
     "peak_mcap": 4470260,
     "profile": "survivor",
@@ -84507,5 +84511,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 16958
+ "runs": 16960
 }
