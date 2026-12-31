@@ -361,7 +361,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2026-12-31 18:40:48 UTC",
+ "last_run": "2026-12-31 18:50:48 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3832,7 +3832,7 @@
      "vol_m5": 213.1
     },
     "id": "1d8057be",
-    "last_mcap": 673154,
+    "last_mcap": 635475,
     "missing": 0,
     "peak_mcap": 894386,
     "profile": "survivor",
@@ -3844,7 +3844,7 @@
     "tf": "hour",
     "token": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
     "tp_done": [],
-    "trough_mcap": 638018,
+    "trough_mcap": 635475,
     "units": 1.1471402503130983e-05,
     "units_left": 1.1471402503130983e-05
    },
@@ -3886,7 +3886,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 189832,
+    "last_mcap": 186141,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -3943,7 +3943,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 3052002,
+    "last_mcap": 2886291,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84670,5 +84670,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17097
+ "runs": 17099
 }
