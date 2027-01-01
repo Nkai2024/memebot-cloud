@@ -334,11 +334,11 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2027-01-01 12:09:53 UTC",
+ "last_run": "2027-01-01 12:24:53 UTC",
  "last_summary": {
   "alerts": 0,
-  "checked": 1,
-  "rejected_safety": 1
+  "checked": 0,
+  "rejected_safety": 0
  },
  "paper": {
   "closed": [
@@ -3981,21 +3981,23 @@
      "vol_m5": 29639
     },
     "id": "11a85a0d",
-    "last_mcap": 126089,
+    "last_mcap": 183845,
     "missing": 0,
-    "peak_mcap": 133318,
+    "peak_mcap": 194263,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 8.825059593968831,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "FARTYBIRD",
     "tf": "minute",
     "token": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 89571,
     "units": 8.458982654725257e-05,
-    "units_left": 8.458982654725257e-05
+    "units_left": 2.5376947964175774e-05
    },
    "358c2fe3": {
     "chain": "solana",
@@ -4035,7 +4037,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 160436,
+    "last_mcap": 160170,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -4092,7 +4094,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 3156668,
+    "last_mcap": 3126255,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84812,5 +84814,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17307
+ "runs": 17310
 }
