@@ -334,7 +334,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2027-01-01 13:31:06 UTC",
+ "last_run": "2027-01-01 13:40:33 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -3939,12 +3939,10 @@
     "trough_mcap": 51336,
     "units": 0.0001628609805238415,
     "units_left": 0.0
-   }
-  ],
-  "last_summary_day": "2026-12-31",
-  "positions": {
-   "11a85a0d": {
+   },
+   {
     "chain": "solana",
+    "close_ts": 1798810448.928045,
     "created_ts": 1798804483.403887,
     "entry_mcap": 114671,
     "entry_ts": 1798804483.403887,
@@ -3981,13 +3979,16 @@
      "vol_m5": 29639
     },
     "id": "11a85a0d",
-    "last_mcap": 158917,
+    "last_mcap": 93565,
     "missing": 0,
     "peak_mcap": 404803,
+    "pnl": 1.1282219061488945,
+    "pnl_pct": 11.282219061488941,
     "profile": "migrated",
-    "realized": 8.825059593968831,
+    "realized": 11.128221906148895,
+    "reason": "moon bag stopped at entry",
     "size": 10,
-    "status": "open",
+    "status": "closed",
     "strategy": "INSTANT",
     "symbol": "FARTYBIRD",
     "tf": "minute",
@@ -3997,8 +3998,11 @@
     ],
     "trough_mcap": 89571,
     "units": 8.458982654725257e-05,
-    "units_left": 2.5376947964175774e-05
-   },
+    "units_left": 0.0
+   }
+  ],
+  "last_summary_day": "2026-12-31",
+  "positions": {
    "358c2fe3": {
     "chain": "solana",
     "created_ts": 1798698733.121416,
@@ -4037,7 +4041,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 183829,
+    "last_mcap": 171847,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -4094,7 +4098,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2644044,
+    "last_mcap": 2613639,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84813,5 +84817,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17323
+ "runs": 17325
 }
