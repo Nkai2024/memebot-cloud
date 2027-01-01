@@ -252,15 +252,6 @@
    "profile": "migrated",
    "symbol": "CANDLE"
   },
-  "solana:EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": {
-   "count": 1,
-   "first_mcap": 73237,
-   "first_ts": 1798209966.2403183,
-   "last_mcap": 73237,
-   "last_ts": 1798209966.2403183,
-   "profile": "migrated",
-   "symbol": "REPL"
-  },
   "solana:G1Smwg87FWJRsv1XQM7T7Ko3BZSaNDc2vDUAhGhRpump": {
    "count": 1,
    "first_mcap": 76707,
@@ -334,7 +325,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2027-01-01 14:45:33 UTC",
+ "last_run": "2027-01-01 14:55:33 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -4041,7 +4032,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 197287,
+    "last_mcap": 202956,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -4098,7 +4089,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2624534,
+    "last_mcap": 2778812,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84817,5 +84808,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17338
+ "runs": 17340
 }
