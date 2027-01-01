@@ -288,6 +288,15 @@
    "profile": "migrated",
    "symbol": "SolZ"
   },
+  "solana:HdySXfPoN6bHArr3JcNAq3eqyb53tLjpgvaNZ6Txpump": {
+   "count": 1,
+   "first_mcap": 94961,
+   "first_ts": 1798816842.2044692,
+   "last_mcap": 94961,
+   "last_ts": 1798816842.2044692,
+   "profile": "migrated",
+   "symbol": "CHARMER"
+  },
   "solana:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": {
    "count": 1,
    "first_mcap": 92735,
@@ -325,10 +334,10 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2027-01-01 15:05:33 UTC",
+ "last_run": "2027-01-01 15:20:53 UTC",
  "last_summary": {
-  "alerts": 0,
-  "checked": 0,
+  "alerts": 1,
+  "checked": 1,
   "rejected_safety": 0
  },
  "paper": {
@@ -4032,7 +4041,7 @@
      "vol_m5": 74831.93
     },
     "id": "358c2fe3",
-    "last_mcap": 216467,
+    "last_mcap": 190158,
     "missing": 0,
     "peak_mcap": 899372,
     "profile": "migrated",
@@ -4089,7 +4098,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2795776,
+    "last_mcap": 2857948,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -4107,6 +4116,60 @@
     "trough_mcap": 569077,
     "units": 1.4470592622981389e-05,
     "units_left": 2.1705888934472083e-06
+   },
+   "66d35d56": {
+    "chain": "solana",
+    "created_ts": 1798816842.204496,
+    "entry_mcap": 94961,
+    "entry_ts": 1798816842.204496,
+    "features": {
+     "age_min": 27.28547348578771,
+     "boosts": 0,
+     "buys_h1": 3677,
+     "buys_h24": 3677,
+     "buys_m5": 1130,
+     "change_h1": 279,
+     "change_h24": 279,
+     "change_h6": 279,
+     "change_m5": 22.66,
+     "creator_pct": 0.0,
+     "dex": "pumpswap",
+     "first_candle_share": 0.05557560844264208,
+     "insiders": 0,
+     "liquidity": 19663.61,
+     "lp_locked_pct": 100,
+     "mcap": 94961,
+     "n_socials": 2,
+     "n_warn": 0,
+     "retracement_now": 0.007614325631032052,
+     "score": 76,
+     "sells_h1": 2251,
+     "sells_h24": 2251,
+     "sells_m5": 641,
+     "top1": 2.521963426566356,
+     "top10": 24.56666534179058,
+     "top5": 12.504016008994395,
+     "txns_h24": 5928,
+     "vol_h1": 92092.89,
+     "vol_h24": 92092.89,
+     "vol_m5": 27071.32
+    },
+    "id": "66d35d56",
+    "last_mcap": 94961,
+    "missing": 0,
+    "peak_mcap": 94961,
+    "profile": "migrated",
+    "realized": 0.0,
+    "size": 10,
+    "status": "open",
+    "strategy": "INSTANT",
+    "symbol": "CHARMER",
+    "tf": "minute",
+    "token": "HdySXfPoN6bHArr3JcNAq3eqyb53tLjpgvaNZ6Txpump",
+    "tp_done": [],
+    "trough_mcap": 94961,
+    "units": 0.00010214719727045839,
+    "units_left": 0.00010214719727045839
    }
   },
   "started_ts": 1797891370.8394597,
@@ -84808,5 +84871,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17342
+ "runs": 17345
 }
