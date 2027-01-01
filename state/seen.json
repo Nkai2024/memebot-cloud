@@ -234,15 +234,6 @@
    "profile": "migrated",
    "symbol": "AGENT4"
   },
-  "solana:HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde": {
-   "count": 1,
-   "first_mcap": 53012,
-   "first_ts": 1798236040.277204,
-   "last_mcap": 53012,
-   "last_ts": 1798236040.277204,
-   "profile": "migrated",
-   "symbol": "GENESIS"
-  },
   "solana:HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump": {
    "count": 1,
    "first_mcap": 86604,
@@ -298,7 +289,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2027-01-01 21:54:24 UTC",
+ "last_run": "2027-01-01 22:08:50 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -4124,7 +4115,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2393866,
+    "last_mcap": 2447826,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84840,5 +84831,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17424
+ "runs": 17427
 }
