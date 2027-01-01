@@ -198,15 +198,6 @@
    "profile": "migrated",
    "symbol": "Happyfeet"
   },
-  "solana:DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump": {
-   "count": 1,
-   "first_mcap": 68356,
-   "first_ts": 1798232440.246497,
-   "last_mcap": 68356,
-   "last_ts": 1798232440.246497,
-   "profile": "migrated",
-   "symbol": "PULLEY"
-  },
   "solana:Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump": {
    "count": 1,
    "first_mcap": 114671,
@@ -307,7 +298,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2027-01-01 20:59:24 UTC",
+ "last_run": "2027-01-01 21:14:24 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -4133,7 +4124,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 2456373,
+    "last_mcap": 2789155,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84849,5 +84840,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17413
+ "runs": 17416
 }
