@@ -298,7 +298,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2027-01-02 02:43:50 UTC",
+ "last_run": "2027-01-02 02:53:50 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -4124,9 +4124,9 @@
      "vol_m5": 29732.58
     },
     "id": "034392c2",
-    "last_mcap": 66553,
+    "last_mcap": 77252,
     "missing": 0,
-    "peak_mcap": 78643,
+    "peak_mcap": 91823,
     "profile": "migrated",
     "realized": 0.0,
     "size": 10,
@@ -4136,7 +4136,7 @@
     "tf": "minute",
     "token": "Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump",
     "tp_done": [],
-    "trough_mcap": 65030,
+    "trough_mcap": 58987,
     "units": 0.0001233421919306232,
     "units_left": 0.0001233421919306232
    },
@@ -4178,7 +4178,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 1893151,
+    "last_mcap": 1905819,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84894,5 +84894,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17482
+ "runs": 17484
 }
