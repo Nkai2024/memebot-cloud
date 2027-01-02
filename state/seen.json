@@ -298,7 +298,7 @@
    "symbol": "AINN"
   }
  },
- "last_run": "2027-01-02 02:53:50 UTC",
+ "last_run": "2027-01-02 03:03:50 UTC",
  "last_summary": {
   "alerts": 0,
   "checked": 0,
@@ -4124,21 +4124,23 @@
      "vol_m5": 29732.58
     },
     "id": "034392c2",
-    "last_mcap": 77252,
+    "last_mcap": 91416,
     "missing": 0,
-    "peak_mcap": 91823,
+    "peak_mcap": 111174,
     "profile": "migrated",
-    "realized": 0.0,
+    "realized": 9.310750050226973,
     "size": 10,
     "status": "open",
     "strategy": "INSTANT",
     "symbol": "WI",
     "tf": "minute",
     "token": "Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump",
-    "tp_done": [],
+    "tp_done": [
+     0
+    ],
     "trough_mcap": 58987,
     "units": 0.0001233421919306232,
-    "units_left": 0.0001233421919306232
+    "units_left": 3.700265757918697e-05
    },
    "5ca99b7f": {
     "chain": "solana",
@@ -4178,7 +4180,7 @@
      "vol_m5": 21651.33
     },
     "id": "5ca99b7f",
-    "last_mcap": 1905819,
+    "last_mcap": 1861310,
     "missing": 0,
     "peak_mcap": 4680616,
     "profile": "survivor",
@@ -84894,5 +84896,5 @@
   "solana:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798310080.829265,
   "solana:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798592642.6104805
  },
- "runs": 17484
+ "runs": 17486
 }
